@@ -16,3 +16,12 @@ img { max-width: 100%; }
 
 /* Animated figures must not pull the scroll position along */
 html { overflow-anchor: none; }
+
+/* Keep the scrollbar space reserved so pages never shift sideways while loading */
+html { scrollbar-gutter: stable; }
+
+/* Short crossfade between pages (Chrome, Edge, Safari), with the header kept in place */
+@view-transition { navigation: auto; }
+header { view-transition-name: site-header; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.18s; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
