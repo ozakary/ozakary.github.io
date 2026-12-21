@@ -13,3 +13,6 @@ img { max-width: 100%; }
   [style*="minmax(480px"], [style*="minmax(360px"], [style*="minmax(340px"], [style*="minmax(320px"],
   [style*="grid-template-columns: 200px minmax(0, 1fr)"] { grid-template-columns: minmax(0, 1fr) !important; }
 }
+
+/* Animated figures must not pull the scroll position along */
+html { overflow-anchor: none; }

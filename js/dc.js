@@ -95,6 +95,9 @@
   function mount(name, el) {
     var C = classes[name];
     P.render(h(C, C.__props), el);
+    // On phones the nav row scrolls: show the current page link
+    var cur = el.querySelector('header nav a[style*="border-bottom"]');
+    if (cur && cur.parentNode.scrollWidth > cur.parentNode.clientWidth) cur.parentNode.scrollLeft = cur.offsetLeft - 20;
     if (location.hash) {
       setTimeout(function () {
         var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));

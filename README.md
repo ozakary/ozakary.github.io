@@ -29,7 +29,8 @@ Plain HTML, CSS and JavaScript served by GitHub Pages, with no build step.
 - Each page holds its markup in a `<template>` element and its interactive logic in a script that calls `DC.def(...)`.
 - `js/dc.js` renders the templates (`{{value}}` holes, `<sc-for>` loops, `<sc-if>` conditions and `<dc-import>` components) with [Preact](https://preactjs.com/) (`js/preact.min.js`, MIT license in `js/preact-LICENSE.txt`).
 - `css/site.css` holds the shared rules, including the phone layout.
-- Fonts: Roboto, Inter, Inter Tight and Space Mono from Google Fonts.
+- Each page also contains its first render as plain HTML, so it shows at once and the runtime then takes it over.
+- Fonts (Roboto, Inter, Inter Tight, Space Mono, Source Serif 4) are self-hosted in `fonts/` under the SIL Open Font License (`fonts/LICENSE.txt`).
 
 To view the site locally:
 

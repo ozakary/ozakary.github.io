@@ -7,9 +7,10 @@
 <meta name="description" content="Ouail Zakary, postdoctoral researcher at CMAT, Aalto University. Machine learning-driven atomistic modeling and NMR spectroscopy.">
 <meta name="author" content="Ouail Zakary">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&amp;family=Inter+Tight:wght@400;600&amp;family=Inter:ital,wght@0,400;0,500;0,600;1,400&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Source+Serif+4:ital,opsz,wght@1,8..60,400&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/space-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
 
 <link rel="stylesheet" href="css/site.css">
 <style>body{margin:0}</style>
@@ -31,7 +32,543 @@ a{color:#A3122A}a:hover{color:#0B0B0B}
 </style>
 </head>
 <body>
-<div id="app"></div>
+<div id="app">
+
+<div style="font-family: Inter, system-ui, sans-serif; color: rgb(11, 11, 11); background: rgb(255, 255, 255);">
+<header style="background: rgb(11, 11, 11); border-bottom: 1px solid rgb(38, 38, 38);">
+<nav style="max-width: 1200px; margin: 0px auto; padding: 6px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px;">
+<a href="index.html" style="font-family: Roboto, sans-serif; font-size: 21px; color: rgb(255, 255, 255); text-decoration: none; font-weight: 600;">Ouail Zakary</a>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 20px;"><a class="nl" href="index.html" style="color: rgb(255, 255, 255); border-bottom: 2px solid rgb(240, 112, 127);">Home</a><a class="nl" href="research.html" style="">Research</a><a class="nl" href="publications.html" style="">Publications</a><a class="nl" href="preprints.html" style="">Preprints</a><a class="nl" href="conferences.html" style="">Conferences</a><a class="nl" href="teaching.html" style="">Teaching</a><a class="nl" href="software.html" style="">Software</a><a class="nl" href="grants.html" style="">Grants &amp; Collaborations</a><a class="nl" href="cv.html" style="">CV</a><a class="nl" href="outside-work.html" style="">Outside work</a></div>
+</nav>
+</header>
+
+<section style="position: relative; background: rgb(11, 11, 11);">
+
+
+<div style="position: relative; width: 100%; height: 640px; overflow: hidden; background: rgb(11, 11, 11); font-family: Inter, sans-serif;">
+<svg viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Field of atoms. Atoms within a cutoff radius around the cursor form a highlighted local environment." style="position: absolute; inset: 0px; width: 100%; height: 100%; display: block;">
+<circle cx="1119.5" cy="238.5" r="150" fill="#707070" fill-opacity="0.06" stroke="#F0707F" stroke-width="1.5" stroke-dasharray="6 6"></circle>
+
+<line x1="1119.5" y1="238.5" x2="1177.9" y2="249.4" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.67"></line>
+
+<line x1="1119.5" y1="238.5" x2="1250.1" y2="309.1" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.26"></line>
+
+<line x1="1119.5" y1="238.5" x2="1243.0" y2="176.7" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.31"></line>
+
+<line x1="1119.5" y1="238.5" x2="1103.5" y2="244.0" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.87"></line>
+
+<line x1="1119.5" y1="238.5" x2="1037.9" y2="163.6" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.43"></line>
+
+<line x1="1119.5" y1="238.5" x2="1256.2" y2="242.7" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.31"></line>
+
+<line x1="1119.5" y1="238.5" x2="1180.1" y2="360.9" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.31"></line>
+
+<line x1="1119.5" y1="238.5" x2="1046.1" y2="365.3" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.27"></line>
+
+<line x1="1119.5" y1="238.5" x2="977.5" y2="249.8" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.29"></line>
+
+<line x1="1119.5" y1="238.5" x2="1135.6" y2="119.9" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.39"></line>
+
+<line x1="1119.5" y1="238.5" x2="1197.2" y2="193.3" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.53"></line>
+
+<line x1="1119.5" y1="238.5" x2="1127.6" y2="179.0" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.67"></line>
+
+<line x1="1119.5" y1="238.5" x2="1062.2" y2="308.2" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.53"></line>
+
+<line x1="1119.5" y1="238.5" x2="1153.1" y2="309.6" stroke="#F0707F" stroke-width="1.5" stroke-opacity="0.58"></line>
+
+
+<circle cx="744.4" cy="300.7" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1177.9" cy="249.4" r="8" fill="#C21E38" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="796.4" cy="306.8" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="451.3" cy="497.0" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="826.5" cy="448.0" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="469.0" cy="560.7" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1150.5" cy="589.2" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1044.5" cy="618.9" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="952.8" cy="590.7" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="971.9" cy="325.8" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="335.6" cy="48.4" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="546.8" cy="303.9" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1314.7" cy="79.3" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1412.0" cy="484.7" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="722.9" cy="204.3" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1250.1" cy="309.1" r="10" fill="#707070" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="1243.0" cy="176.7" r="6" fill="#B0B0B0" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="21.6" cy="32.2" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="710.0" cy="474.1" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="891.8" cy="295.9" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="714.5" cy="355.8" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1103.5" cy="244.0" r="8" fill="#C21E38" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="820.4" cy="251.8" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="735.7" cy="573.4" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1037.9" cy="163.6" r="8" fill="#C21E38" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="1059.0" cy="28.1" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1114.1" cy="31.0" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="677.0" cy="130.6" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="866.2" cy="616.4" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1185.5" cy="62.9" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1033.8" cy="534.4" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="942.9" cy="102.7" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1151.3" cy="482.9" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1256.2" cy="242.7" r="6" fill="#B0B0B0" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="682.4" cy="416.3" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1243.0" cy="30.2" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1406.6" cy="433.6" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="33.2" cy="323.6" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="852.6" cy="324.7" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="683.5" cy="274.1" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1365.9" cy="388.8" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="783.8" cy="393.7" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="165.9" cy="99.7" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1162.0" cy="431.5" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1180.1" cy="360.9" r="8" fill="#C21E38" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="1059.9" cy="415.8" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1046.1" cy="365.3" r="6" fill="#B0B0B0" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="349.3" cy="179.5" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="634.2" cy="412.1" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="772.5" cy="59.1" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1212.3" cy="413.0" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1071.4" cy="92.9" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="907.6" cy="27.6" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="318.8" cy="500.9" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1005.0" cy="461.7" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="422.2" cy="244.7" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="136.5" cy="605.1" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="596.5" cy="82.1" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="871.2" cy="486.0" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1366.2" cy="179.8" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1296.5" cy="411.5" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="905.4" cy="533.5" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="977.5" cy="249.8" r="8" fill="#C21E38" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="1340.9" cy="547.0" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1290.7" cy="357.0" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="669.2" cy="184.3" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1358.5" cy="296.3" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1239.0" cy="469.6" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="992.8" cy="114.8" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="303.5" cy="439.0" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1328.2" cy="24.2" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="316.2" cy="554.0" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="967.8" cy="53.3" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="324.8" cy="383.5" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="329.6" cy="275.4" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1135.6" cy="119.9" r="10" fill="#707070" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="418.2" cy="324.2" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="794.3" cy="560.5" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="68.4" cy="109.0" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1378.0" cy="594.4" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="106.5" cy="444.3" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="172.0" cy="430.0" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1197.2" cy="193.3" r="10" fill="#707070" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="689.0" cy="532.2" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="758.4" cy="251.2" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="270.5" cy="147.7" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="192.0" cy="318.2" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="252.8" cy="52.1" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1127.6" cy="179.0" r="8" fill="#C21E38" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="875.9" cy="203.2" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="769.0" cy="118.3" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1243.8" cy="88.0" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1062.2" cy="308.2" r="8" fill="#C21E38" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="959.3" cy="500.5" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="838.3" cy="56.1" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="667.8" cy="612.5" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="361.5" cy="111.2" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1153.1" cy="309.6" r="8" fill="#C21E38" fill-opacity="1" stroke="#FFFFFF" stroke-width="1.5"></circle>
+
+<circle cx="872.1" cy="145.8" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="891.5" cy="377.4" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="270.4" cy="274.6" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="911.3" cy="243.7" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="968.2" cy="398.4" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="667.2" cy="371.4" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1287.8" cy="140.9" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="460.4" cy="215.5" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="927.8" cy="160.9" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="231.0" cy="211.4" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="80.9" cy="300.6" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1419.2" cy="157.4" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="241.1" cy="494.7" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="496.9" cy="182.7" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="496.7" cy="415.6" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1236.8" cy="584.2" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="824.0" cy="160.9" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1416.1" cy="270.7" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="514.9" cy="84.3" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1398.0" cy="543.8" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="617.1" cy="613.8" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="1246.1" cy="524.8" r="8" fill="#C21E38" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="175.3" cy="552.3" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="776.4" cy="482.6" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="847.2" cy="529.5" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="646.4" cy="323.1" r="6" fill="#B0B0B0" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<circle cx="366.2" cy="408.8" r="10" fill="#707070" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="0"></circle>
+
+<line x1="1119.5" y1="238.5" x2="1243.3" y2="153.8" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.7"></line>
+<text x="1171.2" y="186.3" text-anchor="middle" fill="#FFFFFF" font-family="Inter" font-size="16" font-style="italic">r<tspan font-size="11" dy="4">c</tspan></text>
+<circle cx="1119.5" cy="238.5" r="7" fill="#FFFFFF"></circle>
+<text x="1119.5" y="410.5" fill="#F0707F" font-family="Space Mono" font-size="13" text-anchor="middle">N = 14</text>
+</svg>
+<div style="position: absolute; right: 32px; bottom: 22px; max-width: 360px; text-align: right; font-size: 12px; line-height: 1.5; color: rgb(181, 181, 181); background: rgb(11, 11, 11); padding: 8px 12px; border-radius: 6px; pointer-events: none;">Atoms within the cutoff radius form the local environment that an MLIP uses to predict energies and forces.</div>
+</div>
+
+<div style="position: absolute; inset: 0px; pointer-events: none; background: linear-gradient(90deg, rgba(11, 11, 11, 0.94) 0%, rgba(11, 11, 11, 0.8) 32%, rgba(11, 11, 11, 0) 58%);"></div>
+<div style="position: absolute; inset: 0px; pointer-events: none;">
+<div style="max-width: 1200px; height: 100%; margin: 0px auto; padding: 0px 32px; display: flex; flex-direction: column; justify-content: center; box-sizing: border-box;">
+<div style="max-width: 600px; color: rgb(255, 255, 255);">
+<div style="display: flex; gap: 24px; align-items: center; margin-bottom: 24px;">
+<img src="images/profile-picture.jpg" alt="Ouail Zakary" style="width: 128px; height: 152px; object-fit: cover; border-radius: 6px; flex-shrink: 0; border: 1px solid rgb(51, 51, 51);">
+<div>
+<h1 style="font-family: Roboto, sans-serif; font-weight: 400; font-size: 60px; line-height: 1.05; margin: 0px 0px 12px;">Ouail Zakary</h1>
+<div style="font-size: 15px; line-height: 1.55; color: rgb(224, 224, 224);">Ph.D. · Postdoctoral Researcher</div>
+<div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; letter-spacing: 1.2px; color: rgb(240, 112, 127); margin-top: 6px;">CMAT · AALTO UNIVERSITY, ESPOO, FINLAND</div>
+</div>
+</div>
+<p style="font-size: 20px; line-height: 1.55; color: rgb(224, 224, 224); margin: 0px 0px 32px;">Machine learning-driven atomistic modeling of molecular and solid-state systems under real physicochemical conditions.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; pointer-events: auto;">
+<a href="research.html" style="background: rgb(163, 18, 42); color: rgb(255, 255, 255); text-decoration: none; padding: 13px 22px; border-radius: 6px; font-weight: 600; font-size: 15px;">Research</a>
+<a href="publications.html" style="border: 1px solid rgb(102, 102, 102); color: rgb(255, 255, 255); text-decoration: none; padding: 12px 22px; border-radius: 6px; font-size: 15px;">Publications</a>
+<a href="cv.html" style="border: 1px solid rgb(102, 102, 102); color: rgb(255, 255, 255); text-decoration: none; padding: 12px 22px; border-radius: 6px; font-size: 15px;">CV</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0px auto; padding: 80px 32px 40px;">
+<div style="max-width: 860px;">
+<div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; letter-spacing: 1.5px; color: rgb(163, 18, 42); margin-bottom: 10px;">ABOUT</div>
+<p style="font-size: 17px; line-height: 1.75; margin: 0px 0px 16px;">My research focuses on developing machine learning-driven approaches for the atomistic modeling of molecular and solid-state systems under real physicochemical conditions. By integrating quantum mechanics at the relativistic level with classical and path integral molecular dynamics, I aim to deliver highly predictive models for structural, dynamic, and spectroscopic observables.</p>
+<p style="font-size: 17px; line-height: 1.75; margin: 0px 0px 16px;">A significant part of my work involves training equivariant graph neural networks and kernel regression models to develop MLIPs and NMR-ML models that enable realistic simulations of complex materials.</p>
+<p style="font-size: 17px; line-height: 1.75; margin: 0px 0px 22px;">At Aalto University, I work within the Dept. of Chemistry and Materials Science (CMAT), on the Business Finland project “Materials AI for accelerated industrial R&amp;D”, carried out with industrial partners in the chemistry and materials fields and with CSC. The project applies AI-driven atomistic modeling to materials structure, chemical reactions and enhanced sampling, and data-driven cheminformatics for molecular modeling and design.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px;">
+<span class="kw">Equivariant GNNs</span><span class="kw">MLIPs</span><span class="kw">NMR-ML</span><span class="kw">Material NMR</span><span class="kw">Material Chemistry</span><span class="kw">DFT</span><span class="kw"><i>Ab Initio</i> Methods</span><span class="kw">Classical/Path Integral MD</span><span class="kw">HPC</span><span class="kw">Python</span>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0px auto; padding: 48px 32px 24px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; margin-bottom: 32px;">
+<div><div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; letter-spacing: 1.5px; color: rgb(163, 18, 42); margin-bottom: 10px;">RESEARCH</div><h2 style="font-family: Roboto, sans-serif; font-weight: 400; font-size: 40px; margin: 0px;">Main research topics</h2></div>
+<a href="research.html" style="font-size: 15px; font-weight: 500;">All research topics →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px;">
+<a href="research.html#t1" class="tc" style="display: flex; flex-direction: column; text-decoration: none; color: rgb(11, 11, 11); background: rgb(255, 255, 255); border: 1px solid rgb(230, 230, 230); border-radius: 10px; overflow: hidden;">
+<div style="background: rgb(245, 245, 245); border-bottom: 1px solid rgb(230, 230, 230); padding: 16px 18px;">
+<svg viewBox="0 0 320 160" role="img" aria-label="Graph of atoms passed through an equivariant network to energies, forces and shielding tensors" style="width: 100%; height: auto; display: block;"><g stroke="#ADADAD" stroke-width="1.3"><line x1="70" y1="80" x2="34" y2="44"></line><line x1="70" y1="80" x2="30" y2="116"></line><line x1="70" y1="80" x2="88" y2="28"></line><line x1="70" y1="80" x2="100" y2="128"></line><line x1="34" y1="44" x2="88" y2="28"></line></g>
+<g fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.4"><circle cx="34" cy="44" r="7"></circle><circle cx="30" cy="116" r="7"></circle><circle cx="88" cy="28" r="7"></circle><circle cx="100" cy="128" r="7"></circle></g>
+<circle cx="70" cy="80" r="9" fill="#A3122A"></circle>
+<path d="M118 80H142" stroke="#0B0B0B" stroke-width="1.4"></path><path d="M142 75L150 80L142 85Z" fill="#0B0B0B"></path>
+<rect x="156" y="44" width="70" height="72" rx="6" fill="#0B0B0B"></rect>
+<g fill="#707070"><rect x="167" y="56" width="10" height="48" rx="2"></rect><rect x="186" y="56" width="10" height="48" rx="2"></rect><rect x="205" y="56" width="10" height="48" rx="2"></rect></g>
+<path d="M226 80H244V40H256M244 80V120H256" fill="none" stroke="#0B0B0B" stroke-width="1.4"></path>
+<g fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.4"><rect x="258" y="26" width="48" height="28" rx="5"></rect><rect x="258" y="106" width="48" height="28" rx="5"></rect></g>
+<g font-family="Source Serif 4" font-style="italic" font-size="15" fill="#0B0B0B" text-anchor="middle"><text x="282" y="45">E, F</text><text x="282" y="125">σ</text></g></svg>
+</div>
+<div style="padding: 18px 20px 22px;">
+<div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(163, 18, 42); margin-bottom: 8px;">01</div>
+<h3 style="font-family: Roboto, sans-serif; font-weight: 600; font-size: 19px; line-height: 1.35; margin: 0px 0px 8px;">Machine learning-based methods for interatomic potentials and NMR spectroscopic parameters</h3>
+<p style="font-size: 14px; line-height: 1.6; color: rgb(92, 92, 92); margin: 0px;">Equivariant GNNs and foundation model fine-tuning for large-scale atomistic simulation</p>
+</div>
+</a>
+<a href="research.html#t2" class="tc" style="display: flex; flex-direction: column; text-decoration: none; color: rgb(11, 11, 11); background: rgb(255, 255, 255); border: 1px solid rgb(230, 230, 230); border-radius: 10px; overflow: hidden;">
+<div style="background: rgb(245, 245, 245); border-bottom: 1px solid rgb(230, 230, 230); padding: 16px 18px;">
+<svg viewBox="0 0 320 160" role="img" aria-label="Ring polymer of fluctuating beads coupled by harmonic springs, with its centroid" style="width: 100%; height: auto; display: block;"><path d="M174.7 32.0L177.7 36.6L183.8 31.1L185.8 39.0L191.9 33.5L193.9 41.4L200.0 35.9L202.0 43.8L207.1 41.7" fill="none" stroke="#0B0B0B" stroke-width="1.2" stroke-linejoin="round"></path><path d="M214.4 53.2L210.6 55.3L217.2 58.9L209.9 60.6L216.5 64.1L209.2 65.8L215.7 69.4L208.4 71.0L211.6 74.1" fill="none" stroke="#0B0B0B" stroke-width="1.2" stroke-linejoin="round"></path><path d="M206.2 91.0L202.0 91.5L207.2 96.8L199.9 95.7L205.1 100.9L197.8 99.8L203.0 105.1L195.7 104.0L197.7 107.6" fill="none" stroke="#0B0B0B" stroke-width="1.2" stroke-linejoin="round"></path><path d="M184.7 116.6L181.6 113.3L179.6 120.6L176.2 113.9L174.2 121.1L170.8 114.4L168.8 121.6L165.4 115.0L163.0 118.7" fill="none" stroke="#0B0B0B" stroke-width="1.2" stroke-linejoin="round"></path><path d="M146.1 115.3L145.7 111.1L140.3 116.2L141.6 108.9L136.1 113.9L137.4 106.6L132.0 111.7L133.2 104.4L129.5 106.3" fill="none" stroke="#0B0B0B" stroke-width="1.2" stroke-linejoin="round"></path><path d="M115.1 95.8L115.8 91.5L109.2 94.8L112.3 88.1L105.6 91.4L108.8 84.7L102.1 87.9L105.2 81.2L101.0 82.0" fill="none" stroke="#0B0B0B" stroke-width="1.2" stroke-linejoin="round"></path><path d="M101.9 70.4L106.1 71.7L104.1 64.5L110.3 68.6L108.4 61.4L114.6 65.5L112.6 58.3L118.9 62.4L119.0 58.0" fill="none" stroke="#0B0B0B" stroke-width="1.2" stroke-linejoin="round"></path><path d="M134.0 48.2L138.8 49.4L138.3 41.6L144.9 45.9L144.4 38.1L151.0 42.3L150.5 34.5L157.0 38.8L158.3 34.0" fill="none" stroke="#0B0B0B" stroke-width="1.2" stroke-linejoin="round"></path><path d="M161.5 19.4A11 11 0 0 1 172.9 20.8" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M161.8 15.6A14.5 14.5 0 0 1 173.5 17.0" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M170.7 39.4A11 11 0 0 1 159.2 38.0" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M170.4 43.3A14.5 14.5 0 0 1 158.6 41.9" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M220.5 34.4A11 11 0 0 1 226.7 44.1" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M223.6 32.2A14.5 14.5 0 0 1 230.0 42.1" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M210.9 54.2A11 11 0 0 1 204.7 44.5" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M207.7 56.4A14.5 14.5 0 0 1 201.3 46.5" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M220.0 77.9A11 11 0 0 1 219.3 89.3" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M223.9 77.9A14.5 14.5 0 0 1 223.2 89.7" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M200.6 88.2A11 11 0 0 1 201.3 76.7" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M196.7 88.1A14.5 14.5 0 0 1 197.5 76.3" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M204.2 118.5A11 11 0 0 1 195.9 126.4" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M207.0 121.2A14.5 14.5 0 0 1 198.4 129.3" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M183.0 112.8A11 11 0 0 1 191.4 104.9" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M180.2 110.1A14.5 14.5 0 0 1 188.8 102.0" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M158.3 129.7A11 11 0 0 1 147.0 128.0" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M157.9 133.6A14.5 14.5 0 0 1 146.2 131.8" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M149.8 109.5A11 11 0 0 1 161.1 111.2" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M150.2 105.6A14.5 14.5 0 0 1 161.9 107.4" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M116.3 111.7A11 11 0 0 1 110.6 101.7" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M113.0 113.8A14.5 14.5 0 0 1 107.1 103.5" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M126.8 92.4A11 11 0 0 1 132.6 102.4" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M130.1 90.3A14.5 14.5 0 0 1 136.0 100.6" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M84.9 80.8A11 11 0 0 1 85.6 69.4" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M81.0 80.7A14.5 14.5 0 0 1 81.8 68.9" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M104.3 70.6A11 11 0 0 1 103.6 82.1" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M108.2 70.7A14.5 14.5 0 0 1 107.4 82.5" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M115.3 51.3A11 11 0 0 1 122.6 42.4" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M112.2 49.0A14.5 14.5 0 0 1 119.7 39.8" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><path d="M137.2 54.2A11 11 0 0 1 129.9 63.1" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.85"></path><path d="M140.3 56.5A14.5 14.5 0 0 1 132.8 65.7" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.45"></path><circle cx="166.1" cy="29.4" r="7" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="215.7" cy="44.3" r="7" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="210.3" cy="83.0" r="7" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="193.6" cy="115.7" r="7" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="154.1" cy="119.6" r="7" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="121.6" cy="102.1" r="7" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="94.6" cy="75.7" r="7" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="126.2" cy="52.7" r="7" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="160.3" cy="77.8" r="5" fill="#707070" stroke="#0B0B0B" stroke-width="1"></circle></svg>
+</div>
+<div style="padding: 18px 20px 22px;">
+<div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(163, 18, 42); margin-bottom: 8px;">02</div>
+<h3 style="font-family: Roboto, sans-serif; font-weight: 600; font-size: 19px; line-height: 1.35; margin: 0px 0px 8px;">Nuclear quantum effects and NMR response</h3>
+<p style="font-size: 14px; line-height: 1.6; color: rgb(92, 92, 92); margin: 0px;">Quantum nuclear effects using machine learning-accelerated PIMD</p>
+</div>
+</a>
+<a href="research.html#t3" class="tc" style="display: flex; flex-direction: column; text-decoration: none; color: rgb(11, 11, 11); background: rgb(255, 255, 255); border: 1px solid rgb(230, 230, 230); border-radius: 10px; overflow: hidden;">
+<div style="background: rgb(245, 245, 245); border-bottom: 1px solid rgb(230, 230, 230); padding: 16px 18px;">
+<svg viewBox="0 0 320 160" role="img" aria-label="Porous framework with guest atoms in its pores, one diffusing to a neighboring pore" style="width: 100%; height: auto; display: block;"><defs><marker id="tcb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#A3122A"></path></marker></defs><line x1="64" y1="24" x2="256" y2="24" stroke="#0B0B0B" stroke-width="2.2"></line><line x1="64" y1="80" x2="256" y2="80" stroke="#0B0B0B" stroke-width="2.2"></line><line x1="64" y1="136" x2="256" y2="136" stroke="#0B0B0B" stroke-width="2.2"></line><line x1="64" y1="24" x2="64" y2="136" stroke="#0B0B0B" stroke-width="2.2"></line><line x1="128" y1="24" x2="128" y2="136" stroke="#0B0B0B" stroke-width="2.2"></line><line x1="192" y1="24" x2="192" y2="136" stroke="#0B0B0B" stroke-width="2.2"></line><line x1="256" y1="24" x2="256" y2="136" stroke="#0B0B0B" stroke-width="2.2"></line><rect x="58" y="18" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="58" y="74" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="58" y="130" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="122" y="18" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="122" y="74" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="122" y="130" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="186" y="18" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="186" y="74" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="186" y="130" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="250" y="18" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="250" y="74" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><rect x="250" y="130" width="12" height="12" rx="2" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.6"></rect><circle cx="96.0" cy="52.0" r="13" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="224.0" cy="52.0" r="13" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="224.0" cy="108.0" r="13" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle><circle cx="96.0" cy="108.0" r="13" fill="none" stroke="#A3122A" stroke-width="1.2" stroke-dasharray="3 3"></circle><path d="M111.0 108.0Q128.0 94.0 144.0 108.0" fill="none" stroke="#A3122A" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#tcb)"></path><circle cx="160.0" cy="108.0" r="13" fill="#A3122A" stroke="#0B0B0B" stroke-width="1"></circle></svg>
+</div>
+<div style="padding: 18px 20px 22px;">
+<div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(163, 18, 42); margin-bottom: 8px;">03</div>
+<h3 style="font-family: Roboto, sans-serif; font-weight: 600; font-size: 19px; line-height: 1.35; margin: 0px 0px 8px;">Large-scale modeling of host-guest interactions in porous materials</h3>
+<p style="font-size: 14px; line-height: 1.6; color: rgb(92, 92, 92); margin: 0px;">Dynamics, diffusion, and relaxation processes of xenon in porous materials</p>
+</div>
+</a>
+</div>
+</section>
+
+<section style="margin-top: 64px;">
+
+<div style="background: rgb(11, 11, 11); font-family: Inter, sans-serif; color: rgb(255, 255, 255); width: 100%;">
+<div style="max-width: 1200px; margin: 0px auto; padding: 0px 32px; box-sizing: border-box;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+
+<button class="sc" aria-expanded="false" style="background: transparent;">
+<span style="display: block; font-family: Roboto, sans-serif; font-size: 48px; line-height: 1; color: rgb(240, 112, 127);">0</span>
+<span style="display: block; font-size: 13px; color: rgb(255, 255, 255); margin-top: 10px;">Publications</span>
+<span style="display: block; font-size: 12px; color: rgb(176, 176, 176); margin-top: 2px;">peer-reviewed</span>
+<span style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: rgb(240, 112, 127); margin-top: 10px;">Details<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" style="transform: rotate(0deg); transition: transform 0.2s;"><path d="M1 3L5 7L9 3" fill="none" stroke="#F0707F" stroke-width="1.6"></path></svg></span>
+</button>
+
+<button class="sc" aria-expanded="false" style="background: transparent;">
+<span style="display: block; font-family: Roboto, sans-serif; font-size: 48px; line-height: 1; color: rgb(240, 112, 127);">0</span>
+<span style="display: block; font-size: 13px; color: rgb(255, 255, 255); margin-top: 10px;">Conferences</span>
+<span style="display: block; font-size: 12px; color: rgb(176, 176, 176); margin-top: 2px;">talks &amp; posters</span>
+<span style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: rgb(240, 112, 127); margin-top: 10px;">Details<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" style="transform: rotate(0deg); transition: transform 0.2s;"><path d="M1 3L5 7L9 3" fill="none" stroke="#F0707F" stroke-width="1.6"></path></svg></span>
+</button>
+
+<button class="sc" aria-expanded="false" style="background: transparent;">
+<span style="display: block; font-family: Roboto, sans-serif; font-size: 48px; line-height: 1; color: rgb(240, 112, 127);">0</span>
+<span style="display: block; font-size: 13px; color: rgb(255, 255, 255); margin-top: 10px;">Years of research</span>
+<span style="display: block; font-size: 12px; color: rgb(176, 176, 176); margin-top: 2px;">PhD + postdoc</span>
+<span style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: rgb(240, 112, 127); margin-top: 10px;">Details<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" style="transform: rotate(0deg); transition: transform 0.2s;"><path d="M1 3L5 7L9 3" fill="none" stroke="#F0707F" stroke-width="1.6"></path></svg></span>
+</button>
+
+<button class="sc" aria-expanded="false" style="background: transparent;">
+<span style="display: block; font-family: Roboto, sans-serif; font-size: 48px; line-height: 1; color: rgb(240, 112, 127);">0</span>
+<span style="display: block; font-size: 13px; color: rgb(255, 255, 255); margin-top: 10px;">Students supervised</span>
+<span style="display: block; font-size: 12px; color: rgb(176, 176, 176); margin-top: 2px;">PhD, MSc &amp; BSc</span>
+<span style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: rgb(240, 112, 127); margin-top: 10px;">Details<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" style="transform: rotate(0deg); transition: transform 0.2s;"><path d="M1 3L5 7L9 3" fill="none" stroke="#F0707F" stroke-width="1.6"></path></svg></span>
+</button>
+
+<button class="sc" aria-expanded="false" style="background: transparent;">
+<span style="display: block; font-family: Roboto, sans-serif; font-size: 48px; line-height: 1; color: rgb(240, 112, 127);">0</span>
+<span style="display: block; font-size: 13px; color: rgb(255, 255, 255); margin-top: 10px;">Countries</span>
+<span style="display: block; font-size: 12px; color: rgb(176, 176, 176); margin-top: 2px;">collaborations &amp; conferences</span>
+<span style="display: flex; align-items: center; gap: 6px; font-size: 11px; color: rgb(240, 112, 127); margin-top: 10px;">Details<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true" style="transform: rotate(0deg); transition: transform 0.2s;"><path d="M1 3L5 7L9 3" fill="none" stroke="#F0707F" stroke-width="1.6"></path></svg></span>
+</button>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0px auto; padding: 72px 32px 88px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 28px;">
+<div><div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; letter-spacing: 1.5px; color: rgb(163, 18, 42); margin-bottom: 10px;">NEWS</div><h2 style="font-family: Roboto, sans-serif; font-weight: 400; font-size: 40px; margin: 0px;">Latest news</h2></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px;">
+
+<button style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 14px; border-radius: 18px; cursor: pointer; border: 1px solid rgb(11, 11, 11); background: rgb(11, 11, 11); color: rgb(255, 255, 255);">All</button>
+
+<button style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 14px; border-radius: 18px; cursor: pointer; border: 1px solid rgb(204, 204, 204); background: rgb(255, 255, 255); color: rgb(11, 11, 11);">Publications</button>
+
+<button style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 14px; border-radius: 18px; cursor: pointer; border: 1px solid rgb(204, 204, 204); background: rgb(255, 255, 255); color: rgb(11, 11, 11);">Conferences</button>
+
+<button style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 14px; border-radius: 18px; cursor: pointer; border: 1px solid rgb(204, 204, 204); background: rgb(255, 255, 255); color: rgb(11, 11, 11);">Awards</button>
+
+<button style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 14px; border-radius: 18px; cursor: pointer; border: 1px solid rgb(204, 204, 204); background: rgb(255, 255, 255); color: rgb(11, 11, 11);">Grants</button>
+
+<button style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 14px; border-radius: 18px; cursor: pointer; border: 1px solid rgb(204, 204, 204); background: rgb(255, 255, 255); color: rgb(11, 11, 11);">Positions</button>
+
+</div>
+</div>
+<div style="border-top: 1px solid rgb(222, 222, 222);">
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0px; border-bottom: 1px solid rgb(222, 222, 222);">
+<div style="flex: 0 0 150px;"><div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(92, 92, 92);">November 2026</div><div style="font-size: 12px; font-weight: 600; color: rgb(163, 18, 42); margin-top: 4px;">Position</div></div>
+<div style="flex: 1 1 480px; min-width: 0px;"><div style="font-size: 17px; font-weight: 500; line-height: 1.45;">New postdoctoral position at Aalto University</div><div style="font-size: 15px; line-height: 1.6; color: rgb(92, 92, 92); margin-top: 4px;">Starting as a Postdoctoral Researcher at the Department of Chemistry and Materials Science (CMAT), Aalto University.</div></div>
+<a href="#" style="flex: 0 0 auto; align-self: center; font-size: 14px;">Read more</a>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0px; border-bottom: 1px solid rgb(222, 222, 222);">
+<div style="flex: 0 0 150px;"><div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(92, 92, 92);">October 2026</div><div style="font-size: 12px; font-weight: 600; color: rgb(163, 18, 42); margin-top: 4px;">Preprint</div></div>
+<div style="flex: 1 1 480px; min-width: 0px;"><div style="font-size: 17px; font-weight: 500; line-height: 1.45;">New preprint published on ChemRxiv</div><div style="font-size: 15px; line-height: 1.6; color: rgb(92, 92, 92); margin-top: 4px;">A preprint of our latest research, "Machine Learning for NMR Observables Sensitive to Nuclear Quantum Effects", is available on ChemRxiv.</div></div>
+<a href="https://doi.org/10.26434/chemrxiv.15011276/v1" style="flex: 0 0 auto; align-self: center; font-size: 14px;">Read more</a>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0px; border-bottom: 1px solid rgb(222, 222, 222);">
+<div style="flex: 0 0 150px;"><div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(92, 92, 92);">October 2026</div><div style="font-size: 12px; font-weight: 600; color: rgb(163, 18, 42); margin-top: 4px;">Publication</div></div>
+<div style="flex: 1 1 480px; min-width: 0px;"><div style="font-size: 17px; font-weight: 500; line-height: 1.45;">New paper in Phys. Chem. Chem. Phys.</div><div style="font-size: 15px; line-height: 1.6; color: rgb(92, 92, 92); margin-top: 4px;">Our paper, "Carbon Nanotube-Induced Magnetic Shielding Effects on 129Xe NMR from Equivariant Neural Networks" has been published in Phys. Chem. Chem. Phys..</div></div>
+<a href="https://doi.org/10.1039/D6CP03538H" style="flex: 0 0 auto; align-self: center; font-size: 14px;">Read more</a>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0px; border-bottom: 1px solid rgb(222, 222, 222);">
+<div style="flex: 0 0 150px;"><div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(92, 92, 92);">October 2026</div><div style="font-size: 12px; font-weight: 600; color: rgb(163, 18, 42); margin-top: 4px;">Preprint</div></div>
+<div style="flex: 1 1 480px; min-width: 0px;"><div style="font-size: 17px; font-weight: 500; line-height: 1.45;">New preprint published on ChemRxiv</div><div style="font-size: 15px; line-height: 1.6; color: rgb(92, 92, 92); margin-top: 4px;">A preprint of our latest research, "Machine Learning-Powered Simulations of Confinement-Driven 129Xe Nuclear Spin Relaxation", is available on ChemRxiv.</div></div>
+<a href="https://doi.org/10.26434/chemrxiv.15009993/v1" style="flex: 0 0 auto; align-self: center; font-size: 14px;">Read more</a>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0px; border-bottom: 1px solid rgb(222, 222, 222);">
+<div style="flex: 0 0 150px;"><div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(92, 92, 92);">August 2026</div><div style="font-size: 12px; font-weight: 600; color: rgb(163, 18, 42); margin-top: 4px;">Conference</div></div>
+<div style="flex: 1 1 480px; min-width: 0px;"><div style="font-size: 17px; font-weight: 500; line-height: 1.45;">Oral presentation at SMARTER 9 2026, Bayreuth, Germany</div><div style="font-size: 15px; line-height: 1.6; color: rgb(92, 92, 92); margin-top: 4px;">Presented our work titled "Machine Learning-Accelerated Molecular Dynamics and NMR Parameter Simulations in Porous Materials" at SMARTER 9 2026, Bayreuth, Germany.</div></div>
+<a href="https://www.smarter9.uni-bayreuth.de/en/index.html" style="flex: 0 0 auto; align-self: center; font-size: 14px;">Read more</a>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0px; border-bottom: 1px solid rgb(222, 222, 222);">
+<div style="flex: 0 0 150px;"><div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(92, 92, 92);">August 2026</div><div style="font-size: 12px; font-weight: 600; color: rgb(163, 18, 42); margin-top: 4px;">Preprint</div></div>
+<div style="flex: 1 1 480px; min-width: 0px;"><div style="font-size: 17px; font-weight: 500; line-height: 1.45;">New preprint published on ChemRxiv</div><div style="font-size: 15px; line-height: 1.6; color: rgb(92, 92, 92); margin-top: 4px;">A preprint of our latest research, "Carbon Nanotube-Induced Magnetic Shielding Effects on 129Xe NMR from Equivariant Neural Networks", is available on ChemRxiv.</div></div>
+<a href="https://doi.org/10.26434/chemrxiv.15007956/v2" style="flex: 0 0 auto; align-self: center; font-size: 14px;">Read more</a>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0px; border-bottom: 1px solid rgb(222, 222, 222);">
+<div style="flex: 0 0 150px;"><div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(92, 92, 92);">July 2026</div><div style="font-size: 12px; font-weight: 600; color: rgb(163, 18, 42); margin-top: 4px;">Conference</div></div>
+<div style="flex: 1 1 480px; min-width: 0px;"><div style="font-size: 17px; font-weight: 500; line-height: 1.45;">Poster presentation at EUROMAR 2026, Gothenburg, Sweden</div><div style="font-size: 15px; line-height: 1.6; color: rgb(92, 92, 92); margin-top: 4px;">Presented our work titled "Machine Learning-Accelerated Molecular Dynamics and NMR Parameter Simulations in Porous Materials" at EUROMAR 2026, Gothenburg, Sweden.</div></div>
+<a href="https://euromar2026.mkon.se/" style="flex: 0 0 auto; align-self: center; font-size: 14px;">Read more</a>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0px; border-bottom: 1px solid rgb(222, 222, 222);">
+<div style="flex: 0 0 150px;"><div style="font-family: &quot;Space Mono&quot;, monospace; font-size: 12px; color: rgb(92, 92, 92);">May 2026</div><div style="font-size: 12px; font-weight: 600; color: rgb(163, 18, 42); margin-top: 4px;">Conference</div></div>
+<div style="flex: 1 1 480px; min-width: 0px;"><div style="font-size: 17px; font-weight: 500; line-height: 1.45;">Contributed talk at CCD 2026, Helsinki, Finland</div><div style="font-size: 15px; line-height: 1.6; color: rgb(92, 92, 92); margin-top: 4px;">Presented our work titled "Understanding Host-Guest Interactions in Type-II Porous Liquids using Machine Learning-Accelerated Molecular and NMR Parameters Simulations" at CCD 2026, Helsinki, Finland.</div></div>
+<a href="https://www.helsinki.fi/en/conferences/computational-chemistry-days-2026" style="flex: 0 0 auto; align-self: center; font-size: 14px;">Read more</a>
+</div>
+
+</div>
+
+<button style="margin-top: 24px; font-family: Inter, sans-serif; font-size: 14px; min-height: 44px; padding: 8px 20px; border-radius: 6px; cursor: pointer; border: 1px solid rgb(11, 11, 11); background: rgb(255, 255, 255); color: rgb(11, 11, 11);">Show older news (16)</button>
+
+</section>
+
+<footer style="background: rgb(240, 240, 240); border-top: 1px solid rgb(222, 222, 222); color: rgb(38, 38, 38);">
+<div style="max-width: 1200px; margin: 0px auto; padding: 48px 32px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px; font-size: 14px; line-height: 1.75;">
+<div>
+<h4 style="margin: 0px 0px 12px; font-family: &quot;Space Mono&quot;, monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: rgb(163, 18, 42);">CONTACT</h4>
+<p style="margin: 0px;">Ouail Zakary</p>
+<a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a>
+</div>
+<div>
+<h4 style="margin: 0px 0px 12px; font-family: &quot;Space Mono&quot;, monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: rgb(163, 18, 42);">ADDRESS</h4>
+<p style="margin: 0px;">Dept. of Chemistry and Materials Science (CMAT)</p>
+<p style="margin: 0px;">School of Chemical Engineering</p>
+<p style="margin: 0px;">Aalto University</p>
+<p style="margin: 0px;">P.O. Box 11000, FI-00076 Aalto, Finland</p>
+</div>
+<div>
+<h4 style="margin: 0px 0px 12px; font-family: &quot;Space Mono&quot;, monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: rgb(163, 18, 42);">ACADEMIC PROFILES</h4>
+<div style="display: flex; flex-direction: column; gap: 6px;">
+<a class="pl" href="https://github.com/ozakary"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1a1a1a" aria-hidden="true" style="flex-shrink: 0;"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"></path></svg>GitHub: ozakary</a>
+<a class="pl" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex-shrink: 0;"><rect width="24" height="24" rx="3" fill="#E9711C"></rect><text x="2" y="17" font-size="11" font-weight="bold" font-family="Arial,sans-serif" fill="white">SC</text></svg>Scopus ID: 58662986700</a>
+<a class="pl" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex-shrink: 0;"><rect width="24" height="24" rx="3" fill="#5D4B9E"></rect><path d="M4 7 L8 17 L12 10 L16 17 L20 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg>ResearcherID: OSI-7733-2025</a>
+<a class="pl" href="https://orcid.org/0000-0002-7793-3306"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex-shrink: 0;"><circle cx="12" cy="12" r="12" fill="#A6CE39"></circle><circle cx="7.8" cy="6.5" r="1.4" fill="white"></circle><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"></rect><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"></rect><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"></path></svg>ORCID: 0000-0002-7793-3306</a>
+<a class="pl" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex-shrink: 0;"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"></path><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"></path><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"></line><circle cx="22" cy="15.5" r="1.8" fill="#FBBC04"></circle></svg>Google Scholar</a>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid rgb(222, 222, 222); padding: 16px 32px; text-align: center; font-size: 13px; color: rgb(92, 92, 92);">© 2026 Ouail Zakary · ozakary.github.io · <a href="outside-work.html" style="color: inherit;">Outside work</a></div>
+</footer>
+</div>
+</div>
 <noscript><p style="font-family: sans-serif; padding: 24px">This website needs JavaScript. Contact: <a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a></p></noscript>
 <template id="tpl-HeroCutoff">
 
@@ -122,7 +659,7 @@ a{color:#A3122A}a:hover{color:#0B0B0B}
 <header style="background: #0B0B0B; border-bottom: 1px solid #262626">
 <nav style="max-width: 1200px; margin: 0 auto; padding: 6px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px">
 <a href="index.html" style="font-family: 'Roboto', sans-serif; font-size: 21px; color: #FFFFFF; text-decoration: none; font-weight: 600">Ouail Zakary</a>
-<div style="display: flex; flex-wrap: wrap; gap: 4px 20px"><a class="nl" href="index.html" style="color: #FFFFFF; border-bottom: 2px solid #F0707F">Home</a><a class="nl" href="research.html" style="">Research</a><a class="nl" href="publications.html" style="">Publications</a><a class="nl" href="preprints.html" style="">Preprints</a><a class="nl" href="conferences.html" style="">Conferences</a><a class="nl" href="teaching.html" style="">Teaching</a><a class="nl" href="software.html" style="">Software</a><a class="nl" href="grants.html" style="">Grants &amp; Collaborations</a><a class="nl" href="cv.html" style="">CV</a></div>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 20px"><a class="nl" href="index.html" style="color: #FFFFFF; border-bottom: 2px solid #F0707F">Home</a><a class="nl" href="research.html" style="">Research</a><a class="nl" href="publications.html" style="">Publications</a><a class="nl" href="preprints.html" style="">Preprints</a><a class="nl" href="conferences.html" style="">Conferences</a><a class="nl" href="teaching.html" style="">Teaching</a><a class="nl" href="software.html" style="">Software</a><a class="nl" href="grants.html" style="">Grants &amp; Collaborations</a><a class="nl" href="cv.html" style="">CV</a><a class="nl" href="outside-work.html" style="">Outside work</a></div>
 </nav>
 </header>
 
