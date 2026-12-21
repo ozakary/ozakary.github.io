@@ -65,6 +65,10 @@
         }
         props[name] = v;
       }
+      // Links that leave the site open in a new tab
+      if (n.tag === 'a' && typeof props.href === 'string' && /^https?:\/\//.test(props.href) && props.href.indexOf(location.origin) !== 0 && !props.target) {
+        props.target = '_blank'; props.rel = 'noopener';
+      }
       out.push(h(n.tag, props, build(n.kids, scope, [])));
     }
     return out;
