@@ -1,546 +1,152 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Conferences — Ouail Zakary</title>
-  <link rel="stylesheet" href="css/style.css">
-  <style>
-    .b-oral       { background: #e8f2f7; color: #2d6a8a; }
-    .b-contributed{ background: #e8f5ee; color: #2d5a3d; }
-    .b-poster2    { background: #ede8f7; color: #4a3d7a; }
-    .b-invited    { background: #faeeda; color: #7a5a1a; }
-    .b-workshop   { background: #f5e8e8; color: #7a2d2d; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conferences | Ouail Zakary</title>
+<meta name="description" content="Conference contributions of Ouail Zakary.">
+<meta name="author" content="Ouail Zakary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&amp;family=Inter+Tight:wght@400;600&amp;family=Inter:ital,wght@0,400;0,500;0,600;1,400&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Source+Serif+4:ital,opsz,wght@1,8..60,400&amp;display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/site.css">
+<style>
+
+body{margin:0;background:#FFFFFF}
+a{color:#A3122A}a:hover{color:#0B0B0B}
+.lk{font-size:13px;color:#A3122A;text-decoration:none;border:1px solid #DEDEDE;padding:5px 10px;border-radius:5px;background:#FFFFFF;display:inline-block}
+.lk:hover{border-color:#A3122A;color:#0B0B0B}
+.chip{font-family:Inter,sans-serif;font-size:13px;min-height:36px;padding:6px 14px;border-radius:18px;cursor:pointer}
+.sl{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:1.5px;color:#A3122A;margin:0 0 14px}
+.hr{height:1px;background:#DEDEDE;margin:48px 0 32px}
+button:focus-visible,a:focus-visible{outline:2px solid #A3122A;outline-offset:2px}
+
+.pl{display:flex;align-items:center;gap:9px;color:#262626;text-decoration:none}.pl:hover{color:#A3122A}
+.nl{color:#B5B5B5;text-decoration:none;font-size:13px;padding:12px 0;display:inline-block}.nl:hover{color:#FFFFFF}
+.row{all:unset;box-sizing:border-box;display:flex;gap:20px;align-items:flex-start;width:100%;padding:20px 4px;cursor:pointer;flex-wrap:wrap}
+.row:hover .pm{background:#0B0B0B;color:#FFFFFF;border-color:#0B0B0B}
+.pm{flex-shrink:0;width:32px;height:32px;border-radius:50%;border:1px solid #CCCCCC;display:flex;align-items:center;justify-content:center;font-size:18px;color:#0B0B0B;background:#FFFFFF}
+.dot{cursor:pointer}
+</style>
 </head>
 <body>
+<div id="app"></div>
+<noscript><p style="font-family: sans-serif; padding: 24px">This website needs JavaScript. Contact: <a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a></p></noscript>
+<template id="tpl-Conferences">
 
-<nav class="sitenav">
-  <a class="sitenav-name" href="index.html">Ouail Zakary</a>
-  <div class="sitenav-links">
-    <a href="index.html">Home</a>
-    <a href="research.html">Research</a>
-    <a href="publications.html">Publications</a>
-    <a href="preprints.html">Preprints</a>
-    <a href="conferences.html" class="active">Conferences</a>
-    <a href="teaching.html">Teaching</a>
-    <a href="software.html">Software</a>
-    <a href="grants.html">Grants &amp; Collaborations</a>
-    <a href="cv.html">CV</a>
-  </div>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0B0B0B; background: #FFFFFF">
+<header style="background: #0B0B0B; border-bottom: 1px solid #262626">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 6px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px">
+<a href="index.html" style="font-family: 'Roboto', sans-serif; font-size: 21px; color: #FFFFFF; text-decoration: none; font-weight: 600">Ouail Zakary</a>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 20px"><a class="nl" href="index.html" style="">Home</a><a class="nl" href="research.html" style="">Research</a><a class="nl" href="publications.html" style="">Publications</a><a class="nl" href="preprints.html" style="">Preprints</a><a class="nl" href="conferences.html" style="color: #FFFFFF; border-bottom: 2px solid #F0707F">Conferences</a><a class="nl" href="teaching.html" style="">Teaching</a><a class="nl" href="software.html" style="">Software</a><a class="nl" href="grants.html" style="">Grants &amp; Collaborations</a><a class="nl" href="cv.html" style="">CV</a></div>
 </nav>
-
-<main>
-<div class="inner">
-  <h2>Conferences</h2>
-  <div class="page-sub">Research dissemination in national, regional, and international conferences</div>
-
-  <!-- ═══════ 2026 ═══════ -->  
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c01')" role="button" aria-expanded="false" id="btn-c01">
-      <div class="xmeta">
-        <div class="xnum">2026 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Machine Learning-Accelerated Molecular Dynamics and NMR Parameter Simulations in Porous Materials</div>
-        <div class="xauth"><strong>Ouail Zakary</strong></div>
-        <div class="xjrnl">SMARTER 9 &nbsp;·&nbsp; Bayreuth, Germany &nbsp;·&nbsp; 30/08-03/09/2024</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c01">+</span>
-    </div>
-    <div class="xbody" id="c01">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Porous materials (PMs) enable selective adsorption and chemical transformation of guest molecules, making them central to gas separation, catalysis, and energy storage. Their performance is governed by host-guest interactions, including binding sites, occupancies, and exchange dynamics, which remain poorly understood. Xenon NMR spectroscopy is a powerful tool for probing these interactions, as the isotope <sup>129</sup>Xe has a nuclear spin of 1/2 and a chemical shift highly sensitive to its local environment. However, extracting structural and dynamical information from <sup>129</sup>Xe spectra alone is challenging, making computational methods such as molecular dynamics (MD) simulations essential. These methods face an inherent accuracy-1efficiency tradeoff, as accurate ab initio MD is limited to picosecond timescales and small system sizes, while efficient classical MD sacrifice accuracy. Equivariant graph neural networks (EGNNs) have emerged as a promising solution, learning both interatomic potentials and NMR parameters at near-quantum-mechanical accuracy while maintaining high computational efficiency. Here, we present a dual-model EGNN approach consisting of (<i>i</i>) machine learning interatomic potentials that enable accurate and efficient MD simulations, and (<i>ii</i>) NMR machine learning models that predict magnetic shielding tensors efficiently and directly from MD trajectories. We apply this approach to porous liquids with porous organic cages (POCs) loaded with xenon gas, where we propose binding site models governing host-(POC) guest(xenon) interactions and exchange dynamics. The proposed models are supported by the good agreement between the computed and the experimental <sup>129</sup>Xe NMR data. This study show that our approach establishes EGNN-based modeling as a general tool for NMR interpretation at length and time scales previously out of reach</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.33446857" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.33446857</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c02')" role="button" aria-expanded="false" id="btn-c02">
-      <div class="xmeta">
-        <div class="xnum">2026 &nbsp;·&nbsp; Poster presentation</div>
-        <div class="xtitle">Machine Learning-Accelerated Molecular Dynamics and NMR Parameter Simulations in Porous Materials</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Perttu Lantto</div>
-        <div class="xjrnl">The 22<sup>st</sup> European Magnetic Resonance Congress (EUROMAR) &nbsp;·&nbsp; Gothenburg, Sweden &nbsp;·&nbsp; 28/06-02/07/2026</div>
-        <span class="xbadge b-poster2">Poster Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c02">+</span>
-    </div>
-    <div class="xbody" id="c02">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Porous materials (PMs) enable selective adsorption and chemical transformation of guest molecules, making them central to gas separation, catalysis, and energy storage. Their performance is governed by host-guest interactions, including binding sites, occupancies, and exchange dynamics, which remain poorly understood. Xenon NMR spectroscopy is a powerful tool for probing these interactions, as the <sup>129</sup>Xe isotope has a nuclear spin of 1/2 and a chemical shift highly sensitive to its local environment. However, extracting structural and dynamical information from <sup>129</sup>Xe spectra alone is challenging, making computational methods such as molecular dynamics (MD) simulations essential. These methods face an inherent accuracy-efficiency tradeoff, as accurate ab initio MD is limited to picosecond timescales and small system sizes, while efficient classical MD sacrifice accuracy. Equivariant graph neural networks (EGNNs) have emerged as a promising solution, learning both interatomic potentials and NMR parameters at near-quantum-mechanical accuracy while maintaining high computational efficiency. Here, we present a dual-model EGNN approach consisting of (<i>i</i>) machine learning interatomic potentials that enable accurate and efficient MD simulations, and (<i>ii</i>) NMR machine learning models that predict magnetic shielding tensors efficiently and directly from MD trajectories. We apply this approach to two porous materials, including porous liquids loaded with xenon gas, where we uncover three-site binding models and exchange dynamics, and xenon confined in carbon nanotubes, where nanotube geometry is shown to govern <sup>129</sup>Xe chemical shifts and diffusion. Our approach establishes EGNN-based modeling as a general tool for NMR interpretation at length and time scales previously out of reach.
-
+</header>
+<main style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 72px; box-sizing: border-box">
+<div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; margin-bottom: 10px">CONFERENCES</div>
+<h1 style="font-family: 'Roboto', sans-serif; font-weight: 400; font-size: 44px; margin: 0 0 8px">Conferences</h1>
+<p style="font-size: 16px; color: #5C5C5C; margin: 0 0 28px">Research dissemination in national, regional, and international conferences</p>
+<div style="display: flex; flex-wrap: wrap; gap: 18px 0; align-items: flex-end; margin-bottom: 26px">
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 0 28px 0 0"><span style="font-family: 'Roboto', sans-serif; font-size: 40px; line-height: 1">20</span><span style="display: flex; align-items: center; gap: 7px; font-size: 13px; color: #5C5C5C"><span style="width: 12px; height: 12px; border-radius: 50%; background: #0B0B0B;  box-sizing: border-box"></span>contributions in total</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 0 28px 0 0"><span style="font-family: 'Roboto', sans-serif; font-size: 40px; line-height: 1">11</span><span style="display: flex; align-items: center; gap: 7px; font-size: 13px; color: #5C5C5C"><span style="width: 12px; height: 12px; border-radius: 50%; background: #A3122A;  box-sizing: border-box"></span>oral presentations</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 0 28px 0 0"><span style="font-family: 'Roboto', sans-serif; font-size: 40px; line-height: 1">6</span><span style="display: flex; align-items: center; gap: 7px; font-size: 13px; color: #5C5C5C"><span style="width: 12px; height: 12px; border-radius: 50%; background: #707070; border: 1.5px solid #0B0B0B; box-sizing: border-box"></span>poster presentations</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px; padding: 0 28px 0 0"><span style="font-family: 'Roboto', sans-serif; font-size: 40px; line-height: 1">3</span><span style="display: flex; align-items: center; gap: 7px; font-size: 13px; color: #5C5C5C"><span style="width: 12px; height: 12px; border-radius: 50%; background: #B0B0B0;  box-sizing: border-box"></span>workshops</span></div>
 </div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.32895569" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.32895569</a>
-        </div>
-      </div>
-    </div>
-  </div>
 
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c03')" role="button" aria-expanded="false" id="btn-c03">
-      <div class="xmeta">
-        <div class="xnum">2026 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Understanding Host-Guest Interactions in Type-II Porous Liquids using Machine Learning-Accelerated Molecular and NMR Parameters Simulations</div>
-        <div class="xauth"><strong>Ouail Zakary</strong></div>
-        <div class="xjrnl">Computational Chemistry Days 2025 &nbsp;·&nbsp; Helsinki, Finland &nbsp;·&nbsp; 25–26/05/2026</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c03">+</span>
-    </div>
-    <div class="xbody" id="c03">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Porous materials (PMs) enable selective adsorption and transformation of guest molecules, making them key to gas separation, catalysis, and energy storage. Their performance depends on host–guest interactions, including binding sites, occupancies, and exchange dynamics, which remain difficult to characterize. Xenon NMR spectroscopy is a powerful probe, as <sup>129</sup>Xe has a spin of 1/2 and a chemical shift highly sensitive to its local environment. However, extracting structural and dynamical information from spectra alone is challenging, requiring complementary computational methods such as molecular dynamics (MD). These methods face a trade-off between accuracy and efficiency: ab initio MD is accurate but limited in scale and time, while classical MD is faster but less reliable. Equivariant graph neural networks (EGNNs) offer a solution to these limitations by learning interatomic potentials and NMR parameters with near-quantum accuracy and high efficiency. Here, we present a dual-model EGNN approach combining (<i>i</i>) machine-learned interatomic potentials for accurate MD simulations and (<i>ii</i>) ML-based NMR models that predict magnetic shielding tensors directly from MD trajectories. We apply this framework to model host (xenon gas)-guest (porous organic cages) dynamics in porous liquids under various thermodynamic conditions and with different solvents, revealing three-site binding, exchange dynamics, and solvent-dependent chemical shifts.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.32519391" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.32519391</a>
-        </div>
-      </div>
-    </div>
-  </div>
-  
-  <!-- ═══════ 2025 ═══════ -->
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c04')" role="button" aria-expanded="false" id="btn-c04">
-      <div class="xmeta">
-        <div class="xnum">2025 &nbsp;·&nbsp; Workshop</div>
-        <div class="xtitle">Electronic Structure Theory</div>
-        <div class="xauth"><strong>Ouail Zakary</strong></div>
-        <div class="xjrnl">Winter School in Theoretical Chemistry 2025 &nbsp;·&nbsp; Helsinki, Finland &nbsp;·&nbsp; 15–18/12/2025</div>
-        <span class="xbadge b-workshop">Workshop</span>
-      </div>
-      <span class="xtog" id="xi-c04">+</span>
-    </div>
-    <div class="xbody" id="c04">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Winter school covering advanced topics in electronic structure theory.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="http://www.chem.helsinki.fi/ws2025.html" target="_blank" rel="noopener">Workshop page</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c05')" role="button" aria-expanded="false" id="btn-c05">
-      <div class="xmeta">
-        <div class="xnum">2025 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Equivariant Neural Networks Reveal How Host–Guest Interactions Shape Xenon NMR Chemical Shift in Porous Organic Cages</div>
-        <div class="xauth"><strong>Ouail Zakary</strong></div>
-        <div class="xjrnl">The 21<sup>st</sup> European Magnetic Resonance Congress (EUROMAR) &nbsp;·&nbsp; Oulu, Finland &nbsp;·&nbsp; 06–10/07/2025</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c05">+</span>
-    </div>
-    <div class="xbody" id="c05">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Porous materials serve diverse applications like molecular separations and catalysis, offering energy-efficient methods for capturing greenhouse gases and valuable noble gases including xenon. Despite its importance in medicine and nuclear processes, xenon extraction remains challenging due to its low atmospheric concentration (0.087 ppm) and inertness. In this work, we present two complementary machine learning (ML) models: (1) an ML interatomic potential (MLIP) obtained by training E3-equivariant graph neural network (GNN), Allegro, on a PBE-D4 theory-level dataset; and (2) an NMR-ML model obtained by training the invariant GNN, SchNet, on a PBE-(SVP,TZVP)/BHandHLYP-SVP theory-level dataset. The MLIP model enables accurate, data-efficient, and transferable large-scale molecular dynamics simulations and the NMR-ML model enables predicting Xe NMR chemical shifts, providing microscopic interpretations of experimental <sup>129</sup>Xe NMR observations.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://cc.oulu.fi/~nmrwww/euromar2025/scientific_programme.html" target="_blank" rel="noopener">Conference programme</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c06')" role="button" aria-expanded="false" id="btn-c06">
-      <div class="xmeta">
-        <div class="xnum">2025 &nbsp;·&nbsp; Poster presentation</div>
-        <div class="xtitle">Host-Guest Dynamics in Porous Liquids Modeled Using E(3)-Equivariant Neural Networks</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Perttu Lantto</div>
-        <div class="xjrnl">The 13<sup>th</sup> Triennial Congress of the World Association of Theoretical and Computational Chemists (WATOC 2025) &nbsp;·&nbsp; Oslo, Norway &nbsp;·&nbsp; 21–27/06/2025</div>
-        <span class="xbadge b-poster2">Poster Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c06">+</span>
-    </div>
-    <div class="xbody" id="c06">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Porous organic cages (POCs) in porous liquids (PLs) offer promising platforms for selective Xe capture. Understanding Xe binding and dynamics in these systems is crucial for material design. While DFT-based molecular dynamics (MD) accurately models these interactions, it is computationally prohibitive for large systems. Machine learning interatomic potentials (MLIPs), particularly neural networks like Allegro, provide a scalable alternative. We present an MLIP trained on DFT-D4 theory-level data for PLs and POCs with Xe, covering over 1.8 million atoms across varied structures. Furthermore, we train an invariant SchNet model to predict <sup>129</sup>Xe NMR magnetic shielding tensors, offering microscopic insights into static NMR spectra and dynamic relaxation behaviors.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.28684814.v1" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.28684814.v1</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c07')" role="button" aria-expanded="false" id="btn-c07">
-      <div class="xmeta">
-        <div class="xnum">2025 &nbsp;·&nbsp; Poster presentation</div>
-        <div class="xtitle">Local E(3)-Equivariant Neural Network Force Field for Modeling Host-Guest Interactions in Xenon-Based Porous Organic Cages</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Perttu Lantto</div>
-        <div class="xjrnl">Computational Chemistry Days 2025 &nbsp;·&nbsp; Espoo, Finland &nbsp;·&nbsp; 02–03/06/2025</div>
-        <span class="xbadge b-poster2">Poster Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c07">+</span>
-    </div>
-    <div class="xbody" id="c07">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Porous organic cages (POCs) in porous liquids (PLs) offer promising platforms for selective Xe capture. Understanding Xe binding and dynamics in these systems is crucial for material design. While DFT-based molecular dynamics (MD) accurately models these interactions, it is computationally prohibitive for large systems. Machine learning interatomic potentials (MLIPs), particularly neural networks like Allegro, provide a scalable alternative. We present an MLIP trained on DFT-D4 theory-level data for PLs and POCs with Xe, covering over 1.8 million atoms across varied structures. Furthermore, we train an invariant SchNet model to predict <sup>129</sup>Xe NMR magnetic shielding tensors, offering microscopic insights into static NMR spectra and dynamic relaxation behaviors.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.28684814.v1" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.28684814.v1</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c08')" role="button" aria-expanded="false" id="btn-c08">
-      <div class="xmeta">
-        <div class="xnum">2025 &nbsp;·&nbsp; Poster presentation</div>
-        <div class="xtitle">Machine Learning Driven Approach for Modeling Host-Guest Dynamics in Xenon-Based Porous Liquids</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Perttu Lantto</div>
-        <div class="xjrnl">Physics Days 2025 &nbsp;·&nbsp; Oulu, Finland &nbsp;·&nbsp; 26–28/03/2025</div>
-        <span class="xbadge b-poster2">Poster Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c08">+</span>
-    </div>
-    <div class="xbody" id="c08">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Porous materials serve diverse applications like molecular separations and catalysis, offering an energy-efficient method for capturing greenhouse gases (CO<sub>2</sub> and CH<sub>4</sub>) and valuable noble gases (Xe, Ar, and Kr). Xenon — vital in optics, medicine, and nuclear fission processes — poses extraction challenges due to its low atmospheric abundance (0.087 ppm by volume) and inertness, driving high commercial costs. The recent development of porous liquids (PLs) with cavities formed by porous organic cages (POCs) has shown promise in addressing these challenges. Here, we present an MLIP model constructed using Allegro, trained on DFT-D4 level energies, forces, and virials of structures comprising 600 to 1170 atoms. The dataset encompasses 1.8 million atoms with 12.5 million data points. The MLIP will be applied to provide microscopic interpretation of experimental <sup>129</sup>Xe NMR observations via an ML model for magnetic shielding tensors.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.28684814.v1" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.28684814.v1</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ═══════ 2024 ═══════ -->
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c09')" role="button" aria-expanded="false" id="btn-c09">
-      <div class="xmeta">
-        <div class="xnum">2024 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Efficient and Accurate Local Equivariant Deep Neural Network Interatomic Potential for Large-Scale Porous Liquids Simulations</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Perttu Lantto</div>
-        <div class="xjrnl">Winter School in Theoretical Chemistry 2024 &nbsp;·&nbsp; Helsinki, Finland &nbsp;·&nbsp; 09–12/12/2024</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c09">+</span>
-    </div>
-    <div class="xbody" id="c09">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Porous materials serve diverse applications like molecular separations and catalysis, offering an energy-efficient method for capturing greenhouse gases and valuable noble gases. Here, we present an MLIP model constructed using the local equivariant deep NN architecture, Allegro. This model was trained on energies, forces, and virials computed at the DFT-D4 level with PBE functional, from a dataset comprising over 1600 structures of 600 to 1170 atoms (H, C, N, O, F, Cl, and Xe). The dataset encompasses 1.8 million atoms with 12.5 million data points. The MLIP will be applied to provide microscopic interpretation of experimental <sup>129</sup>Xe NMR observations via an ML shielding tensor model trained on the same dataset.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="http://www.chem.helsinki.fi/ws2024.html" target="_blank" rel="noopener">Workshop page</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c10')" role="button" aria-expanded="false" id="btn-c10">
-      <div class="xmeta">
-        <div class="xnum">2024 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Efficient and Accurate Local Equivariant Deep Neural Network Interatomic Potential for Large-Scale Porous Liquids Simulations</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Perttu Lantto</div>
-        <div class="xjrnl">Magnetic Resonance in Porous Media 16 (MRPM) &nbsp;·&nbsp; Tromsø, Norway &nbsp;·&nbsp; 26–30/08/2024</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c10">+</span>
-    </div>
-    <div class="xbody" id="c10">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Porous materials serve diverse applications like molecular separations and catalysis, offering an energy-efficient method for capturing greenhouse gases and valuable noble gases. Here, we present an MLIP model constructed using Allegro, trained on energies, forces, and virials at the DFT-D4 level with PBE functional. The dataset comprises over 1600 structures of 600 to 1170 atoms, encompassing 1.8 million atoms and 12.5 million data points covering TBA-type, HAP-type, and DCT-type PLs as well as CC3 POCs with Xe atoms inside or near the cavities. The MLIP will be paired with an ML model for magnetic shielding tensors to provide microscopic interpretation of experimental <sup>129</sup>Xe NMR observations at both static spectral and dynamic relaxation levels.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.27106033.v2" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.27106033.v2</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c11')" role="button" aria-expanded="false" id="btn-c11">
-      <div class="xmeta">
-        <div class="xnum">2024 &nbsp;·&nbsp; Workshop</div>
-        <div class="xtitle">Machine Learning of First Principles Observables</div>
-        <div class="xauth"><strong>Ouail Zakary</strong></div>
-        <div class="xjrnl">Centre Européen de Calcul Atomique et Moléculaire (CECAM) &nbsp;·&nbsp; Berlin, Germany &nbsp;·&nbsp; 08–12/07/2024</div>
-        <span class="xbadge b-workshop">Workshop</span>
-      </div>
-      <span class="xtog" id="xi-c11">+</span>
-    </div>
-    <div class="xbody" id="c11">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Recently, Machine Learning (ML) methods have penetrated almost all research areas in materials modelling and high-throughput materials screening. The ML triumph has so far mainly focused on developing surrogate models for the potential energy surface with superior computational efficiency while retaining first principles accuracy. The approach to learn observable properties directly is just emerging and is challenged by several issues. This event is meant to support the development of a new collaborative, international network connecting different fields of research and integrating the young researchers community with the help of a scientifically diverse, interactive workshop.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://www.cecam.org/workshop-details/machine-learning-of-first-principles-observables-1322" target="_blank" rel="noopener">Workshop page</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c12')" role="button" aria-expanded="false" id="btn-c12">
-      <div class="xmeta">
-        <div class="xnum">2024 &nbsp;·&nbsp; Poster presentation</div>
-        <div class="xtitle">Combining Molecular Dynamics with Deep Neural Network Architectures for Realistic Simulations of Porous Liquids</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Perttu Lantto</div>
-        <div class="xjrnl">The 20<sup>th</sup> European Magnetic Resonance Congress (EUROMAR) &nbsp;·&nbsp; Bilbao, Spain &nbsp;·&nbsp; 30/06–04/07/2024</div>
-        <span class="xbadge b-poster2">Poster Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c12">+</span>
-    </div>
-    <div class="xbody" id="c12">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Porous materials serve diverse applications, including molecular separations and catalysis, facilitating the efficient capture of greenhouse gases (CO<sub>2</sub> and CH<sub>4</sub>) and valuable noble gases (Xe, Ar, and Kr). Porous liquids (PLs) with porous organic cages (POCs) offer a promising solution to xenon isolation challenges. We introduce precise and data-efficient MLIP models developed using Allegro, trained on DFT-level energies, forces, and virials in structures comprising 600 to 1170 atoms. The dataset comprises 1.7 million atoms and 12 million data points. The MLIP models enable simulations of large-scale porous liquids under realistic physicochemical conditions, facilitating microscopic interpretation of experimental Xe NMR data at both static and dynamic levels.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.27105562.v2" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.27105562.v2</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c13')" role="button" aria-expanded="false" id="btn-c13">
-      <div class="xmeta">
-        <div class="xnum">2024 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Scalable, Accurate, and Data-Efficient Machine Learning Potential Models for Realistic Simulations of Porous Materials</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Perttu Lantto</div>
-        <div class="xjrnl">Chemical Solutions for Biological Challenges (CSBC) &nbsp;·&nbsp; Turku, Finland &nbsp;·&nbsp; 10–12/06/2024</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c13">+</span>
-    </div>
-    <div class="xbody" id="c13">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Various applications benefit from porous materials, such as molecular separations and catalysis, enabling the efficient capture of greenhouse gases (CO<sub>2</sub> and CH<sub>4</sub>) and valuable noble gases (Xe, Ar, and Kr). Porous liquids (PLs) with cavities formed by porous organic cages (POCs) show promise in addressing xenon isolation challenges. Here, we present accurate and data-efficient MLIP models built using Allegro, a local equivariant deep NN architecture, trained on DFT-level data covering structures with 600 to 1170 atoms (H, C, N, O, F, Cl, Xe), totaling 1.6 million atoms with 11.2 million data points. The MLIP models enable simulating large-scale porous liquids at realistic physicochemical conditions and provide microscopic interpretation of experimental Xe NMR data at both static and dynamic levels.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.27105937.v2" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.27105937.v2</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c14')" role="button" aria-expanded="false" id="btn-c14">
-      <div class="xmeta">
-        <div class="xnum">2024 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Modeling Porous Liquids with Machine-Learning-Assisted Molecular Dynamics</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Perttu Lantto</div>
-        <div class="xjrnl">Computational Chemistry Days (CCD) &nbsp;·&nbsp; Jyväskylä, Finland &nbsp;·&nbsp; 27–28/05/2024</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c14">+</span>
-    </div>
-    <div class="xbody" id="c14">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Diverse applications benefit from porous materials, such as molecular separations and catalysis, enabling the efficient capture of greenhouse gases and valuable noble gases. Porous liquids (PLs) incorporating cavities formed by porous organic cages (POCs) show promise in addressing xenon isolation challenges. In this work, we present accurate and data-efficient MLIP models built using Allegro, trained on DFT-level data covering structures with 600 to 1170 atoms (H, C, N, O, F, Cl, Xe), totaling 1.7 million atoms with around 12 million data points. The MLIP models enable simulating large-scale porous liquids at realistic physicochemical conditions and provide microscopic interpretation of experimental <sup>129</sup>Xe NMR data at both static and dynamic levels.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.27105913.v1" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.27105913.v1</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ═══════ 2023 ═══════ -->
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c15')" role="button" aria-expanded="false" id="btn-c15">
-      <div class="xmeta">
-        <div class="xnum">2023 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Towards a Complete Structural Description of Disordered Inorganic Fluorides: The Crucial Role of Solid State NMR and DFT Calculations</div>
-        <div class="xauth"><strong>Ouail Zakary</strong></div>
-        <div class="xjrnl">JED – 3MG, Journée de l'École Doctorale &nbsp;·&nbsp; Nantes, France &nbsp;·&nbsp; 25/05/2023</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c15">+</span>
-    </div>
-    <div class="xbody" id="c15">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Numerous studies have been conducted on inorganic oxy-hydroxy-fluoride compounds with the aim of determining their physicochemical properties. Their crystalline structures are of particular interest, yet conventional diffraction techniques are unable to distinguish between O and F atoms. Solid-state NMR spectroscopy (ss-NMR), coupled with DFT calculations, brings forth accurate modeling of the crystal structure. Herein, we present results for oxy-trifluoride of niobium and tantalum MOF<sub>3</sub> (M = Nb, Ta) and the Hexagonal-Tungsten-Bronze phase of TiOF<sub>2</sub> (HTB-TiOF<sub>2</sub>). Their structures, which show correlated disorder, were precisely modelled using X-Ray Powder Diffraction, <sup>1</sup>H and <sup>19</sup>F MAS ss-NMR and DFT calculations.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.27115360.v2" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.27115360.v2</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ═══════ 2022 ═══════ -->
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c16')" role="button" aria-expanded="false" id="btn-c16">
-      <div class="xmeta">
-        <div class="xnum">2022 &nbsp;·&nbsp; Workshop</div>
-        <div class="xtitle">Moving Ions with VASP</div>
-        <div class="xauth"><strong>Ouail Zakary</strong></div>
-        <div class="xjrnl">University of Vienna &nbsp;·&nbsp; Online (Zoom) &nbsp;·&nbsp; 27–30/09/2022</div>
-        <span class="xbadge b-workshop">Workshop</span>
-      </div>
-      <span class="xtog" id="xi-c16">+</span>
-    </div>
-    <div class="xbody" id="c16">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">In 4 days of lectures and hands-on sessions, this workshop covers ab-initio molecular dynamics, machine learning force fields, structure prediction, and phonons. During the hands-on sessions, participants learn to perform ab-initio simulations using the Vienna Ab-initio Simulation Package (VASP), with an opportunity to meet the VASP development team directly.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://www.vasp.at/info/post/moving-ions-workshop-2022/" target="_blank" rel="noopener">Workshop page</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c17')" role="button" aria-expanded="false" id="btn-c17">
-      <div class="xmeta">
-        <div class="xnum">2022 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Structural Modeling of O/F Correlated Disorder in NbOF<sub>3</sub> and TaOF<sub>3</sub></div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Monique Body, Thibault Charpentier, Vincent Sarou-Kanian, Christophe Legein</div>
-        <div class="xjrnl">Alpine Conference on Magnetic Resonance on Solids &nbsp;·&nbsp; Chamonix-Mont-Blanc, France &nbsp;·&nbsp; 4–8/09/2022</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c17">+</span>
-    </div>
-    <div class="xbody" id="c17">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Inorganic oxyfluorides are heteroanionic inorganic compounds that present interesting physical properties. Due to similar anion size, oxide and fluoride anions can occupy the same crystallographic sites. Since O and F atoms have quasi-similar scattering factors, structural modeling of disordered inorganic oxyfluorides is challenging using X-ray diffraction techniques. The high sensitivity of solid-state NMR spectroscopy to local environment makes it an ideal tool for disordered solids. In this study, the structures of NbOF<sub>3</sub> and TaOF<sub>3</sub> were revised using X-ray powder diffraction and <sup>19</sup>F MAS ss-NMR. Ten possible 2×2×1 supercells were built and DFT optimized. The resulting agreement between experimental and theoretical <sup>19</sup>F isotropic chemical shifts validates these ten models as accurate descriptions of the disorder in the studied structures.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.27111496.v2" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.27111496.v2</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c18')" role="button" aria-expanded="false" id="btn-c18">
-      <div class="xmeta">
-        <div class="xnum">2022 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Caractérisations et modélisations structurales de fluorures inorganiques désordonnés : apports de la RMN du solide et des calculs DFT</div>
-        <div class="xauth">Christophe Legein, Monique Body, <strong>Ouail Zakary</strong>, Jérôme Lhoste, Franck Fayon, Damien Dambournet</div>
-        <div class="xjrnl">Colloque Français de Chimie du Fluor (CFCF) &nbsp;·&nbsp; Forges-les-Eaux, France &nbsp;·&nbsp; 16–19/05/2022</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c18">+</span>
-    </div>
-    <div class="xbody" id="c18">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Cette communication illustre, par quelques exemples tirés de nos travaux récents, l'apport de la RMN du solide et de la modélisation par DFT des paramètres RMN, à la description structurale de fluorures inorganiques désordonnés. La RMN de <sup>19</sup>F a permis d'identifier et quantifier les divers environnements du fluor dans une anatase hydroxyfluorée lacunaire cationique. Les structures des isotypes NbO<sub>2</sub>F et TaO<sub>2</sub>F d'une part, et NbOF<sub>3</sub> et TaOF<sub>3</sub> d'autre part, ont été modélisées à l'aide de supermailles permettant de satisfaire les désordres corrélés qui les caractérisent. Les paramètres RMN de <sup>19</sup>F calculés à partir de ces modèles, en très bon accord avec les paramètres expérimentaux, valident ces modèles structuraux.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://hal.science/hal-05287392v1" target="_blank" rel="noopener">HAL: hal-05287392</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ═══════ 2021 ═══════ -->
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c19')" role="button" aria-expanded="false" id="btn-c19">
-      <div class="xmeta">
-        <div class="xnum">2021 &nbsp;·&nbsp; Oral presentation</div>
-        <div class="xtitle">Structural Modeling of Disordered Inorganic Oxyfluorides by Coupling Solid State NMR and DFT Calculations</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Thibault Charpentier, Monique Body, Christophe Legein</div>
-        <div class="xjrnl">Réunion RMN Grand Bassin Parisien &nbsp;·&nbsp; Orsay, France &nbsp;·&nbsp; 19/11/2021</div>
-        <span class="xbadge b-oral">Oral Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c19">+</span>
-    </div>
-    <div class="xbody" id="c19">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">Tantalum and niobium oxyfluorides are heteroanionic inorganic compounds that present interesting physical properties. Structural modeling of inorganic disordered oxyfluorides is challenging since their anionic disorder is difficult to characterize using conventional diffraction techniques — O and F atoms are indistinguishable due to quasi-similar scattering factors. Solid-state NMR spectroscopy (ss-NMR) sensitivity to short-range environmental effects, coupled with DFT calculations, brings forth accurate structural solutions. In this study, the structure of NbOF<sub>3</sub> and TaOF<sub>3</sub> was precisely modeled using X-ray powder diffraction, <sup>19</sup>F and <sup>1</sup>H MAS ss-NMR and DFT calculations, unambiguously establishing the existence of one-dimensional strings of correlated O/F disorder along &lt;100&gt; and &lt;010&gt; directions.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.27111955.v2" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.27111955.v2</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('c20')" role="button" aria-expanded="false" id="btn-c20">
-      <div class="xmeta">
-        <div class="xnum">2021 &nbsp;·&nbsp; Poster presentation</div>
-        <div class="xtitle">Structural Modeling of Disordered Inorganic Fluorides</div>
-        <div class="xauth"><strong>Ouail Zakary</strong>, Monique Body, Christophe Legein</div>
-        <div class="xjrnl">JED – 3M445, Journée de l'École Doctorale &nbsp;·&nbsp; Le Mans, France &nbsp;·&nbsp; 27–28/05/2021</div>
-        <span class="xbadge b-poster2">Poster Presentation</span>
-      </div>
-      <span class="xtog" id="xi-c20">+</span>
-    </div>
-    <div class="xbody" id="c20">
-      <div class="pub-inner">
-        <div class="albl">Abstract</div>
-        <div class="atxt">De nombreux matériaux cristallisés présentent un désordre de nature chimique (sites cristallographiques occupés à la fois par des atomes de natures différentes ou des lacunes) ou topologique et des propriétés physiques intéressantes. Pour mieux comprendre et améliorer ces propriétés, une description structurale de ces matériaux est nécessaire. La sensibilité de la Résonance Magnétique Nucléaire (RMN) à l'environnement local du noyau sondé en fait une sonde idéale pour les solides désordonnés. Des informations structurales précises peuvent en être extraites en confrontant résultats expérimentaux et calculs DFT issus de modèles structuraux, des supermailles reflétant à la fois les caractères périodiques et désordonnés du matériau. Ma thèse vise à décrire aussi précisément que possible la structure de (halogéno)-(hydroxy)-(oxy)-fluorures inorganiques désordonnés d'intérêt.</div>
-        <div class="xlinks">
-          <a class="xl doi" href="https://doi.org/10.6084/m9.figshare.27115426.v1" target="_blank" rel="noopener">DOI: 10.6084/m9.figshare.27115426.v1</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 6px">
+<sc-for list="{{chips}}" as="c" hint-placeholder-count="4"><button class="chip" onClick="{{c.pick}}" style="border: 1px solid {{c.bd}}; background: {{c.bg}}; color: {{c.fg}}">{{c.label}}</button></sc-for>
+</div>
+<div style="max-width: 1000px">
+<sc-for list="{{items}}" as="p" hint-placeholder-count="5">
+<sc-if value="{{p.showYear}}" hint-placeholder-val="{{ true }}"><div style="font-family: 'Roboto', sans-serif; font-size: 30px; color: #737373; margin: 30px 0 2px">{{p.year}}</div></sc-if>
+<div style="border-top: 1px solid #DEDEDE">
+<button class="row" onClick="{{p.toggle}}" aria-expanded="{{p.open}}">
+<span style="flex: 0 0 130px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #5C5C5C">{{p.date}}</span><span style="display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: #0B0B0B"><span style="width: 10px; height: 10px; border-radius: 50%; background: {{p.fill}}; border: 1px solid #0B0B0B"></span>{{p.type}}</span></span>
+<span style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 5px">
+<span style="font-family: 'Roboto', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.35; color: #0B0B0B">{{p.title}}</span>
+<span style="font-size: 14px; color: #3B3B3B">{{p.pre}}<b style="color: #0B0B0B">{{p.me}}</b>{{p.post}}</span>
+<span style="font-size: 14px; color: #3B3B3B"><i>{{p.venue}}</i> · {{p.place}}</span>
+</span>
+<span class="pm" aria-hidden="true">{{p.sign}}</span>
+</button>
+<sc-if value="{{p.open}}" hint-placeholder-val="{{ false }}">
+<div style="margin: 0 0 22px 150px; padding: 16px 18px; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 8px">
+<div style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; color: #A3122A; margin-bottom: 8px">ABSTRACT</div>
+<p style="font-size: 14px; line-height: 1.7; color: #3B3B3B; margin: 0 0 14px">{{p.abs}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><sc-for list="{{p.links}}" as="l" hint-placeholder-count="1"><a class="lk" href="{{l.u}}">{{l.t}}</a></sc-for></div>
+</div>
+</sc-if>
+</div>
+</sc-for>
 </div>
 </main>
-
-<footer class="footer">
-  <div class="fs">
-    <h4>Contact</h4>
-    <p>Ouail Zakary</p>
-    <a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a>
-  </div>
-  <div class="fs">
-    <h4>Address</h4>
-    <p>Dept. of Chemistry and Materials Science (CMAT)</p>
-    <p>School of Chemical Engineering</p>
-    <p>Aalto University</p>
-    <p>P.O. Box 11000, FI-00076 Aalto, Finland</p>
-  </div>
-  <div class="fs">
-    <h4>Academic profiles</h4>
-    <a class="profile-link" href="https://github.com/ozakary" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="#1a1a1a" style="flex-shrink:0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-      GitHub: ozakary
-    </a>
-    <a class="profile-link" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect width="24" height="24" rx="3" fill="#E9711C"/><text x="2" y="17" font-size="11" font-weight="bold" font-family="Arial,sans-serif" fill="white">SC</text></svg>
-      Scopus ID: 58662986700
-    </a>
-    <a class="profile-link" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect width="24" height="24" rx="3" fill="#5D4B9E"/><path d="M4 7 L8 17 L12 10 L16 17 L20 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-      ResearcherID: OSI-7733-2025
-    </a>
-    <a class="profile-link" href="https://orcid.org/0000-0002-7793-3306" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.4" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-      ORCID: 0000-0002-7793-3306
-    </a>
-    <a class="profile-link" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"/><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"/><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="15.5" r="1.8" fill="#FBBC04"/></svg>
-      Google Scholar
-    </a>
-  </div>
+<footer style="background: #F0F0F0; border-top: 1px solid #DEDEDE; color: #262626">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px; font-size: 14px; line-height: 1.75">
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">CONTACT</h4>
+<p style="margin: 0">Ouail Zakary</p>
+<a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a>
+</div>
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">ADDRESS</h4>
+<p style="margin: 0">Dept. of Chemistry and Materials Science (CMAT)</p>
+<p style="margin: 0">School of Chemical Engineering</p>
+<p style="margin: 0">Aalto University</p>
+<p style="margin: 0">P.O. Box 11000, FI-00076 Aalto, Finland</p>
+</div>
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">ACADEMIC PROFILES</h4>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a class="pl" href="https://github.com/ozakary"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1a1a1a" style="flex-shrink: 0" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"></path></svg>GitHub: ozakary</a>
+<a class="pl" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#E9711C"></rect><text x="2" y="17" font-size="11" font-weight="bold" font-family="Arial,sans-serif" fill="white">SC</text></svg>Scopus ID: 58662986700</a>
+<a class="pl" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#5D4B9E"></rect><path d="M4 7 L8 17 L12 10 L16 17 L20 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg>ResearcherID: OSI-7733-2025</a>
+<a class="pl" href="https://orcid.org/0000-0002-7793-3306"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"></circle><circle cx="7.8" cy="6.5" r="1.4" fill="white"></circle><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"></rect><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"></rect><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"></path></svg>ORCID: 0000-0002-7793-3306</a>
+<a class="pl" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"></path><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"></path><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"></line><circle cx="22" cy="15.5" r="1.8" fill="#FBBC04"></circle></svg>Google Scholar</a>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid #DEDEDE; padding: 16px 32px; text-align: center; font-size: 13px; color: #5C5C5C">© 2026 Ouail Zakary · ozakary.github.io · <a href="outside-work.html" style="color: inherit">Outside work</a></div>
 </footer>
-<div class="fbot">© 2026 Ouail Zakary &nbsp;·&nbsp; ozakary.github.io</div>
-
+</div>
+</template>
+<script src="js/preact.min.js"></script>
+<script src="js/dc.js"></script>
 <script>
-function xToggle(id) {
-  var body = document.getElementById(id);
-  var icon = document.getElementById('xi-' + id);
-  var btn  = document.getElementById('btn-' + id);
-  var open = body.classList.contains('open');
-  body.classList.toggle('open', !open);
-  icon.textContent = open ? '+' : '−';
-  btn.setAttribute('aria-expanded', String(!open));
+DC.def("Conferences", {"$preview": {"width": 1440, "height": 3800}, "ev": {"editor": null, "default": [{"year": "2026", "type": "Oral presentation", "kind": "oral", "title": "Machine Learning-Accelerated Molecular Dynamics and NMR Parameter Simulations in Porous Materials", "pre": "", "me": "Ouail Zakary", "post": "", "venue": "SMARTER 9", "place": "Bayreuth, Germany", "date": "30/08-03/09/2024", "abs": "Porous materials (PMs) enable selective adsorption and chemical transformation of guest molecules, making them central to gas separation, catalysis, and energy storage. Their performance is governed by host-guest interactions, including binding sites, occupancies, and exchange dynamics, which remain poorly understood. Xenon NMR spectroscopy is a powerful tool for probing these interactions, as the isotope ¹²⁹Xe has a nuclear spin of 1/2 and a chemical shift highly sensitive to its local environment. However, extracting structural and dynamical information from ¹²⁹Xe spectra alone is challenging, making computational methods such as molecular dynamics (MD) simulations essential. These methods face an inherent accuracy-1efficiency tradeoff, as accurate ab initio MD is limited to picosecond timescales and small system sizes, while efficient classical MD sacrifice accuracy. Equivariant graph neural networks (EGNNs) have emerged as a promising solution, learning both interatomic potentials and NMR parameters at near-quantum-mechanical accuracy while maintaining high computational efficiency. Here, we present a dual-model EGNN approach consisting of (i) machine learning interatomic potentials that enable accurate and efficient MD simulations, and (ii) NMR machine learning models that predict magnetic shielding tensors efficiently and directly from MD trajectories. We apply this approach to porous liquids with porous organic cages (POCs) loaded with xenon gas, where we propose binding site models governing host-(POC) guest(xenon) interactions and exchange dynamics. The proposed models are supported by the good agreement between the computed and the experimental ¹²⁹Xe NMR data. This study show that our approach establishes EGNN-based modeling as a general tool for NMR interpretation at length and time scales previously out of reach", "links": [{"t": "DOI: 10.6084/m9.figshare.33446857", "u": "https://doi.org/10.6084/m9.figshare.33446857"}], "mo": 8}, {"year": "2026", "type": "Poster presentation", "kind": "poster", "title": "Machine Learning-Accelerated Molecular Dynamics and NMR Parameter Simulations in Porous Materials", "pre": "", "me": "Ouail Zakary", "post": ", Perttu Lantto", "venue": "The 22st European Magnetic Resonance Congress (EUROMAR)", "place": "Gothenburg, Sweden", "date": "28/06-02/07/2026", "abs": "Porous materials (PMs) enable selective adsorption and chemical transformation of guest molecules, making them central to gas separation, catalysis, and energy storage. Their performance is governed by host-guest interactions, including binding sites, occupancies, and exchange dynamics, which remain poorly understood. Xenon NMR spectroscopy is a powerful tool for probing these interactions, as the ¹²⁹Xe isotope has a nuclear spin of 1/2 and a chemical shift highly sensitive to its local environment. However, extracting structural and dynamical information from ¹²⁹Xe spectra alone is challenging, making computational methods such as molecular dynamics (MD) simulations essential. These methods face an inherent accuracy-efficiency tradeoff, as accurate ab initio MD is limited to picosecond timescales and small system sizes, while efficient classical MD sacrifice accuracy. Equivariant graph neural networks (EGNNs) have emerged as a promising solution, learning both interatomic potentials and NMR parameters at near-quantum-mechanical accuracy while maintaining high computational efficiency. Here, we present a dual-model EGNN approach consisting of (i) machine learning interatomic potentials that enable accurate and efficient MD simulations, and (ii) NMR machine learning models that predict magnetic shielding tensors efficiently and directly from MD trajectories. We apply this approach to two porous materials, including porous liquids loaded with xenon gas, where we uncover three-site binding models and exchange dynamics, and xenon confined in carbon nanotubes, where nanotube geometry is shown to govern ¹²⁹Xe chemical shifts and diffusion. Our approach establishes EGNN-based modeling as a general tool for NMR interpretation at length and time scales previously out of reach.", "links": [{"t": "DOI: 10.6084/m9.figshare.32895569", "u": "https://doi.org/10.6084/m9.figshare.32895569"}], "mo": 6}, {"year": "2026", "type": "Oral presentation", "kind": "oral", "title": "Understanding Host-Guest Interactions in Type-II Porous Liquids using Machine Learning-Accelerated Molecular and NMR Parameters Simulations", "pre": "", "me": "Ouail Zakary", "post": "", "venue": "Computational Chemistry Days 2025", "place": "Helsinki, Finland", "date": "25–26/05/2026", "abs": "Porous materials (PMs) enable selective adsorption and transformation of guest molecules, making them key to gas separation, catalysis, and energy storage. Their performance depends on host–guest interactions, including binding sites, occupancies, and exchange dynamics, which remain difficult to characterize. Xenon NMR spectroscopy is a powerful probe, as ¹²⁹Xe has a spin of 1/2 and a chemical shift highly sensitive to its local environment. However, extracting structural and dynamical information from spectra alone is challenging, requiring complementary computational methods such as molecular dynamics (MD). These methods face a trade-off between accuracy and efficiency: ab initio MD is accurate but limited in scale and time, while classical MD is faster but less reliable. Equivariant graph neural networks (EGNNs) offer a solution to these limitations by learning interatomic potentials and NMR parameters with near-quantum accuracy and high efficiency. Here, we present a dual-model EGNN approach combining (i) machine-learned interatomic potentials for accurate MD simulations and (ii) ML-based NMR models that predict magnetic shielding tensors directly from MD trajectories. We apply this framework to model host (xenon gas)-guest (porous organic cages) dynamics in porous liquids under various thermodynamic conditions and with different solvents, revealing three-site binding, exchange dynamics, and solvent-dependent chemical shifts.", "links": [{"t": "DOI: 10.6084/m9.figshare.32519391", "u": "https://doi.org/10.6084/m9.figshare.32519391"}], "mo": 5}, {"year": "2025", "type": "Workshop", "kind": "workshop", "title": "Electronic Structure Theory", "pre": "", "me": "Ouail Zakary", "post": "", "venue": "Winter School in Theoretical Chemistry 2025", "place": "Helsinki, Finland", "date": "15–18/12/2025", "abs": "Winter school covering advanced topics in electronic structure theory.", "links": [{"t": "Workshop page", "u": "http://www.chem.helsinki.fi/ws2025.html"}], "mo": 12}, {"year": "2025", "type": "Oral presentation", "kind": "oral", "title": "Equivariant Neural Networks Reveal How Host–Guest Interactions Shape Xenon NMR Chemical Shift in Porous Organic Cages", "pre": "", "me": "Ouail Zakary", "post": "", "venue": "The 21st European Magnetic Resonance Congress (EUROMAR)", "place": "Oulu, Finland", "date": "06–10/07/2025", "abs": "Porous materials serve diverse applications like molecular separations and catalysis, offering energy-efficient methods for capturing greenhouse gases and valuable noble gases including xenon. Despite its importance in medicine and nuclear processes, xenon extraction remains challenging due to its low atmospheric concentration (0.087 ppm) and inertness. In this work, we present two complementary machine learning (ML) models: (1) an ML interatomic potential (MLIP) obtained by training E3-equivariant graph neural network (GNN), Allegro, on a PBE-D4 theory-level dataset; and (2) an NMR-ML model obtained by training the invariant GNN, SchNet, on a PBE-(SVP,TZVP)/BHandHLYP-SVP theory-level dataset. The MLIP model enables accurate, data-efficient, and transferable large-scale molecular dynamics simulations and the NMR-ML model enables predicting Xe NMR chemical shifts, providing microscopic interpretations of experimental ¹²⁹Xe NMR observations.", "links": [{"t": "Conference programme", "u": "https://cc.oulu.fi/~nmrwww/euromar2025/scientific_programme.html"}], "mo": 7}, {"year": "2025", "type": "Poster presentation", "kind": "poster", "title": "Host-Guest Dynamics in Porous Liquids Modeled Using E(3)-Equivariant Neural Networks", "pre": "", "me": "Ouail Zakary", "post": ", Perttu Lantto", "venue": "The 13th Triennial Congress of the World Association of Theoretical and Computational Chemists (WATOC 2025)", "place": "Oslo, Norway", "date": "21–27/06/2025", "abs": "Porous organic cages (POCs) in porous liquids (PLs) offer promising platforms for selective Xe capture. Understanding Xe binding and dynamics in these systems is crucial for material design. While DFT-based molecular dynamics (MD) accurately models these interactions, it is computationally prohibitive for large systems. Machine learning interatomic potentials (MLIPs), particularly neural networks like Allegro, provide a scalable alternative. We present an MLIP trained on DFT-D4 theory-level data for PLs and POCs with Xe, covering over 1.8 million atoms across varied structures. Furthermore, we train an invariant SchNet model to predict ¹²⁹Xe NMR magnetic shielding tensors, offering microscopic insights into static NMR spectra and dynamic relaxation behaviors.", "links": [{"t": "DOI: 10.6084/m9.figshare.28684814.v1", "u": "https://doi.org/10.6084/m9.figshare.28684814.v1"}], "mo": 6}, {"year": "2025", "type": "Poster presentation", "kind": "poster", "title": "Local E(3)-Equivariant Neural Network Force Field for Modeling Host-Guest Interactions in Xenon-Based Porous Organic Cages", "pre": "", "me": "Ouail Zakary", "post": ", Perttu Lantto", "venue": "Computational Chemistry Days 2025", "place": "Espoo, Finland", "date": "02–03/06/2025", "abs": "Porous organic cages (POCs) in porous liquids (PLs) offer promising platforms for selective Xe capture. Understanding Xe binding and dynamics in these systems is crucial for material design. While DFT-based molecular dynamics (MD) accurately models these interactions, it is computationally prohibitive for large systems. Machine learning interatomic potentials (MLIPs), particularly neural networks like Allegro, provide a scalable alternative. We present an MLIP trained on DFT-D4 theory-level data for PLs and POCs with Xe, covering over 1.8 million atoms across varied structures. Furthermore, we train an invariant SchNet model to predict ¹²⁹Xe NMR magnetic shielding tensors, offering microscopic insights into static NMR spectra and dynamic relaxation behaviors.", "links": [{"t": "DOI: 10.6084/m9.figshare.28684814.v1", "u": "https://doi.org/10.6084/m9.figshare.28684814.v1"}], "mo": 6}, {"year": "2025", "type": "Poster presentation", "kind": "poster", "title": "Machine Learning Driven Approach for Modeling Host-Guest Dynamics in Xenon-Based Porous Liquids", "pre": "", "me": "Ouail Zakary", "post": ", Perttu Lantto", "venue": "Physics Days 2025", "place": "Oulu, Finland", "date": "26–28/03/2025", "abs": "Porous materials serve diverse applications like molecular separations and catalysis, offering an energy-efficient method for capturing greenhouse gases (CO₂ and CH₄) and valuable noble gases (Xe, Ar, and Kr). Xenon — vital in optics, medicine, and nuclear fission processes — poses extraction challenges due to its low atmospheric abundance (0.087 ppm by volume) and inertness, driving high commercial costs. The recent development of porous liquids (PLs) with cavities formed by porous organic cages (POCs) has shown promise in addressing these challenges. Here, we present an MLIP model constructed using Allegro, trained on DFT-D4 level energies, forces, and virials of structures comprising 600 to 1170 atoms. The dataset encompasses 1.8 million atoms with 12.5 million data points. The MLIP will be applied to provide microscopic interpretation of experimental ¹²⁹Xe NMR observations via an ML model for magnetic shielding tensors.", "links": [{"t": "DOI: 10.6084/m9.figshare.28684814.v1", "u": "https://doi.org/10.6084/m9.figshare.28684814.v1"}], "mo": 3}, {"year": "2024", "type": "Oral presentation", "kind": "oral", "title": "Efficient and Accurate Local Equivariant Deep Neural Network Interatomic Potential for Large-Scale Porous Liquids Simulations", "pre": "", "me": "Ouail Zakary", "post": ", Perttu Lantto", "venue": "Winter School in Theoretical Chemistry 2024", "place": "Helsinki, Finland", "date": "09–12/12/2024", "abs": "Porous materials serve diverse applications like molecular separations and catalysis, offering an energy-efficient method for capturing greenhouse gases and valuable noble gases. Here, we present an MLIP model constructed using the local equivariant deep NN architecture, Allegro. This model was trained on energies, forces, and virials computed at the DFT-D4 level with PBE functional, from a dataset comprising over 1600 structures of 600 to 1170 atoms (H, C, N, O, F, Cl, and Xe). The dataset encompasses 1.8 million atoms with 12.5 million data points. The MLIP will be applied to provide microscopic interpretation of experimental ¹²⁹Xe NMR observations via an ML shielding tensor model trained on the same dataset.", "links": [{"t": "Workshop page", "u": "http://www.chem.helsinki.fi/ws2024.html"}], "mo": 12}, {"year": "2024", "type": "Oral presentation", "kind": "oral", "title": "Efficient and Accurate Local Equivariant Deep Neural Network Interatomic Potential for Large-Scale Porous Liquids Simulations", "pre": "", "me": "Ouail Zakary", "post": ", Perttu Lantto", "venue": "Magnetic Resonance in Porous Media 16 (MRPM)", "place": "Tromsø, Norway", "date": "26–30/08/2024", "abs": "Porous materials serve diverse applications like molecular separations and catalysis, offering an energy-efficient method for capturing greenhouse gases and valuable noble gases. Here, we present an MLIP model constructed using Allegro, trained on energies, forces, and virials at the DFT-D4 level with PBE functional. The dataset comprises over 1600 structures of 600 to 1170 atoms, encompassing 1.8 million atoms and 12.5 million data points covering TBA-type, HAP-type, and DCT-type PLs as well as CC3 POCs with Xe atoms inside or near the cavities. The MLIP will be paired with an ML model for magnetic shielding tensors to provide microscopic interpretation of experimental ¹²⁹Xe NMR observations at both static spectral and dynamic relaxation levels.", "links": [{"t": "DOI: 10.6084/m9.figshare.27106033.v2", "u": "https://doi.org/10.6084/m9.figshare.27106033.v2"}], "mo": 8}, {"year": "2024", "type": "Workshop", "kind": "workshop", "title": "Machine Learning of First Principles Observables", "pre": "", "me": "Ouail Zakary", "post": "", "venue": "Centre Européen de Calcul Atomique et Moléculaire (CECAM)", "place": "Berlin, Germany", "date": "08–12/07/2024", "abs": "Recently, Machine Learning (ML) methods have penetrated almost all research areas in materials modelling and high-throughput materials screening. The ML triumph has so far mainly focused on developing surrogate models for the potential energy surface with superior computational efficiency while retaining first principles accuracy. The approach to learn observable properties directly is just emerging and is challenged by several issues. This event is meant to support the development of a new collaborative, international network connecting different fields of research and integrating the young researchers community with the help of a scientifically diverse, interactive workshop.", "links": [{"t": "Workshop page", "u": "https://www.cecam.org/workshop-details/machine-learning-of-first-principles-observables-1322"}], "mo": 7}, {"year": "2024", "type": "Poster presentation", "kind": "poster", "title": "Combining Molecular Dynamics with Deep Neural Network Architectures for Realistic Simulations of Porous Liquids", "pre": "", "me": "Ouail Zakary", "post": ", Perttu Lantto", "venue": "The 20th European Magnetic Resonance Congress (EUROMAR)", "place": "Bilbao, Spain", "date": "30/06–04/07/2024", "abs": "Porous materials serve diverse applications, including molecular separations and catalysis, facilitating the efficient capture of greenhouse gases (CO₂ and CH₄) and valuable noble gases (Xe, Ar, and Kr). Porous liquids (PLs) with porous organic cages (POCs) offer a promising solution to xenon isolation challenges. We introduce precise and data-efficient MLIP models developed using Allegro, trained on DFT-level energies, forces, and virials in structures comprising 600 to 1170 atoms. The dataset comprises 1.7 million atoms and 12 million data points. The MLIP models enable simulations of large-scale porous liquids under realistic physicochemical conditions, facilitating microscopic interpretation of experimental Xe NMR data at both static and dynamic levels.", "links": [{"t": "DOI: 10.6084/m9.figshare.27105562.v2", "u": "https://doi.org/10.6084/m9.figshare.27105562.v2"}], "mo": 6}, {"year": "2024", "type": "Oral presentation", "kind": "oral", "title": "Scalable, Accurate, and Data-Efficient Machine Learning Potential Models for Realistic Simulations of Porous Materials", "pre": "", "me": "Ouail Zakary", "post": ", Perttu Lantto", "venue": "Chemical Solutions for Biological Challenges (CSBC)", "place": "Turku, Finland", "date": "10–12/06/2024", "abs": "Various applications benefit from porous materials, such as molecular separations and catalysis, enabling the efficient capture of greenhouse gases (CO₂ and CH₄) and valuable noble gases (Xe, Ar, and Kr). Porous liquids (PLs) with cavities formed by porous organic cages (POCs) show promise in addressing xenon isolation challenges. Here, we present accurate and data-efficient MLIP models built using Allegro, a local equivariant deep NN architecture, trained on DFT-level data covering structures with 600 to 1170 atoms (H, C, N, O, F, Cl, Xe), totaling 1.6 million atoms with 11.2 million data points. The MLIP models enable simulating large-scale porous liquids at realistic physicochemical conditions and provide microscopic interpretation of experimental Xe NMR data at both static and dynamic levels.", "links": [{"t": "DOI: 10.6084/m9.figshare.27105937.v2", "u": "https://doi.org/10.6084/m9.figshare.27105937.v2"}], "mo": 6}, {"year": "2024", "type": "Oral presentation", "kind": "oral", "title": "Modeling Porous Liquids with Machine-Learning-Assisted Molecular Dynamics", "pre": "", "me": "Ouail Zakary", "post": ", Perttu Lantto", "venue": "Computational Chemistry Days (CCD)", "place": "Jyväskylä, Finland", "date": "27–28/05/2024", "abs": "Diverse applications benefit from porous materials, such as molecular separations and catalysis, enabling the efficient capture of greenhouse gases and valuable noble gases. Porous liquids (PLs) incorporating cavities formed by porous organic cages (POCs) show promise in addressing xenon isolation challenges. In this work, we present accurate and data-efficient MLIP models built using Allegro, trained on DFT-level data covering structures with 600 to 1170 atoms (H, C, N, O, F, Cl, Xe), totaling 1.7 million atoms with around 12 million data points. The MLIP models enable simulating large-scale porous liquids at realistic physicochemical conditions and provide microscopic interpretation of experimental ¹²⁹Xe NMR data at both static and dynamic levels.", "links": [{"t": "DOI: 10.6084/m9.figshare.27105913.v1", "u": "https://doi.org/10.6084/m9.figshare.27105913.v1"}], "mo": 5}, {"year": "2023", "type": "Oral presentation", "kind": "oral", "title": "Towards a Complete Structural Description of Disordered Inorganic Fluorides: The Crucial Role of Solid State NMR and DFT Calculations", "pre": "", "me": "Ouail Zakary", "post": "", "venue": "JED – 3MG, Journée de l'École Doctorale", "place": "Nantes, France", "date": "25/05/2023", "abs": "Numerous studies have been conducted on inorganic oxy-hydroxy-fluoride compounds with the aim of determining their physicochemical properties. Their crystalline structures are of particular interest, yet conventional diffraction techniques are unable to distinguish between O and F atoms. Solid-state NMR spectroscopy (ss-NMR), coupled with DFT calculations, brings forth accurate modeling of the crystal structure. Herein, we present results for oxy-trifluoride of niobium and tantalum MOF₃ (M = Nb, Ta) and the Hexagonal-Tungsten-Bronze phase of TiOF₂ (HTB-TiOF₂). Their structures, which show correlated disorder, were precisely modelled using X-Ray Powder Diffraction, ¹H and ¹⁹F MAS ss-NMR and DFT calculations.", "links": [{"t": "DOI: 10.6084/m9.figshare.27115360.v2", "u": "https://doi.org/10.6084/m9.figshare.27115360.v2"}], "mo": 5}, {"year": "2022", "type": "Workshop", "kind": "workshop", "title": "Moving Ions with VASP", "pre": "", "me": "Ouail Zakary", "post": "", "venue": "University of Vienna", "place": "Online (Zoom)", "date": "27–30/09/2022", "abs": "In 4 days of lectures and hands-on sessions, this workshop covers ab-initio molecular dynamics, machine learning force fields, structure prediction, and phonons. During the hands-on sessions, participants learn to perform ab-initio simulations using the Vienna Ab-initio Simulation Package (VASP), with an opportunity to meet the VASP development team directly.", "links": [{"t": "Workshop page", "u": "https://www.vasp.at/info/post/moving-ions-workshop-2022/"}], "mo": 9}, {"year": "2022", "type": "Oral presentation", "kind": "oral", "title": "Structural Modeling of O/F Correlated Disorder in NbOF₃ and TaOF₃", "pre": "", "me": "Ouail Zakary", "post": ", Monique Body, Thibault Charpentier, Vincent Sarou-Kanian, Christophe Legein", "venue": "Alpine Conference on Magnetic Resonance on Solids", "place": "Chamonix-Mont-Blanc, France", "date": "4–8/09/2022", "abs": "Inorganic oxyfluorides are heteroanionic inorganic compounds that present interesting physical properties. Due to similar anion size, oxide and fluoride anions can occupy the same crystallographic sites. Since O and F atoms have quasi-similar scattering factors, structural modeling of disordered inorganic oxyfluorides is challenging using X-ray diffraction techniques. The high sensitivity of solid-state NMR spectroscopy to local environment makes it an ideal tool for disordered solids. In this study, the structures of NbOF₃ and TaOF₃ were revised using X-ray powder diffraction and ¹⁹F MAS ss-NMR. Ten possible 2×2×1 supercells were built and DFT optimized. The resulting agreement between experimental and theoretical ¹⁹F isotropic chemical shifts validates these ten models as accurate descriptions of the disorder in the studied structures.", "links": [{"t": "DOI: 10.6084/m9.figshare.27111496.v2", "u": "https://doi.org/10.6084/m9.figshare.27111496.v2"}], "mo": 9}, {"year": "2022", "type": "Oral presentation", "kind": "oral", "title": "Caractérisations et modélisations structurales de fluorures inorganiques désordonnés : apports de la RMN du solide et des calculs DFT", "pre": "Christophe Legein, Monique Body, ", "me": "Ouail Zakary", "post": ", Jérôme Lhoste, Franck Fayon, Damien Dambournet", "venue": "Colloque Français de Chimie du Fluor (CFCF)", "place": "Forges-les-Eaux, France", "date": "16–19/05/2022", "abs": "Cette communication illustre, par quelques exemples tirés de nos travaux récents, l'apport de la RMN du solide et de la modélisation par DFT des paramètres RMN, à la description structurale de fluorures inorganiques désordonnés. La RMN de ¹⁹F a permis d'identifier et quantifier les divers environnements du fluor dans une anatase hydroxyfluorée lacunaire cationique. Les structures des isotypes NbO₂F et TaO₂F d'une part, et NbOF₃ et TaOF₃ d'autre part, ont été modélisées à l'aide de supermailles permettant de satisfaire les désordres corrélés qui les caractérisent. Les paramètres RMN de ¹⁹F calculés à partir de ces modèles, en très bon accord avec les paramètres expérimentaux, valident ces modèles structuraux.", "links": [{"t": "HAL: hal-05287392", "u": "https://hal.science/hal-05287392v1"}], "mo": 5}, {"year": "2021", "type": "Oral presentation", "kind": "oral", "title": "Structural Modeling of Disordered Inorganic Oxyfluorides by Coupling Solid State NMR and DFT Calculations", "pre": "", "me": "Ouail Zakary", "post": ", Thibault Charpentier, Monique Body, Christophe Legein", "venue": "Réunion RMN Grand Bassin Parisien", "place": "Orsay, France", "date": "19/11/2021", "abs": "Tantalum and niobium oxyfluorides are heteroanionic inorganic compounds that present interesting physical properties. Structural modeling of inorganic disordered oxyfluorides is challenging since their anionic disorder is difficult to characterize using conventional diffraction techniques — O and F atoms are indistinguishable due to quasi-similar scattering factors. Solid-state NMR spectroscopy (ss-NMR) sensitivity to short-range environmental effects, coupled with DFT calculations, brings forth accurate structural solutions. In this study, the structure of NbOF₃ and TaOF₃ was precisely modeled using X-ray powder diffraction, ¹⁹F and ¹H MAS ss-NMR and DFT calculations, unambiguously establishing the existence of one-dimensional strings of correlated O/F disorder along <100> and <010> directions.", "links": [{"t": "DOI: 10.6084/m9.figshare.27111955.v2", "u": "https://doi.org/10.6084/m9.figshare.27111955.v2"}], "mo": 11}, {"year": "2021", "type": "Poster presentation", "kind": "poster", "title": "Structural Modeling of Disordered Inorganic Fluorides", "pre": "", "me": "Ouail Zakary", "post": ", Monique Body, Christophe Legein", "venue": "JED – 3M445, Journée de l'École Doctorale", "place": "Le Mans, France", "date": "27–28/05/2021", "abs": "De nombreux matériaux cristallisés présentent un désordre de nature chimique (sites cristallographiques occupés à la fois par des atomes de natures différentes ou des lacunes) ou topologique et des propriétés physiques intéressantes. Pour mieux comprendre et améliorer ces propriétés, une description structurale de ces matériaux est nécessaire. La sensibilité de la Résonance Magnétique Nucléaire (RMN) à l'environnement local du noyau sondé en fait une sonde idéale pour les solides désordonnés. Des informations structurales précises peuvent en être extraites en confrontant résultats expérimentaux et calculs DFT issus de modèles structuraux, des supermailles reflétant à la fois les caractères périodiques et désordonnés du matériau. Ma thèse vise à décrire aussi précisément que possible la structure de (halogéno)-(hydroxy)-(oxy)-fluorures inorganiques désordonnés d'intérêt.", "links": [{"t": "DOI: 10.6084/m9.figshare.27115426.v1", "u": "https://doi.org/10.6084/m9.figshare.27115426.v1"}], "mo": 5}]}}, function (DCLogic) {
+
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { kind: 'all', open: -1, sel: 0 }; }
+  renderVals() {
+    const ev = this.props.ev || [];
+    const { kind, open, sel } = this.state;
+    const COL = { oral: '#A3122A', poster: '#707070', workshop: '#B0B0B0' };
+    const X = (y, m) => 40 + ((Number(y) - 2021) + (m - 0.5) / 12) * 172;
+    const ticks = [2021, 2022, 2023, 2024, 2025, 2026, 2027].map((y) => ({ x: X(y, 0.5).toFixed(1), lx: X(y, 6.5).toFixed(1), label: y === 2027 ? '' : String(y) }));
+    const lanes = [];
+    const dots = ev.map((d, i) => {
+      const x = X(d.year, d.mo); let k = 0;
+      while ((lanes[k] || []).some((v) => Math.abs(v - x) < 17)) k++;
+      (lanes[k] = lanes[k] || []).push(x);
+      const on = kind === 'all' || d.kind === kind, s = sel === i;
+      return { x: x.toFixed(1), y: 118 - k * 19, fill: COL[d.kind], sw: d.kind === 'poster' ? 1.4 : 1, op: on ? 1 : 0.18, rr: 11, ring: s ? 1 : 0, tip: d.title, pick: () => this.setState({ sel: i, open: i, kind: on ? kind : 'all' }) };
+    });
+    const c = ev[sel] || {};
+    const cur = { type: (c.type || '').toUpperCase(), title: c.title, venue: c.venue, place: c.place, date: c.date };
+    const opts = [['all', 'All'], ['oral', 'Oral presentations'], ['poster', 'Posters'], ['workshop', 'Workshops']];
+    const chips = opts.map(([k, l]) => { const on = k === kind; return { label: l, bd: on ? '#0B0B0B' : '#CCCCCC', bg: on ? '#0B0B0B' : '#FFFFFF', fg: on ? '#FFFFFF' : '#0B0B0B', pick: () => this.setState({ kind: k }) }; });
+    let last = null;
+    const items = ev.map((d, i) => ({ ...d, i })).filter((d) => kind === 'all' || d.kind === kind).map((d) => {
+      const showYear = d.year !== last; last = d.year; const o = open === d.i;
+      return { ...d, showYear, open: o, sign: o ? '\u2212' : '+', fill: COL[d.kind], toggle: () => this.setState({ open: o ? -1 : d.i }) };
+    });
+    return { chips, items };
+  }
 }
+
+return typeof Component === "undefined" ? DCLogic : Component;
+});
 </script>
+<script>DC.mount("Conferences", document.getElementById('app'));</script>
 </body>
 </html>

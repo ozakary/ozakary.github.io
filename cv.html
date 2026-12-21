@@ -1,357 +1,168 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV — Ouail Zakary</title>
-  <link rel="stylesheet" href="css/style.css">
-  <style>
-    .tl-expand-btn{margin-top:12px;font-size:11px;font-family:Arial,sans-serif;color:#2d6a8a;cursor:pointer;user-select:none;display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border:1px solid #2d6a8a;border-radius:2px;background:#e8f2f7;}
-    .tl-expand-btn:hover{background:#2d6a8a;color:#fff;}
-    .tl-details{display:none;margin-top:14px;padding-top:14px;border-top:1px solid #ede8e0;}
-    .tl-details.open{display:block;}
-    .tl-thesis-title{font-size:13px;color:#1a1a1a;font-style:italic;line-height:1.6;margin-bottom:8px;font-family:Georgia,serif;}
-    .tl-thesis-links{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap;}
-    .tl-thesis-links a{font-size:11px;font-family:Arial,sans-serif;padding:4px 12px;border:1px solid #2d6a8a;border-radius:2px;color:#2d6a8a;text-decoration:none;}
-    .tl-thesis-links a:hover{background:#2d6a8a;color:#fff;}
-    .tl-committee-label{font-size:10px;font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:0.6px;color:#888;font-weight:700;margin-bottom:10px;}
-    .tl-committee{display:flex;flex-direction:column;gap:8px;}
-    .tl-member{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px;background:#f5f0e8;border-radius:2px;border:1px solid #e8e2d8;}
-    .tl-member-info{flex:1;}
-    .tl-member-name{font-size:13px;color:#1a1a1a;font-family:Georgia,serif;margin-bottom:2px;}
-    .tl-member-role{display:inline-block;font-size:9px;font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:0.4px;padding:1px 7px;border-radius:2px;font-weight:700;margin-bottom:3px;}
-    .tl-member-role.referee{background:#f5e8e8;color:#7a2d2d;}
-    .tl-member-role.chair{background:#e8f2f7;color:#2d6a8a;}
-    .tl-member-role.examiner{background:#ede8f7;color:#4a3d7a;}
-    .tl-member-role.supervisor{background:#e8f5ee;color:#2d5a3d;}
-    .tl-member-pos{font-size:11px;font-family:Arial,sans-serif;color:#888;}
-    .tl-member-links{display:flex;gap:6px;align-items:center;flex-shrink:0;}
-    .tl-member-links a{display:flex;align-items:center;opacity:0.8;}
-    .tl-member-links a:hover{opacity:1;}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV | Ouail Zakary</title>
+<meta name="description" content="CV and documents of Ouail Zakary.">
+<meta name="author" content="Ouail Zakary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&amp;family=Inter+Tight:wght@400;600&amp;family=Inter:ital,wght@0,400;0,500;0,600;1,400&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Source+Serif+4:ital,opsz,wght@1,8..60,400&amp;display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/site.css">
+<style>
+
+body{margin:0;background:#FFFFFF}
+a{color:#A3122A}a:hover{color:#0B0B0B}
+.lk{font-size:13px;color:#A3122A;text-decoration:none;border:1px solid #DEDEDE;padding:5px 10px;border-radius:5px;background:#FFFFFF;display:inline-block}
+.lk:hover{border-color:#A3122A;color:#0B0B0B}
+.chip{font-family:Inter,sans-serif;font-size:13px;min-height:36px;padding:6px 14px;border-radius:18px;cursor:pointer}
+.sl{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:1.5px;color:#A3122A;margin:0 0 14px}
+.hr{height:1px;background:#DEDEDE;margin:48px 0 32px}
+button:focus-visible,a:focus-visible{outline:2px solid #A3122A;outline-offset:2px}
+
+.pl{display:flex;align-items:center;gap:9px;color:#262626;text-decoration:none}.pl:hover{color:#A3122A}
+.nl{color:#B5B5B5;text-decoration:none;font-size:13px;padding:12px 0;display:inline-block}.nl:hover{color:#FFFFFF}
+@keyframes tlIn{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:translateX(0)}}.tli{opacity:0;animation:tlIn .5s ease forwards}@media (prefers-reduced-motion: reduce){.tli{animation:none;opacity:1}}
+</style>
 </head>
 <body>
+<div id="app"></div>
+<noscript><p style="font-family: sans-serif; padding: 24px">This website needs JavaScript. Contact: <a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a></p></noscript>
+<template id="tpl-CV">
 
-<nav class="sitenav">
-  <a class="sitenav-name" href="index.html">Ouail Zakary</a>
-  <div class="sitenav-links">
-    <a href="index.html">Home</a>
-    <a href="research.html">Research</a>
-    <a href="publications.html">Publications</a>
-    <a href="preprints.html">Preprints</a>
-    <a href="conferences.html">Conferences</a>
-    <a href="teaching.html">Teaching</a>
-    <a href="software.html">Software</a>
-    <a href="grants.html">Grants &amp; Collaborations</a>
-    <a href="cv.html" class="active">CV</a>
-  </div>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0B0B0B; background: #FFFFFF">
+<header style="background: #0B0B0B; border-bottom: 1px solid #262626">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 6px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px">
+<a href="index.html" style="font-family: 'Roboto', sans-serif; font-size: 21px; color: #FFFFFF; text-decoration: none; font-weight: 600">Ouail Zakary</a>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 20px"><a class="nl" href="index.html" style="">Home</a><a class="nl" href="research.html" style="">Research</a><a class="nl" href="publications.html" style="">Publications</a><a class="nl" href="preprints.html" style="">Preprints</a><a class="nl" href="conferences.html" style="">Conferences</a><a class="nl" href="teaching.html" style="">Teaching</a><a class="nl" href="software.html" style="">Software</a><a class="nl" href="grants.html" style="">Grants &amp; Collaborations</a><a class="nl" href="cv.html" style="color: #FFFFFF; border-bottom: 2px solid #F0707F">CV</a></div>
 </nav>
-
-<main>
-<div class="inner">
-  <h2>CV &amp; documents</h2>
-  <div class="page-sub">Downloads &amp; academic profiles</div>
-
-  <div class="cv-dl">
-    <a class="cvb" href="files/cv-ouail-zakary.pdf" target="_blank" rel="noopener">
-      <div class="cbt">Curriculum Vitae</div>
-      <div class="cbd">Download PDF</div>
-    </a>
-    <a class="cvb" href="files/publications-ouail-zakary.pdf" target="_blank" rel="noopener">
-      <div class="cbt">List of publications</div>
-      <div class="cbd">Download PDF</div>
-    </a>
-  </div>
-
+</header>
+<main style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 72px; box-sizing: border-box">
+<div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; margin-bottom: 10px">CV</div>
+<h1 style="font-family: 'Roboto', sans-serif; font-weight: 400; font-size: 44px; margin: 0 0 8px">CV &amp; documents</h1>
+<p style="font-size: 16px; color: #5C5C5C; margin: 0 0 28px">Downloads &amp; academic profiles</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; max-width: 800px"><a href="files/cv-ouail-zakary.pdf" style="flex: 1 1 280px; display: flex; gap: 18px; align-items: center; padding: 22px 24px; background: #0B0B0B; color: #FFFFFF; border-radius: 12px; text-decoration: none">
+<svg width="44" height="54" viewBox="0 0 44 54" aria-hidden="true"><path d="M2 2h28l12 12v38H2z" fill="#FFFFFF" fill-opacity="0.08" stroke="#F0707F" stroke-width="1.6" stroke-linejoin="round"></path><path d="M30 2v12h12" fill="none" stroke="#F0707F" stroke-width="1.6"></path><path d="M10 24h24M10 31h24M10 38h16" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.6"></path></svg>
+<span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Roboto', sans-serif; font-size: 22px">Curriculum Vitae</span><span style="font-size: 13px; color: #F0707F">Download PDF ↓</span></span></a><a href="files/publications-ouail-zakary.pdf" style="flex: 1 1 280px; display: flex; gap: 18px; align-items: center; padding: 22px 24px; background: #0B0B0B; color: #FFFFFF; border-radius: 12px; text-decoration: none">
+<svg width="44" height="54" viewBox="0 0 44 54" aria-hidden="true"><path d="M2 2h28l12 12v38H2z" fill="#FFFFFF" fill-opacity="0.08" stroke="#F0707F" stroke-width="1.6" stroke-linejoin="round"></path><path d="M30 2v12h12" fill="none" stroke="#F0707F" stroke-width="1.6"></path><path d="M10 24h24M10 31h24M10 38h16" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.6"></path></svg>
+<span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Roboto', sans-serif; font-size: 22px">List of publications</span><span style="font-size: 13px; color: #F0707F">Download PDF ↓</span></span></a></div>
 <div class="hr"></div>
-<div class="section-label">Academic path</div>
+<h2 style="font-family: 'Roboto', sans-serif; font-weight: 400; font-size: 30px; margin: 0 0 22px">Academic path</h2>
+<div style="position: relative; max-width: 900px"><span style="position: absolute; left: 13px; top: 24px; bottom: 30px; width: 2px; background: #DEDEDE"></span><div class="tli" style="position: relative; padding: 0 0 22px 44px; animation-delay: 0ms">
+<span style="position: absolute; left: 6px; top: 22px; width: 16px; height: 16px; border-radius: 50%; background: #0B0B0B; border: 2px solid #FFFFFF; box-shadow: 0 0 0 1px #0B0B0B"></span>
+<div style="padding: 20px 24px; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline"><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #5C5C5C">01.11.2026 – present</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 3px 9px; border-radius: 10px">Postdoctoral researcher</span></div>
+<div style="font-family: 'Roboto', sans-serif; font-size: 22px; font-weight: 600; margin: 6px 0 4px">Postdoctoral Researcher</div>
+<div style="font-size: 14px; color: #3B3B3B; line-height: 1.6">Dept. of Chemistry and Materials Science (CMAT)<br>School of Chemical Engineering</div>
+<div style="font-size: 15px; font-weight: 600; margin-top: 4px">Aalto University</div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">P.O. Box 11000, FI-00076 Aalto, Finland</div>
 
-<div class="timeline">
+</div></div><div class="tli" style="position: relative; padding: 0 0 22px 44px; animation-delay: 180ms">
+<span style="position: absolute; left: 6px; top: 22px; width: 16px; height: 16px; border-radius: 50%; background: #0B0B0B; border: 2px solid #FFFFFF; box-shadow: 0 0 0 1px #0B0B0B"></span>
+<div style="padding: 20px 24px; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline"><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #5C5C5C">05.02.2024 – 31.10.2026</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 3px 9px; border-radius: 10px">Postdoctoral researcher</span></div>
+<div style="font-family: 'Roboto', sans-serif; font-size: 22px; font-weight: 600; margin: 6px 0 4px">Postdoctoral Researcher</div>
+<div style="font-size: 14px; color: #3B3B3B; line-height: 1.6">NMR Research Unit, Dept. of Physics</div>
+<div style="font-size: 15px; font-weight: 600; margin-top: 4px">University of Oulu</div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Pentti Kaiteran katu 1, 90014 Oulu, Finland</div>
 
-  <div class="tl-item">
-    <div class="tl-dot postdoc"></div>
-    <span class="tl-badge badge-postdoc">Postdoctoral researcher</span>
-    <div class="tl-card">
-      <div class="tl-period">01.11.2026 – present</div>
-      <div class="tl-degree">Postdoctoral Researcher</div>
-      <div class="tl-dept">Dept. of Chemistry and Materials Science (CMAT)<br>School of Chemical Engineering</div>
-      <div class="tl-inst">Aalto University</div>
-      <div class="tl-loc">P.O. Box 11000, FI-00076 Aalto, Finland</div>
-    </div>
-  </div>
-
-  <div class="tl-item">
-    <div class="tl-dot postdoc"></div>
-    <span class="tl-badge badge-postdoc">Postdoctoral researcher</span>
-    <div class="tl-card">
-      <div class="tl-period">05.02.2024 – 31.10.2026</div>
-      <div class="tl-degree">Postdoctoral Researcher</div>
-      <div class="tl-dept">NMR Research Unit, Dept. of Physics</div>
-      <div class="tl-inst">University of Oulu</div>
-      <div class="tl-loc">Pentti Kaiteran katu 1, 90014 Oulu, Finland</div>
-    </div>
-  </div>
-
-  <div class="tl-item">
-    <div class="tl-dot phd"></div>
-    <span class="tl-badge badge-phd">Ph.D.</span>
-    <div class="tl-card">
-      <div class="tl-period">01.10.2020 – 08.12.2023</div>
-      <div class="tl-degree">Ph.D. in Physics</div>
-      <div class="tl-dept">Dept. of Physics</div>
-      <div class="tl-inst">Le Mans Université</div>
-      <div class="tl-loc">Avenue Olivier Messiaen, 72085 Le Mans cedex 9, France</div>
-      <div class="tl-expand-btn" onclick="togglePhd()" id="phd-btn">
-        <span id="phd-btn-text">&#9660; Thesis &amp; committee details</span>
-      </div>
-      <div class="tl-details" id="phd-details">
-        <div class="tl-thesis-title">Structural Modeling of Oxygen-Fluorine Ordering in Transition Metal Inorganic Oxyfluorides</div>
-        <div class="tl-thesis-links">
-          <a href="https://theses.hal.science/tel-04412685/" target="_blank" rel="noopener">Manuscript (HAL)</a>
-          <a href="https://theses.fr/2023LEMA1026" target="_blank" rel="noopener">Defense details (theses.fr)</a>
-        </div>
-        <div class="tl-committee-label">Doctoral committee</div>
-        <div class="tl-committee">
-
-          <div class="tl-member">
-            <div class="tl-member-info">
-              <div class="tl-member-name">Prof. Christian Bonhomme</div>
-              <div class="tl-member-role referee">Referee</div>
-              <div class="tl-member-pos">Professor &nbsp;·&nbsp; Sorbonne Université, Paris</div>
-            </div>
-            <div class="tl-member-links">
-              <a href="https://orcid.org/0000-0003-0802-6961" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.2" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-              </a>
-              <a href="https://scholar.google.com/citations?user=OkH8acAAAAAJ" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"/><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"/><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="15.5" r="1.6" fill="#FBBC04"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="tl-member">
-            <div class="tl-member-info">
-              <div class="tl-member-name">Dr. Mathieu Allix</div>
-              <div class="tl-member-role referee">Referee</div>
-              <div class="tl-member-pos">CNRS Research Director &nbsp;·&nbsp; CNRS CEMHTI, Orléans</div>
-            </div>
-            <div class="tl-member-links">
-              <a href="https://orcid.org/0000-0001-9317-1316" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.2" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="tl-member">
-            <div class="tl-member-info">
-              <div class="tl-member-name">Prof. Christel Gervais</div>
-              <div class="tl-member-role chair">Chair</div>
-              <div class="tl-member-pos">Professor &nbsp;·&nbsp; Sorbonne Université, Paris</div>
-            </div>
-            <div class="tl-member-links">
-              <a href="https://orcid.org/0000-0001-7450-1738" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.2" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="tl-member">
-            <div class="tl-member-info">
-              <div class="tl-member-name">Dr. Thibault Charpentier</div>
-              <div class="tl-member-role examiner">Examiner</div>
-              <div class="tl-member-pos">CEA Research Director &nbsp;·&nbsp; CEA Paris-Saclay</div>
-            </div>
-            <div class="tl-member-links">
-              <a href="https://orcid.org/0000-0002-3034-1389" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.2" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-              </a>
-              <a href="https://scholar.google.com/citations?user=apNunY0AAAAJ" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"/><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"/><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="15.5" r="1.6" fill="#FBBC04"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="tl-member">
-            <div class="tl-member-info">
-              <div class="tl-member-name">Dr. Damien Dambournet</div>
-              <div class="tl-member-role examiner">Examiner</div>
-              <div class="tl-member-pos">Associate Professor &nbsp;·&nbsp; Sorbonne Université, Paris</div>
-            </div>
-            <div class="tl-member-links">
-              <a href="https://orcid.org/0000-0003-3831-2643" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.2" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="tl-member">
-            <div class="tl-member-info">
-              <div class="tl-member-name">Dr. Monique Body</div>
-              <div class="tl-member-role supervisor">Supervisor</div>
-              <div class="tl-member-pos">Associate Professor &nbsp;·&nbsp; Le Mans Université</div>
-            </div>
-            <div class="tl-member-links">
-              <a href="https://orcid.org/0000-0002-5895-3731" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.2" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-              </a>
-              <a href="https://scholar.google.com/citations?user=sLCxmZIAAAAJ" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"/><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"/><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="15.5" r="1.6" fill="#FBBC04"/></svg>
-              </a>
-            </div>
-          </div>
-
-          <div class="tl-member">
-            <div class="tl-member-info">
-              <div class="tl-member-name">Prof. Christophe Legein</div>
-              <div class="tl-member-role supervisor">Co-supervisor</div>
-              <div class="tl-member-pos">Professor &nbsp;·&nbsp; Le Mans Université</div>
-            </div>
-            <div class="tl-member-links">
-              <a href="https://orcid.org/0000-0001-7426-8817" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.2" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-              </a>
-              <a href="https://scholar.google.com/citations?user=Xo1Z9_4AAAAJ" target="_blank" rel="noopener">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"/><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"/><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="15.5" r="1.6" fill="#FBBC04"/></svg>
-              </a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="tl-item">
-    <div class="tl-dot msc"></div>
-    <span class="tl-badge badge-msc">M.Sc.</span>
-    <div class="tl-card">
-      <div class="tl-period">01.09.2019 – 30.06.2020</div>
-      <div class="tl-degree">M.Sc. in Physics</div>
-      <div class="tl-dept">Dept. of Physics</div>
-      <div class="tl-inst">Le Mans Université</div>
-      <div class="tl-loc">Avenue Olivier Messiaen, 72085 Le Mans cedex 9, France</div>
-    </div>
-  </div>
-
-  <div class="tl-item">
-    <div class="tl-dot msc"></div>
-    <span class="tl-badge badge-msc">M.Sc.</span>
-    <div class="tl-card">
-      <div class="tl-period">01.09.2018 – 30.06.2020</div>
-      <div class="tl-degree">M.Sc. in Physics</div>
-      <div class="tl-dept">Dept. of Physics</div>
-      <div class="tl-inst">Hassan II University of Casablanca</div>
-      <div class="tl-loc">19 Rue Tarik Bnou Ziad, Mers Sultan, 20100 Casablanca, Morocco</div>
-    </div>
-  </div>
-
-  <div class="tl-item">
-    <div class="tl-dot bsc"></div>
-    <span class="tl-badge badge-bsc">B.Sc.</span>
-    <div class="tl-card">
-      <div class="tl-period">01.09.2015 – 30.06.2018</div>
-      <div class="tl-degree">B.Sc. in Physics</div>
-      <div class="tl-dept">Dept. of Physics</div>
-      <div class="tl-inst">Hassan II University of Casablanca</div>
-      <div class="tl-loc">19 Rue Tarik Bnou Ziad, Mers Sultan, 20100 Casablanca, Morocco</div>
-    </div>
-  </div>
-
+</div></div><div class="tli" style="position: relative; padding: 0 0 22px 44px; animation-delay: 360ms">
+<span style="position: absolute; left: 6px; top: 22px; width: 16px; height: 16px; border-radius: 50%; background: #A3122A; border: 2px solid #FFFFFF; box-shadow: 0 0 0 1px #0B0B0B"></span>
+<div style="padding: 20px 24px; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline"><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #5C5C5C">01.10.2020 – 08.12.2023</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 3px 9px; border-radius: 10px">Ph.D.</span></div>
+<div style="font-family: 'Roboto', sans-serif; font-size: 22px; font-weight: 600; margin: 6px 0 4px">Ph.D. in Physics</div>
+<div style="font-size: 14px; color: #3B3B3B; line-height: 1.6">Dept. of Physics</div>
+<div style="font-size: 15px; font-weight: 600; margin-top: 4px">Le Mans Université</div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Avenue Olivier Messiaen, 72085 Le Mans cedex 9, France</div>
+<button onClick="{{toggle}}" aria-expanded="{{open}}" style="all: unset; box-sizing: border-box; cursor: pointer; margin-top: 14px; font-size: 13px; color: #A3122A; border: 1px solid #DEDEDE; border-radius: 6px; padding: 7px 12px; display: inline-flex; gap: 8px; align-items: center">{{btn}}</button>
+<sc-if value="{{open}}" hint-placeholder-val="{{ false }}">
+<div style="margin-top: 16px; padding-top: 16px; border-top: 1px solid #F0F0F0">
+<div style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; color: #A3122A; margin-bottom: 6px">THESIS</div>
+<div style="font-family: 'Roboto', sans-serif; font-size: 19px; font-weight: 600; line-height: 1.4; margin-bottom: 10px">Structural Modeling of Oxygen-Fluorine Ordering in Transition Metal Inorganic Oxyfluorides</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px"><a class="lk" href="https://theses.hal.science/tel-04412685/">Manuscript (HAL)</a><a class="lk" href="https://theses.fr/2023LEMA1026">Defense details (theses.fr)</a></div>
+<div style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; color: #A3122A; margin-bottom: 10px">DOCTORAL COMMITTEE</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px">
+<div style="padding: 12px 14px; background: #F5F5F5; border: 1px solid #E6E6E6; border-radius: 8px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline"><span style="font-weight: 600; font-size: 14px">Prof. Christian Bonhomme</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 2px 8px; border-radius: 10px; white-space: nowrap">Referee</span></div><div style="font-size: 12px; color: #5C5C5C; margin: 4px 0 8px">Professor · Sorbonne Université, Paris</div><div style="display: flex; gap: 12px"><a href='https://orcid.org/0000-0003-0802-6961' style='font-size: 12px'>ORCID</a><a href='https://scholar.google.com/citations?user=OkH8acAAAAAJ' style='font-size: 12px'>Google Scholar</a></div></div><div style="padding: 12px 14px; background: #F5F5F5; border: 1px solid #E6E6E6; border-radius: 8px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline"><span style="font-weight: 600; font-size: 14px">Dr. Mathieu Allix</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 2px 8px; border-radius: 10px; white-space: nowrap">Referee</span></div><div style="font-size: 12px; color: #5C5C5C; margin: 4px 0 8px">CNRS Research Director · CNRS CEMHTI, Orléans</div><div style="display: flex; gap: 12px"><a href='https://orcid.org/0000-0001-9317-1316' style='font-size: 12px'>ORCID</a></div></div><div style="padding: 12px 14px; background: #F5F5F5; border: 1px solid #E6E6E6; border-radius: 8px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline"><span style="font-weight: 600; font-size: 14px">Prof. Christel Gervais</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 2px 8px; border-radius: 10px; white-space: nowrap">Chair</span></div><div style="font-size: 12px; color: #5C5C5C; margin: 4px 0 8px">Professor · Sorbonne Université, Paris</div><div style="display: flex; gap: 12px"><a href='https://orcid.org/0000-0001-7450-1738' style='font-size: 12px'>ORCID</a></div></div><div style="padding: 12px 14px; background: #F5F5F5; border: 1px solid #E6E6E6; border-radius: 8px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline"><span style="font-weight: 600; font-size: 14px">Dr. Thibault Charpentier</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 2px 8px; border-radius: 10px; white-space: nowrap">Examiner</span></div><div style="font-size: 12px; color: #5C5C5C; margin: 4px 0 8px">CEA Research Director · CEA Paris-Saclay</div><div style="display: flex; gap: 12px"><a href='https://orcid.org/0000-0002-3034-1389' style='font-size: 12px'>ORCID</a><a href='https://scholar.google.com/citations?user=apNunY0AAAAJ' style='font-size: 12px'>Google Scholar</a></div></div><div style="padding: 12px 14px; background: #F5F5F5; border: 1px solid #E6E6E6; border-radius: 8px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline"><span style="font-weight: 600; font-size: 14px">Dr. Damien Dambournet</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 2px 8px; border-radius: 10px; white-space: nowrap">Examiner</span></div><div style="font-size: 12px; color: #5C5C5C; margin: 4px 0 8px">Associate Professor · Sorbonne Université, Paris</div><div style="display: flex; gap: 12px"><a href='https://orcid.org/0000-0003-3831-2643' style='font-size: 12px'>ORCID</a></div></div><div style="padding: 12px 14px; background: #F5F5F5; border: 1px solid #E6E6E6; border-radius: 8px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline"><span style="font-weight: 600; font-size: 14px">Dr. Monique Body</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 2px 8px; border-radius: 10px; white-space: nowrap">Supervisor</span></div><div style="font-size: 12px; color: #5C5C5C; margin: 4px 0 8px">Associate Professor · Le Mans Université</div><div style="display: flex; gap: 12px"><a href='https://orcid.org/0000-0002-5895-3731' style='font-size: 12px'>ORCID</a><a href='https://scholar.google.com/citations?user=sLCxmZIAAAAJ' style='font-size: 12px'>Google Scholar</a></div></div><div style="padding: 12px 14px; background: #F5F5F5; border: 1px solid #E6E6E6; border-radius: 8px"><div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline"><span style="font-weight: 600; font-size: 14px">Prof. Christophe Legein</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 2px 8px; border-radius: 10px; white-space: nowrap">Co-supervisor</span></div><div style="font-size: 12px; color: #5C5C5C; margin: 4px 0 8px">Professor · Le Mans Université</div><div style="display: flex; gap: 12px"><a href='https://orcid.org/0000-0001-7426-8817' style='font-size: 12px'>ORCID</a><a href='https://scholar.google.com/citations?user=Xo1Z9_4AAAAJ' style='font-size: 12px'>Google Scholar</a></div></div>
 </div>
-
-  <div class="hr"></div>
-  <div class="section-label">Academic profiles</div>
-
-  <div class="profile-links">
-    <a class="profile-link" href="https://www.aalto.fi/en/department-of-chemistry-and-materials-science" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><circle cx="12" cy="12" r="11" stroke="#2d6a8a" stroke-width="1.8" fill="none"/><ellipse cx="12" cy="12" rx="5" ry="11" stroke="#2d6a8a" stroke-width="1.8" fill="none"/><line x1="1" y1="12" x2="23" y2="12" stroke="#2d6a8a" stroke-width="1.8"/><line x1="12" y1="1" x2="12" y2="23" stroke="#2d6a8a" stroke-width="1.8"/></svg>
-      CMAT, Aalto University
-    </a>
-    <a class="profile-link" href="https://cc.oulu.fi/~nmrwww/members/Ouail_Zakary.html" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><circle cx="12" cy="12" r="11" stroke="#2d6a8a" stroke-width="1.8" fill="none"/><ellipse cx="12" cy="12" rx="5" ry="11" stroke="#2d6a8a" stroke-width="1.8" fill="none"/><line x1="1" y1="12" x2="23" y2="12" stroke="#2d6a8a" stroke-width="1.8"/><line x1="12" y1="1" x2="12" y2="23" stroke="#2d6a8a" stroke-width="1.8"/></svg>
-      NMR Research Unit profile page (former affiliation)
-    </a>
-    <a class="profile-link" href="https://github.com/ozakary" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="#1a1a1a" style="flex-shrink:0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-      GitHub: ozakary
-    </a>
-    <a class="profile-link" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect width="24" height="24" rx="3" fill="#E9711C"/><text x="2" y="17" font-size="11" font-weight="bold" font-family="Arial,sans-serif" fill="white">SC</text></svg>
-      Scopus ID: 58662986700
-    </a>
-    <a class="profile-link" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect width="24" height="24" rx="3" fill="#5D4B9E"/><path d="M4 7 L8 17 L12 10 L16 17 L20 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-      ResearcherID: OSI-7733-2025
-    </a>
-    <a class="profile-link" href="https://orcid.org/0000-0002-7793-3306" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.4" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-      ORCID: 0000-0002-7793-3306
-    </a>
-    <a class="profile-link" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"/><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"/><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="15.5" r="1.8" fill="#FBBC04"/></svg>
-      Google Scholar
-    </a>
-  </div>
-
 </div>
+</sc-if>
+</div></div><div class="tli" style="position: relative; padding: 0 0 22px 44px; animation-delay: 540ms">
+<span style="position: absolute; left: 6px; top: 22px; width: 16px; height: 16px; border-radius: 50%; background: #707070; border: 2px solid #FFFFFF; box-shadow: 0 0 0 1px #0B0B0B"></span>
+<div style="padding: 20px 24px; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline"><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #5C5C5C">01.09.2019 – 30.06.2020</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 3px 9px; border-radius: 10px">M.Sc.</span></div>
+<div style="font-family: 'Roboto', sans-serif; font-size: 22px; font-weight: 600; margin: 6px 0 4px">M.Sc. in Physics</div>
+<div style="font-size: 14px; color: #3B3B3B; line-height: 1.6">Dept. of Physics</div>
+<div style="font-size: 15px; font-weight: 600; margin-top: 4px">Le Mans Université</div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Avenue Olivier Messiaen, 72085 Le Mans cedex 9, France</div>
+
+</div></div><div class="tli" style="position: relative; padding: 0 0 22px 44px; animation-delay: 720ms">
+<span style="position: absolute; left: 6px; top: 22px; width: 16px; height: 16px; border-radius: 50%; background: #707070; border: 2px solid #FFFFFF; box-shadow: 0 0 0 1px #0B0B0B"></span>
+<div style="padding: 20px 24px; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline"><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #5C5C5C">01.09.2018 – 30.06.2020</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 3px 9px; border-radius: 10px">M.Sc.</span></div>
+<div style="font-family: 'Roboto', sans-serif; font-size: 22px; font-weight: 600; margin: 6px 0 4px">M.Sc. in Physics</div>
+<div style="font-size: 14px; color: #3B3B3B; line-height: 1.6">Dept. of Physics</div>
+<div style="font-size: 15px; font-weight: 600; margin-top: 4px">Hassan II University of Casablanca</div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">19 Rue Tarik Bnou Ziad, Mers Sultan, 20100 Casablanca, Morocco</div>
+
+</div></div><div class="tli" style="position: relative; padding: 0 0 22px 44px; animation-delay: 900ms">
+<span style="position: absolute; left: 6px; top: 22px; width: 16px; height: 16px; border-radius: 50%; background: #B0B0B0; border: 2px solid #FFFFFF; box-shadow: 0 0 0 1px #0B0B0B"></span>
+<div style="padding: 20px 24px; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; align-items: baseline"><span style="font-family: 'Space Mono', monospace; font-size: 12px; color: #5C5C5C">01.09.2015 – 30.06.2018</span><span style="font-size: 11px; font-weight: 600; background: #F7E6E9; color: #7E0E21; padding: 3px 9px; border-radius: 10px">B.Sc.</span></div>
+<div style="font-family: 'Roboto', sans-serif; font-size: 22px; font-weight: 600; margin: 6px 0 4px">B.Sc. in Physics</div>
+<div style="font-size: 14px; color: #3B3B3B; line-height: 1.6">Dept. of Physics</div>
+<div style="font-size: 15px; font-weight: 600; margin-top: 4px">Hassan II University of Casablanca</div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">19 Rue Tarik Bnou Ziad, Mers Sultan, 20100 Casablanca, Morocco</div>
+
+</div></div></div>
+<div class="hr"></div>
+<h2 style="font-family: 'Roboto', sans-serif; font-weight: 400; font-size: 30px; margin: 0 0 16px">Academic profiles</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><a class="lk" style="font-size: 14px; padding: 9px 14px" href="https://www.aalto.fi/en/department-of-chemistry-and-materials-science">CMAT, Aalto University</a><a class="lk" style="font-size: 14px; padding: 9px 14px" href="https://cc.oulu.fi/~nmrwww/members/Ouail_Zakary.html">NMR Research Unit profile page (former affiliation)</a><a class="lk" style="font-size: 14px; padding: 9px 14px" href="https://github.com/ozakary">GitHub: ozakary</a><a class="lk" style="font-size: 14px; padding: 9px 14px" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700">Scopus ID: 58662986700</a><a class="lk" style="font-size: 14px; padding: 9px 14px" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025">ResearcherID: OSI-7733-2025</a><a class="lk" style="font-size: 14px; padding: 9px 14px" href="https://orcid.org/0000-0002-7793-3306">ORCID: 0000-0002-7793-3306</a><a class="lk" style="font-size: 14px; padding: 9px 14px" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ">Google Scholar</a></div>
 </main>
-
-<footer class="footer">
-  <div class="fs">
-    <h4>Contact</h4>
-    <p>Ouail Zakary</p>
-    <a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a>
-  </div>
-  <div class="fs">
-    <h4>Address</h4>
-    <p>Dept. of Chemistry and Materials Science (CMAT)</p>
-    <p>School of Chemical Engineering</p>
-    <p>Aalto University</p>
-    <p>P.O. Box 11000, FI-00076 Aalto, Finland</p>
-  </div>
-  <div class="fs">
-    <h4>Academic profiles</h4>
-    <a class="profile-link" href="https://github.com/ozakary" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="#1a1a1a" style="flex-shrink:0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-      GitHub: ozakary
-    </a>
-    <a class="profile-link" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect width="24" height="24" rx="3" fill="#E9711C"/><text x="2" y="17" font-size="11" font-weight="bold" font-family="Arial,sans-serif" fill="white">SC</text></svg>
-      Scopus ID: 58662986700
-    </a>
-    <a class="profile-link" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect width="24" height="24" rx="3" fill="#5D4B9E"/><path d="M4 7 L8 17 L12 10 L16 17 L20 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-      ResearcherID: OSI-7733-2025
-    </a>
-    <a class="profile-link" href="https://orcid.org/0000-0002-7793-3306" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.4" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-      ORCID: 0000-0002-7793-3306
-    </a>
-    <a class="profile-link" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"/><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"/><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="15.5" r="1.8" fill="#FBBC04"/></svg>
-      Google Scholar
-    </a>
-  </div>
+<footer style="background: #F0F0F0; border-top: 1px solid #DEDEDE; color: #262626">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px; font-size: 14px; line-height: 1.75">
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">CONTACT</h4>
+<p style="margin: 0">Ouail Zakary</p>
+<a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a>
+</div>
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">ADDRESS</h4>
+<p style="margin: 0">Dept. of Chemistry and Materials Science (CMAT)</p>
+<p style="margin: 0">School of Chemical Engineering</p>
+<p style="margin: 0">Aalto University</p>
+<p style="margin: 0">P.O. Box 11000, FI-00076 Aalto, Finland</p>
+</div>
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">ACADEMIC PROFILES</h4>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a class="pl" href="https://github.com/ozakary"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1a1a1a" style="flex-shrink: 0" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"></path></svg>GitHub: ozakary</a>
+<a class="pl" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#E9711C"></rect><text x="2" y="17" font-size="11" font-weight="bold" font-family="Arial,sans-serif" fill="white">SC</text></svg>Scopus ID: 58662986700</a>
+<a class="pl" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#5D4B9E"></rect><path d="M4 7 L8 17 L12 10 L16 17 L20 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg>ResearcherID: OSI-7733-2025</a>
+<a class="pl" href="https://orcid.org/0000-0002-7793-3306"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"></circle><circle cx="7.8" cy="6.5" r="1.4" fill="white"></circle><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"></rect><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"></rect><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"></path></svg>ORCID: 0000-0002-7793-3306</a>
+<a class="pl" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"></path><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"></path><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"></line><circle cx="22" cy="15.5" r="1.8" fill="#FBBC04"></circle></svg>Google Scholar</a>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid #DEDEDE; padding: 16px 32px; text-align: center; font-size: 13px; color: #5C5C5C">© 2026 Ouail Zakary · ozakary.github.io · <a href="outside-work.html" style="color: inherit">Outside work</a></div>
 </footer>
-<div class="fbot">© 2026 Ouail Zakary &nbsp;·&nbsp; ozakary.github.io</div>
-
+</div>
+</template>
+<script src="js/preact.min.js"></script>
+<script src="js/dc.js"></script>
 <script>
-setTimeout(function() {
-  document.querySelectorAll('.tl-item').forEach(function(item, i) {
-    setTimeout(function() { item.classList.add('visible'); }, i * 180);
-  });
-}, 300);
+DC.def("CV", {"$preview": {"width": 1440, "height": 2250}}, function (DCLogic) {
 
-function togglePhd() {
-  var details = document.getElementById('phd-details');
-  var btn     = document.getElementById('phd-btn-text');
-  var open    = details.classList.contains('open');
-  details.classList.toggle('open', !open);
-  btn.innerHTML = open
-    ? '&#9660; Thesis &amp; committee details'
-    : '&#9650; Thesis &amp; committee details';
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { open: false }; }
+  renderVals() { const o = this.state.open; return { open: o, btn: (o ? '\u25B2' : '\u25BC') + ' Thesis & committee details', toggle: () => this.setState({ open: !o }) }; }
 }
-</script>
 
+return typeof Component === "undefined" ? DCLogic : Component;
+});
+</script>
+<script>DC.mount("CV", document.getElementById('app'));</script>
 </body>
 </html>

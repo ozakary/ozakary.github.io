@@ -1,428 +1,743 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Research — Ouail Zakary</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research | Ouail Zakary</title>
+<meta name="description" content="Main research topics of Ouail Zakary.">
+<meta name="author" content="Ouail Zakary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&amp;family=Inter+Tight:wght@400;600&amp;family=Inter:ital,wght@0,400;0,500;0,600;1,400&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Source+Serif+4:ital,opsz,wght@1,8..60,400&amp;display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/site.css">
+<style>body{margin:0} input[type=range]{accent-color:#A3122A}</style>
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#A3122A}a:hover{color:#0B0B0B}
+.pl{display:flex;align-items:center;gap:9px;color:#262626;text-decoration:none}.pl:hover{color:#A3122A}
+.nl{color:#B5B5B5;text-decoration:none;font-size:13px;padding:12px 0;display:inline-block}.nl:hover{color:#FFFFFF}
+.ix{display:flex;justify-content:space-between;align-items:center;text-decoration:none;font-size:14px;padding:9px 12px;border-radius:6px}
+.ix:hover{background:#1F1F1F;color:#FFFFFF}
+.sw{display:flex;flex-direction:column;gap:2px;text-decoration:none;padding:10px 14px;background:#FFFFFF;border:1px solid #E6E6E6;border-radius:8px}
+.sw:hover{border-color:#A3122A}
+.jl{display:inline-flex;align-items:center;font-size:13px;color:#0B0B0B;text-decoration:none;background:#FFFFFF;border:1px solid #E6E6E6;border-radius:18px;padding:8px 14px}
+.jl:hover{border-color:#A3122A;color:#0B0B0B}
+.th{all:unset;box-sizing:border-box;display:flex;gap:18px;align-items:center;width:100%;padding:28px 4px;cursor:pointer}
+.th:hover .pm{background:#0B0B0B;color:#FFFFFF}
+.th:focus-visible{outline:2px solid #A3122A;outline-offset:2px}
+.pm{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:1px solid #CCCCCC;display:flex;align-items:center;justify-content:center;font-family:Inter,sans-serif;font-size:22px;color:#0B0B0B}
+.xc{font-family:Inter,sans-serif;font-size:13px;min-height:36px;padding:6px 14px;border-radius:18px;cursor:pointer;border:1px solid #CCCCCC;background:#FFFFFF;color:#0B0B0B}
+.xc:hover{border-color:#0B0B0B}
+</style>
 </head>
 <body>
+<div id="app"></div>
+<noscript><p style="font-family: sans-serif; padding: 24px">This website needs JavaScript. Contact: <a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a></p></noscript>
+<template id="tpl-WEquivariance">
 
-<nav class="sitenav">
-  <a class="sitenav-name" href="index.html">Ouail Zakary</a>
-  <div class="sitenav-links">
-    <a href="index.html">Home</a>
-    <a href="research.html" class="active">Research</a>
-    <a href="publications.html">Publications</a>
-    <a href="preprints.html">Preprints</a>
-    <a href="conferences.html">Conferences</a>
-    <a href="teaching.html">Teaching</a>
-    <a href="software.html">Software</a>
-    <a href="grants.html">Grants &amp; Collaborations</a>
-    <a href="cv.html">CV</a>
-  </div>
+<div style="font-family: Inter, sans-serif; color: #0B0B0B; width: 100%">
+<svg viewBox="0 0 600 410" style="width: 100%; height: auto; display: block" role="img" aria-label="A rotated input structure passed through an equivariant network. The predicted energy stays constant, while the forces and the shielding tensor rotate with the structure.">
+<defs><marker id="w1ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#A3122A"></path></marker></defs>
+<rect x="10" y="15" width="236" height="380" rx="10" fill="#F5F5F5" stroke="#E6E6E6"></rect>
+<text x="24" y="37" font-family="Space Mono" font-size="11" fill="#5C5C5C">INPUT STRUCTURE</text>
+<sc-for list="{{bonds}}" as="b" hint-placeholder-count="4"><line x1="{{b.x1}}" y1="{{b.y1}}" x2="{{b.x2}}" y2="{{b.y2}}" stroke="#B0B0B0" stroke-width="3"></line></sc-for>
+<sc-for list="{{atoms}}" as="a" hint-placeholder-count="5"><circle cx="{{a.x}}" cy="{{a.y}}" r="{{a.r}}" fill="{{a.fill}}" stroke="#0B0B0B" stroke-width="1"></circle></sc-for>
+<text x="128" y="380" text-anchor="middle" font-family="Inter" font-size="11" fill="#5C5C5C">rotated by {{th}}°</text>
+<path d="M248 205H262" stroke="#0B0B0B" stroke-width="1.5"></path><path d="M262 200L270 205L262 210Z" fill="#0B0B0B"></path>
+<rect x="272" y="167" width="56" height="76" rx="8" fill="#0B0B0B"></rect>
+<g fill="#707070"><rect x="282" y="179" width="9" height="52" rx="2"></rect><rect x="296" y="179" width="9" height="52" rx="2"></rect><rect x="310" y="179" width="9" height="52" rx="2"></rect></g>
+<text x="300" y="259" text-anchor="middle" font-family="Space Mono" font-size="11" fill="#5C5C5C">EGNN</text>
+<path d="M328 205H334V75H342M334 205H342M334 205V335H342" fill="none" stroke="#0B0B0B" stroke-width="1.5"></path>
+<rect x="344" y="15" width="246" height="120" rx="10" fill="#FFFFFF" stroke="#E6E6E6"></rect><line x1="467" y1="29" x2="467" y2="121" stroke="#F0F0F0" stroke-width="1"></line><text x="358" y="45" font-family="Space Mono" font-size="11" fill="#5C5C5C">ENERGY E</text><text x="358" y="61" font-family="Space Mono" font-size="11" fill="#5C5C5C" fill-opacity="0.75">SCALAR</text><text x="358" y="103" font-family="Inter" font-size="11.5" fill="#A3122A">invariant</text><text x="358" y="118" font-family="Inter" font-size="11.5" fill="#A3122A">E(Rx) = E(x)</text><line x1="480" y1="85" x2="578" y2="85" stroke="#CCCCCC" stroke-width="1"></line><line x1="480" y1="62" x2="578" y2="62" stroke="#0B0B0B" stroke-width="2"></line><circle cx="{{ex}}" cy="62" r="6" fill="#707070" stroke="#0B0B0B" stroke-width="1.2"></circle><text x="480" y="100" font-family="Inter" font-size="10" fill="#5C5C5C">0°</text><text x="578" y="100" text-anchor="end" font-family="Inter" font-size="10" fill="#5C5C5C">360°</text><text x="529" y="100" text-anchor="middle" font-family="Inter" font-size="10" fill="#5C5C5C">angle</text><rect x="344" y="145" width="246" height="120" rx="10" fill="#FFFFFF" stroke="#E6E6E6"></rect><line x1="467" y1="159" x2="467" y2="251" stroke="#F0F0F0" stroke-width="1"></line><text x="358" y="175" font-family="Space Mono" font-size="11" fill="#5C5C5C">FORCES F</text><text x="358" y="191" font-family="Space Mono" font-size="11" fill="#5C5C5C" fill-opacity="0.75">VECTORS</text><text x="358" y="233" font-family="Inter" font-size="11.5" fill="#A3122A">rotate with</text><text x="358" y="248" font-family="Inter" font-size="11.5" fill="#A3122A">the structure</text><sc-for list="{{fb}}" as="b" hint-placeholder-count="4"><line x1="{{b.x1}}" y1="{{b.y1}}" x2="{{b.x2}}" y2="{{b.y2}}" stroke="#DEDEDE" stroke-width="2"></line></sc-for>
+<sc-for list="{{fa}}" as="a" hint-placeholder-count="5"><circle cx="{{a.x}}" cy="{{a.y}}" r="{{a.r}}" fill="#F0F0F0" stroke="#CCCCCC" stroke-width="1"></circle></sc-for>
+<sc-for list="{{forces}}" as="f" hint-placeholder-count="5"><line x1="{{f.x1}}" y1="{{f.y1}}" x2="{{f.x2}}" y2="{{f.y2}}" stroke="#A3122A" stroke-width="2" marker-end="url(#w1ah)"></line></sc-for>
+<rect x="344" y="275" width="246" height="120" rx="10" fill="#FFFFFF" stroke="#E6E6E6"></rect><line x1="467" y1="289" x2="467" y2="381" stroke="#F0F0F0" stroke-width="1"></line><text x="358" y="305" font-family="Space Mono" font-size="11" fill="#5C5C5C">SHIELDING σ</text><text x="358" y="321" font-family="Space Mono" font-size="11" fill="#5C5C5C" fill-opacity="0.75">TENSOR</text><text x="358" y="363" font-family="Inter" font-size="11.5" fill="#A3122A">rotates with</text><text x="358" y="378" font-family="Inter" font-size="11.5" fill="#A3122A">the structure</text><g transform="{{tensorT}}"><ellipse cx="0" cy="0" rx="30" ry="12" fill="#F7E6E9" stroke="#5A5A5A" stroke-width="1.4"></ellipse><line x1="-38" y1="0" x2="38" y2="0" stroke="#0B0B0B" stroke-width="0.8" stroke-dasharray="3 3"></line><line x1="0" y1="-18" x2="0" y2="18" stroke="#0B0B0B" stroke-width="0.8" stroke-dasharray="3 3"></line></g>
+
+</svg>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 8px">
+<label style="display: flex; align-items: center; gap: 12px; flex: 1 1 280px"><span style="font-size: 13px; color: #0B0B0B; min-width: 92px">Rotation</span><input type="range" min="0" max="360" step="1" value="{{th}}" onChange="{{onTh}}" style="flex: 1"><span style="font-family: 'Space Mono', monospace; font-size: 13px; width: 44px; text-align: right">{{th}}°</span></label>
+<button onClick="{{toggle}}" style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 12px; border-radius: 6px; cursor: pointer; border: 1px solid {{sp.bd}}; background: {{sp.bg}}; color: {{sp.fg}}">{{spinLabel}}</button>
+</div>
+<p style="font-size: 13px; line-height: 1.55; color: #5C5C5C; margin: 10px 0 0">An equivariant network predicts the energy, the forces and the NMR shielding tensor from the same structure. When the structure rotates, the energy stays the same, while the forces and the tensor rotate with it. This symmetry is built into the network by construction.</p>
+</div>
+</template>
+<template id="tpl-WRingPolymer">
+
+<div style="font-family: Inter, sans-serif; color: #0B0B0B; width: 100%">
+<svg viewBox="0 0 600 330" style="width: 100%; height: auto; display: block" role="img" aria-label="Left, a ring polymer of 16 beads. Right, distributions of the isotropic magnetic shielding from classical MD and from PIMD.">
+<rect x="10" y="10" width="280" height="310" rx="10" fill="#F5F5F5" stroke="#E6E6E6"></rect>
+<text x="24" y="32" font-family="Space Mono" font-size="11" fill="#5C5C5C">RING POLYMER · P = 16</text>
+<circle cx="150" cy="172" r="{{ringR}}" fill="#F7E6E9" fill-opacity="0.6"></circle>
+<path d="{{ringPath}}" fill="none" stroke="#B0B0B0" stroke-width="1.5"></path>
+<sc-for list="{{beads}}" as="b" hint-placeholder-count="16"><circle cx="{{b.x}}" cy="{{b.y}}" r="{{beadR}}" fill="#A3122A" stroke="#FFFFFF" stroke-width="1"></circle></sc-for>
+<circle cx="150" cy="172" r="3.5" fill="#0B0B0B"></circle>
+<rect x="300" y="10" width="290" height="310" rx="10" fill="#FFFFFF" stroke="#E6E6E6"></rect>
+<text x="314" y="32" font-family="Space Mono" font-size="11" fill="#5C5C5C">σ<tspan font-size="8" dy="2">iso</tspan><tspan dy="-2"> DISTRIBUTION</tspan></text>
+<g font-family="Inter" font-size="11" fill="#0B0B0B"><rect x="314" y="44" width="14" height="8" fill="#B0B0B0" fill-opacity="0.35" stroke="#5C5C5C"></rect><text x="334" y="52">Classical MD</text><rect x="420" y="44" width="14" height="8" fill="#A3122A" fill-opacity="0.25" stroke="#A3122A"></rect><text x="440" y="52">PIMD</text></g>
+<path d="{{clFill}}" fill="#B0B0B0" fill-opacity="0.3" stroke="none"></path>
+<path d="{{clLine}}" fill="none" stroke="#5C5C5C" stroke-width="1.6"></path>
+<path d="{{qFill}}" fill="#A3122A" fill-opacity="0.18" stroke="none"></path>
+<path d="{{qLine}}" fill="none" stroke="#A3122A" stroke-width="2"></path>
+<line x1="{{clMean}}" y1="70" x2="{{clMean}}" y2="276" stroke="#5C5C5C" stroke-width="1" stroke-dasharray="4 3"></line>
+<line x1="{{qMean}}" y1="70" x2="{{qMean}}" y2="276" stroke="#A3122A" stroke-width="1.2" stroke-dasharray="4 3"></line>
+<line x1="314" y1="276" x2="578" y2="276" stroke="#0B0B0B" stroke-width="1.2"></line>
+<path d="M570 272L578 276L570 280Z" fill="#0B0B0B"></path>
+<text x="578" y="296" text-anchor="end" font-family="Source Serif 4" font-style="italic" font-size="14" fill="#0B0B0B">σ<tspan font-size="10" dy="3">iso</tspan></text>
+<text x="314" y="296" font-family="Inter" font-size="11" fill="#5C5C5C">Dashed lines mark the averages</text>
+<text x="314" y="313" font-family="Space Mono" font-size="11" fill="#A3122A">width PIMD / MD = {{ratio}}</text>
+</svg>
+<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 10px">
+<label style="display: flex; align-items: center; gap: 12px"><span style="font-size: 13px; color: #0B0B0B; min-width: 92px">Temperature</span><input type="range" min="20" max="500" step="10" value="{{T}}" onChange="{{onT}}" style="flex: 1"><span style="font-family: 'Space Mono', monospace; font-size: 13px; width: 60px; text-align: right">{{T}} K</span></label>
+<div style="display: flex; align-items: center; gap: 8px"><span style="font-size: 13px; color: #0B0B0B; min-width: 92px">Nucleus</span>
+<sc-for list="{{nuclei}}" as="n" hint-placeholder-count="4"><button onClick="{{n.pick}}" style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 12px; border-radius: 6px; cursor: pointer; border: 1px solid {{n.bd}}; background: {{n.bg}}; color: {{n.fg}}; min-width: 52px">{{n.label}}</button></sc-for>
+</div>
+</div>
+<p style="font-size: 13px; line-height: 1.55; color: #5C5C5C; margin: 10px 0 0">Each quantum nucleus is a ring polymer of classical beads whose spread grows for light nuclei and low temperatures. Zero-point motion widens the PIMD distribution of σ<sub>iso</sub> and shifts its average relative to classical MD. Both change with temperature, and PIMD converges to classical MD at high temperature and for heavier nuclei. Schematic, harmonic model.</p>
+</div>
+</template>
+<template id="tpl-WCage">
+
+<div style="font-family: Inter, sans-serif; color: #0B0B0B; width: 100%">
+<svg viewBox="0 0 600 320" style="width: 100%; height: auto; display: block" role="img" aria-label="Three porous cages in solvent. Each cage holds one xenon atom in its cavity and can bind further xenon atoms at its windows.">
+<rect x="10" y="10" width="400" height="300" rx="10" fill="#F5F5F5" stroke="#E6E6E6"></rect>
+<sc-for list="{{solv}}" as="s" hint-placeholder-count="14"><g transform="{{s.t}}"><path d="M-9 4L0 -4L9 4" fill="none" stroke="#DEDEDE" stroke-width="3" stroke-linecap="round"></path></g></sc-for>
+<g fill="#FFFFFF" fill-opacity="0.6" stroke="none"><circle cx="105" cy="95" r="42"></circle><circle cx="300" cy="105" r="42"></circle><circle cx="200" cy="225" r="42"></circle></g>
+<g fill="none" stroke="#0B0B0B" stroke-width="2.5" stroke-linecap="round"><path d="M126.6 131.0A42 42 0 0 1 83.4 131.0"></path><path d="M69.0 116.6A42 42 0 0 1 69.0 73.4"></path><path d="M83.4 59.0A42 42 0 0 1 126.6 59.0"></path><path d="M141.0 73.4A42 42 0 0 1 141.0 116.6"></path><path d="M321.6 141.0A42 42 0 0 1 278.4 141.0"></path><path d="M264.0 126.6A42 42 0 0 1 264.0 83.4"></path><path d="M278.4 69.0A42 42 0 0 1 321.6 69.0"></path><path d="M336.0 83.4A42 42 0 0 1 336.0 126.6"></path><path d="M221.6 261.0A42 42 0 0 1 178.4 261.0"></path><path d="M164.0 246.6A42 42 0 0 1 164.0 203.4"></path><path d="M178.4 189.0A42 42 0 0 1 221.6 189.0"></path><path d="M236.0 203.4A42 42 0 0 1 236.0 246.6"></path></g>
+<sc-for list="{{rings}}" as="r" hint-placeholder-count="0"><circle cx="{{r.x}}" cy="{{r.y}}" r="17" fill="none" stroke="#A3122A" stroke-width="2" stroke-opacity="{{r.op}}"></circle></sc-for>
+<sc-for list="{{xe}}" as="x" hint-placeholder-count="8"><circle cx="{{x.x}}" cy="{{x.y}}" r="10" fill="{{x.fill}}" stroke="#0B0B0B" stroke-width="1"></circle></sc-for>
+<text x="26" y="300" font-family="Space Mono" font-size="11" fill="#5C5C5C">CAGES IN SOLVENT · {{loadLabel}} LOADING</text>
+<text x="430" y="40" font-family="Space Mono" font-size="12" fill="#5C5C5C">XE POPULATIONS</text>
+<sc-for list="{{bars}}" as="b" hint-placeholder-count="3">
+<circle cx="436" cy="{{b.cy}}" r="5" fill="{{b.fill}}" stroke="#0B0B0B" stroke-width="0.8"></circle>
+<text x="448" y="{{b.ty}}" font-family="Inter" font-size="13" fill="#0B0B0B">{{b.label}}</text>
+<rect x="430" y="{{b.y}}" width="150" height="12" rx="3" fill="#F0F0F0"></rect>
+<rect x="430" y="{{b.y}}" width="{{b.w}}" height="12" rx="3" fill="{{b.fill}}"></rect>
+<text x="580" y="{{b.ty}}" text-anchor="end" font-family="Space Mono" font-size="12" fill="#5C5C5C">{{b.pct}}</text>
+</sc-for>
+<text x="430" y="270" font-family="Source Serif 4" font-style="italic" font-size="15" fill="#0B0B0B">δ = Σ pᵢ δᵢ</text>
+</svg>
+<div style="display: flex; gap: 10px; align-items: baseline; margin-top: 8px; font-size: 13px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1px; color: #5C5C5C">LAST EVENT</span><span style="color: #A3122A">{{event}}</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 10px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="font-size: 13px; color: #0B0B0B; min-width: 92px">Xe loading</span>
+<sc-for list="{{loads}}" as="l" hint-placeholder-count="2"><button onClick="{{l.pick}}" style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 12px; border-radius: 6px; cursor: pointer; border: 1px solid {{l.bd}}; background: {{l.bg}}; color: {{l.fg}}">{{l.label}}</button></sc-for></div>
+<label style="display: flex; align-items: center; gap: 12px; flex: 1 1 220px"><span style="font-size: 13px">Exchange rate</span><input type="range" min="1" max="5" step="1" value="{{k}}" onChange="{{onK}}" style="flex: 1"></label>
+</div>
+<p style="font-size: 13px; line-height: 1.55; color: #5C5C5C; margin: 10px 0 0">Each cage cavity holds one Xe. A solvent Xe enters an empty cage, or binds to a window of a full cage. At high loading, a window Xe can enter the cavity and push the encaged Xe out to the window, so the two exchange positions. Schematic.</p>
+</div>
+</template>
+<template id="tpl-WDisorder">
+
+<div style="font-family: Inter, sans-serif; color: #0B0B0B; width: 100%">
+<svg viewBox="0 0 600 340" style="width: 100%; height: auto; display: block" role="img" aria-label="Left, a square net of metal sites with O and F distributed over the anion sites. Right, the calculated 19F NMR spectrum compared with experiment.">
+<rect x="10" y="10" width="290" height="320" rx="10" fill="#F5F5F5" stroke="#E6E6E6"></rect>
+<text x="24" y="32" font-family="Space Mono" font-size="11" fill="#5C5C5C">STRUCTURAL MODEL</text>
+<sc-for list="{{bonds}}" as="b" hint-placeholder-count="48"><line x1="{{b.x1}}" y1="{{b.y1}}" x2="{{b.x2}}" y2="{{b.y2}}" stroke="#DEDEDE" stroke-width="2"></line></sc-for>
+<sc-for list="{{ms}}" as="m" hint-placeholder-count="24"><circle cx="{{m.x}}" cy="{{m.y}}" r="8" fill="#FFFFFF" stroke="{{m.st}}" stroke-width="{{m.sw}}"></circle></sc-for>
+<sc-for list="{{xs}}" as="a" hint-placeholder-count="48"><circle cx="{{a.x}}" cy="{{a.y}}" r="6" fill="{{a.fill}}" stroke="#0B0B0B" stroke-width="0.6"></circle></sc-for>
+<text x="24" y="296" font-family="Inter" font-size="11" fill="#5C5C5C">XRD, every anion site O 0.25 / F 0.75</text>
+<text x="24" y="314" font-family="Space Mono" font-size="11" fill="#A3122A">{{satisfied}}</text>
+<rect x="310" y="10" width="280" height="320" rx="10" fill="#FFFFFF" stroke="#E6E6E6"></rect>
+<text x="324" y="32" font-family="Space Mono" font-size="11" fill="#5C5C5C">¹⁹F SOLID-STATE NMR</text>
+<g font-family="Inter" font-size="11" fill="#0B0B0B"><line x1="324" y1="50" x2="340" y2="50" stroke="#0B0B0B" stroke-width="1.6"></line><text x="346" y="54">Experiment</text><rect x="420" y="45" width="16" height="9" fill="#A3122A" fill-opacity="0.3" stroke="#A3122A"></rect><text x="442" y="54">Calculated</text></g>
+<path d="{{calcFill}}" fill="#A3122A" fill-opacity="0.25" stroke="none"></path>
+<path d="{{calcLine}}" fill="none" stroke="#A3122A" stroke-width="1.6"></path>
+<path d="{{expLine}}" fill="none" stroke="#0B0B0B" stroke-width="1.6"></path>
+<line x1="322" y1="270" x2="578" y2="270" stroke="#0B0B0B" stroke-width="1.2"></line>
+<text x="578" y="290" text-anchor="end" font-family="Inter" font-size="12" fill="#0B0B0B">δ(¹⁹F)</text>
+<text x="324" y="290" font-family="Space Mono" font-size="11" fill="#5C5C5C">step {{iter}}</text>
+<text x="324" y="312" font-family="Space Mono" font-size="11" fill="#A3122A">mismatch {{mis}}</text>
+</svg>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px">
+<button onClick="{{run}}" style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 12px; border-radius: 6px; cursor: pointer; border: 1px solid {{rb.bd}}; background: {{rb.bg}}; color: {{rb.fg}}">{{runLabel}}</button>
+<button onClick="{{reset}}" style="font-family: Inter, sans-serif; font-size: 13px; min-height: 36px; padding: 6px 12px; border-radius: 6px; cursor: pointer; border: 1px solid {{zb.bd}}; background: {{zb.bg}}; color: {{zb.fg}}">New random start</button>
+<span style="flex: 1"></span>
+<span style="display: flex; align-items: center; gap: 12px; font-size: 13px">
+<span style="display: flex; align-items: center; gap: 5px"><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="#FFFFFF" stroke="#0B0B0B"></circle></svg>M</span>
+<span style="display: flex; align-items: center; gap: 5px"><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="#A3122A"></circle></svg>O</span>
+<span style="display: flex; align-items: center; gap: 5px"><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="6" fill="#707070"></circle></svg>F</span>
+<svg width="56" height="40" viewBox="0 0 56 40" aria-hidden="true"><path d="M10 30H38M10 30V6" stroke="#0B0B0B" stroke-width="1.4"></path><path d="M36 26L44 30L36 34ZM6 8L10 0L14 8Z" fill="#0B0B0B"></path><circle cx="10" cy="30" r="4.5" fill="none" stroke="#0B0B0B" stroke-width="1.1"></circle><circle cx="10" cy="30" r="1.4" fill="#0B0B0B"></circle><text x="46" y="34" font-family="Source Serif 4" font-style="italic" font-size="12" fill="#0B0B0B">a</text><text x="16" y="10" font-family="Source Serif 4" font-style="italic" font-size="12" fill="#0B0B0B">b</text><text x="0" y="40" font-family="Source Serif 4" font-style="italic" font-size="11" fill="#0B0B0B">c</text></svg>
+</span>
+</div>
+<p style="font-size: 13px; line-height: 1.55; color: #5C5C5C; margin: 10px 0 0">XRD gives only the average O/F occupancy of each anion site. Starting from a random distribution consistent with it, O and F exchange sites until the calculated ¹⁹F spectrum matches experiment. The model converges to correlated disorder, where each M binds exactly one O, without long-range order. Schematic.</p>
+</div>
+</template>
+<template id="tpl-Research">
+
+<div style="font-family: Inter, system-ui, sans-serif; color: #0B0B0B; background: #FFFFFF">
+<header style="background: #0B0B0B; border-bottom: 1px solid #262626">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 6px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px">
+<a href="index.html" style="font-family: 'Roboto', sans-serif; font-size: 21px; color: #FFFFFF; text-decoration: none; font-weight: 600">Ouail Zakary</a>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 20px"><a class="nl" href="index.html" style="">Home</a><a class="nl" href="research.html" style="color: #FFFFFF; border-bottom: 2px solid #F0707F">Research</a><a class="nl" href="publications.html" style="">Publications</a><a class="nl" href="preprints.html" style="">Preprints</a><a class="nl" href="conferences.html" style="">Conferences</a><a class="nl" href="teaching.html" style="">Teaching</a><a class="nl" href="software.html" style="">Software</a><a class="nl" href="grants.html" style="">Grants &amp; Collaborations</a><a class="nl" href="cv.html" style="">CV</a></div>
 </nav>
+</header>
+<main style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 64px; box-sizing: border-box">
+<div>
+<div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; margin-bottom: 10px">RESEARCH</div>
+<h1 style="font-family: 'Roboto', sans-serif; font-weight: 400; font-size: 44px; margin: 0 0 14px">Main research topics</h1>
+<p style="font-size: 17px; line-height: 1.75; color: #3B3B3B; margin: 0 0 36px; max-width: 760px">My research sits at the intersection of machine learning, molecular dynamics, and NMR spectroscopy. Working within the Department of Chemistry and Materials Science (CMAT), Aalto University, I develop atomistic models that bridge quantum-mechanical accuracy and the long timescales required to interpret experimental measurements in complex materials.</p>
+<nav aria-label="Research topics" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px"><a class="jl" href="#t1"><span style="font-family: Space Mono, monospace; font-size: 11px; color: #A3122A; margin-right: 8px">01</span>ML methods for MLIPs and NMR</a><a class="jl" href="#t2"><span style="font-family: Space Mono, monospace; font-size: 11px; color: #A3122A; margin-right: 8px">02</span>Nuclear quantum effects</a><a class="jl" href="#t3"><span style="font-family: Space Mono, monospace; font-size: 11px; color: #A3122A; margin-right: 8px">03</span>Host-guest in porous materials</a><a class="jl" href="#t4"><span style="font-family: Space Mono, monospace; font-size: 11px; color: #A3122A; margin-right: 8px">04</span>Short- and long-range crystals</a><a class="jl" href="#t5"><span style="font-family: Space Mono, monospace; font-size: 11px; color: #A3122A; margin-right: 8px">05</span>HPC workflows and tools</a></nav>
+<section id="t1" style="border-top: 1px solid #E6E6E6">
+<div style="display: flex; gap: 18px; align-items: baseline; padding: 44px 0 6px"><span style="font-family: 'Roboto', sans-serif; font-size: 40px; color: #A3122A; line-height: 1; flex-shrink: 0">01</span>
+<div><h2 style="font-family: 'Roboto', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.25; margin: 0 0 6px">Machine learning-based methods for interatomic potentials and NMR spectroscopic parameters</h2>
+<p style="font-size: 16px; line-height: 1.55; color: #5C5C5C; margin: 0">Equivariant GNNs and foundation model fine-tuning for large-scale atomistic simulation</p></div></div>
+<div style="padding-bottom: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 28px 40px; margin-top: 22px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 12px">OVERVIEW</h3>
+<p style="font-size: 16px; line-height: 1.75; color: #262626; margin: 0 0 14px">Machine learning interatomic potentials (MLIPs) allow quantum-mechanical accuracy to be achieved at a fraction of the cost of direct DFT calculations, enabling simulations at experimentally relevant timescales and system sizes. My work focuses on training and fine-tuning equivariant GNN potentials for complex inorganic and molecular systems.</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px; padding: 18px">
+<dc-import name="WEquivariance" hint-size="100%,590px"></dc-import>
+</div>
+</div>
+<div style="margin-top: 28px">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 4px">RELATED PUBLICATIONS · 6</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); column-gap: 32px"><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Machine Learning for NMR Observables Sensitive to Nuclear Quantum Effects</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>ChemRxiv 2026 · Preprint</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Laurila, O; Zakary, O.*; Lantto, P.*</div>
+<a href="https://doi.org/10.26434/chemrxiv.15011276/v2" style="font-size: 13px">DOI: 10.26434/chemrxiv.15011276/v2</a>
+</div><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Machine Learning-Powered Simulations of Confinement-Driven ¹²⁹Xe Nuclear Spin Relaxation</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>ChemRxiv 2026 · Preprint</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Zakary, O.*; Lantto, P.</div>
+<a href="https://doi.org/10.26434/chemrxiv.15009993/v1" style="font-size: 13px">DOI: 10.26434/chemrxiv.15009993/v1</a>
+</div><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Local Symmetry Breaking and Two-Stage Phase Transition in RuP Uncovered by a Fine-Tuned Atomistic Foundation Model</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>ChemRxiv 2026 · Preprint</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Zakary, O.*; Yin, W.; Aryal, N.*</div>
+<a href="https://doi.org/10.26434/chemrxiv.15001387/v1" style="font-size: 13px">DOI: 10.26434/chemrxiv.15001387/v1</a>
+</div><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Carbon Nanotube-Induced Magnetic Shielding Effects on ¹²⁹Xe NMR from Equivariant Neural Networks</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>Phys. Chem. Chem. Phys. 2026, 28, 27098–27107.</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Zakary, O.*; Jacklin, T.; Lantto, P.</div>
+<a href="https://doi.org/10.1039/D6CP03538H" style="font-size: 13px">DOI: 10.1039/D6CP03538H</a>
+</div><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Equivariant Neural Networks Reveal How Host–Guest Interactions Shape ¹²⁹Xe NMR in Porous Liquids</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>J. Phys. Chem. Lett. 2025, 16, 12095–12103</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Zakary, O.*; Lantto, P.</div>
+<a href="https://doi.org/10.1021/acs.jpclett.5c02846" style="font-size: 13px">DOI: 10.1021/acs.jpclett.5c02846</a>
+</div><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Machine Learning-Accelerated Path Integral Molecular Dynamics and ¹³C NMR Simulations Unlock New Insights into Quantum Effects in C₆₀ Fullerene</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>J. Phys. Chem. A 2026, 130, 2169–2181</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Laurila, O.; Jacklin, T.; Zakary, O.*; Lantto, P.*</div>
+<a href="https://doi.org/10.1021/acs.jpca.6c00238" style="font-size: 13px">DOI: 10.1021/acs.jpca.6c00238</a>
+</div></div>
+</div>
+<div style="margin-top: 28px">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 12px">RELATED SOFTWARE · 6</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><a class="sw" href="https://github.com/ossi0/Data-C70_ML-NMR"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">Data-C70_ML-NMR</span><span style="font-size: 13px; color: #5C5C5C">NMR Observables and nuclear quantum effects project</span></a><a class="sw" href="https://github.com/ozakary/data-Xe_at_CNTs_relax"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-Xe_at_CNTs_relax</span><span style="font-size: 13px; color: #5C5C5C">Confinement-driven ¹²⁹Xe NMR relaxation project</span></a><a class="sw" href="https://github.com/ozakary/data-Xe_at_CNTs"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-Xe_at_CNTs</span><span style="font-size: 13px; color: #5C5C5C">Xe at carbon nanotubes project</span></a><a class="sw" href="https://github.com/ozakary/data-RuP"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-RuP</span><span style="font-size: 13px; color: #5C5C5C">RuP project</span></a><a class="sw" href="https://github.com/ozakary/data-Xe_at_CC3_at_TBA"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-Xe_at_CC3_at_TBA</span><span style="font-size: 13px; color: #5C5C5C">Porous liquids project</span></a><a class="sw" href="https://github.com/ozakary/data-C60_ML"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-C60_ML</span><span style="font-size: 13px; color: #5C5C5C">C₆₀ fullerene project</span></a></div>
+</div>
+</div>
+</section>
+<section id="t2" style="border-top: 1px solid #E6E6E6">
+<div style="display: flex; gap: 18px; align-items: baseline; padding: 44px 0 6px"><span style="font-family: 'Roboto', sans-serif; font-size: 40px; color: #A3122A; line-height: 1; flex-shrink: 0">02</span>
+<div><h2 style="font-family: 'Roboto', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.25; margin: 0 0 6px">Nuclear quantum effects and NMR response</h2>
+<p style="font-size: 16px; line-height: 1.55; color: #5C5C5C; margin: 0">Quantum nuclear effects using machine learning-accelerated PIMD</p></div></div>
+<div style="padding-bottom: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 28px 40px; margin-top: 22px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 12px">OVERVIEW</h3>
+<p style="font-size: 16px; line-height: 1.75; color: #262626; margin: 0 0 14px">Classical molecular dynamics treats nuclei as point particles, neglecting quantum effects such as zero-point energy and tunneling that are particularly important for light nuclei and at low temperatures. Path integral molecular dynamics (PIMD) addresses this by representing each nucleus as a ring polymer of classical beads, recovering quantum statistical mechanics exactly in the limit of many beads. My work combines PIMD with ML interatomic potentials to make quantum nuclear simulations tractable for large systems.</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px; padding: 18px">
+<dc-import name="WRingPolymer" hint-size="100%,540px"></dc-import>
+</div>
+</div>
+<div style="margin-top: 28px">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 4px">RELATED PUBLICATIONS · 2</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); column-gap: 32px"><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Machine Learning for NMR Observables Sensitive to Nuclear Quantum Effects</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>ChemRxiv 2026 · Preprint</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Laurila, O; Zakary, O.*; Lantto, P.*</div>
+<a href="https://doi.org/10.26434/chemrxiv.15011276/v2" style="font-size: 13px">DOI: 10.26434/chemrxiv.15011276/v2</a>
+</div><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Machine Learning-Accelerated Path Integral Molecular Dynamics and ¹³C NMR Simulations Unlock New Insights into Quantum Effects in C₆₀ Fullerene</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>J. Phys. Chem. A 2026, 130, 2169–2181</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Laurila, O.; Jacklin, T.; Zakary, O.*; Lantto, P.*</div>
+<a href="https://doi.org/10.1021/acs.jpca.6c00238" style="font-size: 13px">DOI: 10.1021/acs.jpca.6c00238</a>
+</div></div>
+</div>
+<div style="margin-top: 28px">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 12px">RELATED SOFTWARE · 3</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><a class="sw" href="https://github.com/ossi0/Data-C70_ML-NMR"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">Data-C70_ML-NMR</span><span style="font-size: 13px; color: #5C5C5C">NMR Observables and nuclear quantum effects project</span></a><a class="sw" href="https://github.com/ozakary/data-C60_ML"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-C60_ML</span><span style="font-size: 13px; color: #5C5C5C">C₆₀ fullerene project</span></a><a class="sw" href="https://github.com/ozakary/water-pimd-simulations"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">water-pimd-simulations</span><span style="font-size: 13px; color: #5C5C5C">PIMD GUI for teaching</span></a></div>
+</div>
+</div>
+</section>
+<section id="t3" style="border-top: 1px solid #E6E6E6">
+<div style="display: flex; gap: 18px; align-items: baseline; padding: 44px 0 6px"><span style="font-family: 'Roboto', sans-serif; font-size: 40px; color: #A3122A; line-height: 1; flex-shrink: 0">03</span>
+<div><h2 style="font-family: 'Roboto', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.25; margin: 0 0 6px">Large-scale modeling of host-guest interactions in porous materials</h2>
+<p style="font-size: 16px; line-height: 1.55; color: #5C5C5C; margin: 0">Dynamics, diffusion, and relaxation processes of xenon in porous materials</p></div></div>
+<div style="padding-bottom: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 28px 40px; margin-top: 22px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 12px">OVERVIEW</h3>
+<p style="font-size: 16px; line-height: 1.75; color: #262626; margin: 0 0 14px">NMR spectroscopy is one of the most powerful probes of local structure and dynamics in materials, but first-principles computation of NMR parameters is expensive, limiting achievable statistical sampling. I develop NMR-ML models that predict NMR parameters for various nuclei at a fraction of the computational cost. A key focus is xenon NMR in porous liquids and carbon nanoporous materials.</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px; padding: 18px">
+<dc-import name="WCage" hint-size="100%,470px"></dc-import>
+</div>
+</div>
+<div style="margin-top: 28px">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 4px">RELATED PUBLICATIONS · 3</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); column-gap: 32px"><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Machine Learning-Powered Simulations of Confinement-Driven ¹²⁹Xe Nuclear Spin Relaxation</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>ChemRxiv 2026 · Preprint</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Zakary, O.*; Lantto, P.</div>
+<a href="https://doi.org/10.26434/chemrxiv.15009993/v1" style="font-size: 13px">DOI: 10.26434/chemrxiv.15009993/v1</a>
+</div><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Carbon Nanotube-Induced Magnetic Shielding Effects on ¹²⁹Xe NMR from Equivariant Neural Networks</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>Phys. Chem. Chem. Phys. 2026, 28, 27098–27107.</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Zakary, O.*; Jacklin, T.; Lantto, P.</div>
+<a href="https://doi.org/10.1039/D6CP03538H" style="font-size: 13px">DOI: 10.1039/D6CP03538H</a>
+</div><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Equivariant Neural Networks Reveal How Host–Guest Interactions Shape ¹²⁹Xe NMR in Porous Liquids</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>J. Phys. Chem. Lett. 2025, 16, 12095–12103</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Zakary, O.*; Lantto, P.</div>
+<a href="https://doi.org/10.1021/acs.jpclett.5c02846" style="font-size: 13px">DOI: 10.1021/acs.jpclett.5c02846</a>
+</div></div>
+</div>
+<div style="margin-top: 28px">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 12px">RELATED SOFTWARE · 3</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><a class="sw" href="https://github.com/ozakary/data-Xe_at_CNTs_relax"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-Xe_at_CNTs_relax</span><span style="font-size: 13px; color: #5C5C5C">Confinement-driven ¹²⁹Xe NMR relaxation project</span></a><a class="sw" href="https://github.com/ozakary/data-Xe_at_CNTs"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-Xe_at_CNTs</span><span style="font-size: 13px; color: #5C5C5C">Xe at carbon nanotubes project</span></a><a class="sw" href="https://github.com/ozakary/data-Xe_at_CC3_at_TBA"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-Xe_at_CC3_at_TBA</span><span style="font-size: 13px; color: #5C5C5C">Porous liquids project</span></a></div>
+</div>
+</div>
+</section>
+<section id="t4" style="border-top: 1px solid #E6E6E6">
+<div style="display: flex; gap: 18px; align-items: baseline; padding: 44px 0 6px"><span style="font-family: 'Roboto', sans-serif; font-size: 40px; color: #A3122A; line-height: 1; flex-shrink: 0">04</span>
+<div><h2 style="font-family: 'Roboto', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.25; margin: 0 0 6px">Short- and long-range modeling of crystals</h2>
+<p style="font-size: 16px; line-height: 1.55; color: #5C5C5C; margin: 0">NMR crystallography combining multi-nuclear solid-state NMR, powder X-ray diffraction, and DFT calculations</p></div></div>
+<div style="padding-bottom: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 28px 40px; margin-top: 22px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 12px">OVERVIEW</h3>
+<p style="font-size: 16px; line-height: 1.75; color: #262626; margin: 0 0 14px">This part of my research goes back to my PhD period and it deals with the precise structural characterization of disordered inorganic oxyfluorides, making conventional diffraction techniques insufficient for full structural resolution. By combining multi-nuclear solid-state NMR spectroscopy of various nuclei, including ¹⁹F, ¹H, ²³Na, ⁸⁷Rb, and ⁹³Nb, powder X-ray diffraction, and DFT calculations, I build and validate structural models that capture both the average and the short-range crystal structures. This NMR crystallography strategy has been applied to transition metal oxyfluorides, revealing preferential anion ordering, correlated disorder, and second-order Jahn-Teller distortions that govern the physicochemical properties of these materials.</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px; padding: 18px">
+<dc-import name="WDisorder" hint-size="100%,540px"></dc-import>
+</div>
+</div>
+<div style="margin-top: 28px">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 4px">RELATED PUBLICATIONS · 3</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); column-gap: 32px"><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Revealed Preferential Short-Range Anion Ordering in Disordered RbM₂O₅F (M = Nb, Ta) Pyrochlore-Type Oxyfluorides</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>Inorg. Chem. 2025, 64, 5764–5777</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Zakary, O.*; Body, M.; Sarou-Kanian, V.; Charpentier, T.; Legein, C.</div>
+<a href="https://doi.org/10.1021/acs.inorgchem.5c00615" style="font-size: 13px">DOI: 10.1021/acs.inorgchem.5c00615</a>
+</div><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Different Magnitudes of Second-Order Jahn-Teller Effect in Isostructural NaMO₂F₂ (M = Nb, Ta) Oxyfluorides</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>J. Alloys Compd. 2025, 1010, 177457</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Zakary, O.*; Body, M.; Sarou-Kanian, V.; Arnaud, B.; Corbel, G.*; Legein, C.</div>
+<a href="https://doi.org/10.1016/j.jallcom.2024.177457" style="font-size: 13px">DOI: 10.1016/j.jallcom.2024.177457</a>
+</div><div style="padding: 14px 0; border-top: 1px solid #E6E6E6">
+<div style="font-size: 15px; font-weight: 500; line-height: 1.45">Structural Modeling of O/F Correlated Disorder in TaOF₃ and NbOF₃₋ₓ(OH)ₓ by Coupling Solid-State NMR and DFT Calculations</div>
+<div style="font-size: 13px; color: #3B3B3B; margin-top: 4px"><i>Inorg. Chem. 2023, 62, 16627–16640</i></div>
+<div style="font-size: 13px; color: #5C5C5C; margin-top: 2px">Zakary, O.*; Body, M.*; Charpentier, T.; Sarou-Kanian, V.; Legein, C.</div>
+<a href="https://doi.org/10.1021/acs.inorgchem.3c02844" style="font-size: 13px">DOI: 10.1021/acs.inorgchem.3c02844</a>
+</div></div>
+</div>
+<div style="margin-top: 28px">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 12px">RELATED SOFTWARE · 2</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><a class="sw" href="https://github.com/ozakary/data-RbM2O5F"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-RbM2O5F</span><span style="font-size: 13px; color: #5C5C5C">Pyrochlore oxyfluorides project</span></a><a class="sw" href="https://github.com/ozakary/data-NaMO2F2"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-NaMO2F2</span><span style="font-size: 13px; color: #5C5C5C">Ordered oxyfluorides project</span></a></div>
+</div>
+</div>
+</section>
+<section id="t5" style="border-top: 1px solid #E6E6E6">
+<div style="display: flex; gap: 18px; align-items: baseline; padding: 44px 0 6px"><span style="font-family: 'Roboto', sans-serif; font-size: 40px; color: #A3122A; line-height: 1; flex-shrink: 0">05</span>
+<div><h2 style="font-family: 'Roboto', sans-serif; font-weight: 600; font-size: 28px; line-height: 1.25; margin: 0 0 6px">HPC workflows &amp; open-source tools</h2>
+<p style="font-size: 16px; line-height: 1.55; color: #5C5C5C; margin: 0">Multi-GPU LAMMPS+MACE/Allegro/NequIP on LUMI and Roihu, QM chemistry packages automation, and community tooling</p></div></div>
+<div style="padding-bottom: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 28px 40px; margin-top: 22px; align-items: flex-start">
+<div style="flex: 1 1 340px; min-width: 0">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 12px">OVERVIEW</h3>
+<p style="font-size: 16px; line-height: 1.75; color: #262626; margin: 0 0 14px">Deploying ML potentials at scale requires careful integration with HPC infrastructure. I develop and document production-ready workflows for running packages on both AMD ROCm (LUMI) and NVIDIA CUDA (Roihu) architectures, resolving compatibility issues between ML libraries, MPI implementations, and GPU backends. These workflows are made publicly available.</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px; padding: 18px">
+<svg viewBox="0 0 600 340" style="width: 100%; height: auto; display: block" role="img" aria-label="Workflow from QM reference calculations to MLIP training to multi-GPU LAMMPS simulations on AMD and NVIDIA systems">
+<defs><marker id="hpcah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#0B0B0B"></path></marker></defs>
+<rect x="10" y="10" width="580" height="320" rx="10" fill="#F5F5F5" stroke="#E6E6E6"></rect>
+<g fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.3"><rect x="36" y="44" width="150" height="70" rx="6"></rect><rect x="30" y="38" width="150" height="70" rx="6"></rect></g>
+<text x="105" y="66" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#0B0B0B">QM reference data</text>
+<text x="105" y="86" text-anchor="middle" font-family="Inter" font-size="11" fill="#5C5C5C">automated QM packages</text>
+<line x1="186" y1="73" x2="226" y2="73" stroke="#0B0B0B" stroke-width="1.4" marker-end="url(#hpcah)"></line>
+<rect x="230" y="38" width="150" height="70" rx="6" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="1.3"></rect>
+<text x="305" y="66" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#0B0B0B">MLIP training</text>
+<text x="305" y="86" text-anchor="middle" font-family="Inter" font-size="11" fill="#5C5C5C">MACE · Allegro · NequIP</text>
+<line x1="380" y1="73" x2="420" y2="73" stroke="#0B0B0B" stroke-width="1.4" marker-end="url(#hpcah)"></line>
+<rect x="424" y="38" width="150" height="70" rx="6" fill="#0B0B0B"></rect>
+<text x="499" y="66" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#FFFFFF">LAMMPS MD</text>
+<text x="499" y="86" text-anchor="middle" font-family="Inter" font-size="11" fill="#F0707F">multi-GPU</text>
+<line x1="499" y1="108" x2="499" y2="140" stroke="#0B0B0B" stroke-width="1.4" marker-end="url(#hpcah)"></line>
+<polygon points="499,146 560,186 499,226 438,186" fill="#F7E6E9" stroke="#5A5A5A" stroke-width="1.3"></polygon>
+<text x="499" y="183" text-anchor="middle" font-family="Inter" font-size="12" font-weight="600" fill="#7E0E21">GPU</text>
+<text x="499" y="199" text-anchor="middle" font-family="Inter" font-size="12" font-weight="600" fill="#7E0E21">backend</text>
+<path d="M438 186H330V232" fill="none" stroke="#0B0B0B" stroke-width="1.4" marker-end="url(#hpcah)"></path>
+<path d="M499 226V244" fill="none" stroke="#0B0B0B" stroke-width="1.4" marker-end="url(#hpcah)"></path>
+<rect x="250" y="246" width="160" height="62" rx="6" fill="#FFFFFF" stroke="#A3122A" stroke-width="1.5"></rect>
+<text x="330" y="272" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#0B0B0B">AMD ROCm</text>
+<text x="330" y="291" text-anchor="middle" font-family="Space Mono" font-size="11" fill="#A3122A">LUMI</text>
+<rect x="424" y="246" width="150" height="62" rx="6" fill="#FFFFFF" stroke="#A3122A" stroke-width="1.5"></rect>
+<text x="499" y="272" text-anchor="middle" font-family="Inter" font-size="13" font-weight="600" fill="#0B0B0B">NVIDIA CUDA</text>
+<text x="499" y="291" text-anchor="middle" font-family="Space Mono" font-size="11" fill="#A3122A">Roihu</text>
+<rect x="30" y="170" width="190" height="96" rx="6" fill="#FFFFFF" stroke="#CCCCCC" stroke-dasharray="4 3"></rect>
+<text x="46" y="194" font-family="Space Mono" font-size="11" fill="#5C5C5C">COMMUNITY TOOLING</text>
+<text x="46" y="218" font-family="Inter" font-size="12" fill="#0B0B0B">TrajSlicer</text>
+<text x="46" y="238" font-family="Inter" font-size="12" fill="#0B0B0B">NMR-VASP</text>
+<text x="46" y="258" font-family="Inter" font-size="12" fill="#0B0B0B">documented workflows</text>
+</svg>
+<p style="font-size: 13px; line-height: 1.55; color: #5C5C5C; margin: 10px 0 0">Production workflows on AMD ROCm and NVIDIA CUDA architectures, made publicly available.</p>
+</div>
+</div>
 
-<main>
-<div class="inner">
-  <h2>Research</h2>
-  <div class="page-sub">Main research topics</div>
-    <p class="intro-p">My research sits at the intersection of machine learning, molecular dynamics, and NMR spectroscopy. Working within at the Department of Chemistry and Materials Science (CMAT), Aalto University, I develop atomistic models that bridge quantum-mechanical accuracy and the long timescales required to interpret experimental measurements in complex materials.</p>
+<div style="margin-top: 28px">
+<h3 style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; font-weight: 500; margin: 0 0 12px">RELATED RESOURCES · 4</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px"><a class="sw" href="https://github.com/ozakary/data-RuP"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">data-RuP</span><span style="font-size: 13px; color: #5C5C5C">RuP project</span></a><a class="sw" href="https://github.com/ozakary/TrajSlicer"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">TrajSlicer</span><span style="font-size: 13px; color: #5C5C5C">MD simulations trajectory slicer</span></a><a class="sw" href="https://github.com/ozakary/NMR-VASP"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">NMR-VASP</span><span style="font-size: 13px; color: #5C5C5C">NMR parameters extraction from VASP output files</span></a><a class="sw" href="https://github.com/ozakary"><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">github.com/ozakary</span><span style="font-size: 13px; color: #5C5C5C">All repositories and workflow documentation</span></a></div>
+</div>
+</div>
+</section>
 
-  <!-- TOPIC 1 -->
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('r1')" role="button" aria-expanded="false" id="btn-r1">
-      <div class="rhd">
-        <div class="rthumb">
-          <!-- Replace with: <img src="images/research-mlip.png" alt="ML interatomic potentials"> -->
-          <svg width="34" height="34" viewBox="0 0 50 50" fill="none" aria-hidden="true">
-            <circle cx="25" cy="25" r="18" stroke="#8a8070" stroke-width="1.2" fill="none" stroke-dasharray="3 2"/>
-            <circle cx="25" cy="25" r="7" fill="#c8c0b4"/>
-            <circle cx="25" cy="9"  r="4" fill="#a09080"/>
-            <circle cx="39" cy="33" r="4" fill="#a09080"/>
-            <circle cx="11" cy="33" r="4" fill="#a09080"/>
-            <line x1="25" y1="18" x2="25" y2="13" stroke="#8a8070" stroke-width="0.8"/>
-            <line x1="33" y1="29" x2="36" y2="31" stroke="#8a8070" stroke-width="0.8"/>
-            <line x1="17" y1="29" x2="14" y2="31" stroke="#8a8070" stroke-width="0.8"/>
-          </svg>
-        </div>
-        <div>
-          <div class="xtitle">Machine learning-based methods for interatomic potentials and NMR spectroscopic parameters</div>
-          <div class="rshort">Equivariant GNNs and foundation model fine-tuning for large-scale atomistic simulation</div>
-        </div>
-      </div>
-      <span class="xtog" id="xi-r1">+</span>
-    </div>
-    <div class="xbody" id="r1">
-      <div class="rbody-inner">
-        <div class="rimg">
-          <!-- Replace src with your image: <img src="images/research-mlip.png" alt="ML interatomic potentials"> -->
-          <div class="rimg-placeholder">Image placeholder<br>to be replaced</div>
-          <div class="rimg-cap">Illustration — to be replaced</div>
-        </div>
-        <div class="rright">
-          <div class="albl">Overview</div>
-          <div class="atxt">Machine learning interatomic potentials (MLIPs) allow quantum-mechanical accuracy to be achieved at a fraction of the cost of direct DFT calculations, enabling simulations at experimentally relevant timescales and system sizes. My work focuses on training and fine-tuning equivariant GNN potentials for complex inorganic and molecular systems.</div>
-          <div class="plbl">Related publications</div>
-          <div class="pref">
-            <div class="pt">Machine Learning for NMR Observables Sensitive to Nuclear Quantum Effects</div>
-            <div class="pj">ChemRxiv 2026 &nbsp;·&nbsp; Preprint</div>
-            <div class="pa">Laurila, O; <strong>Zakary, O.*</strong>; Lantto, P.*</div>
-            <a class="pdoi" href="https://doi.org/10.26434/chemrxiv.15011276/v2" target="_blank" rel="noopener">DOI: 10.26434/chemrxiv.15011276/v2</a>
-          </div> 
-          <div class="pref">
-            <div class="pt">Machine Learning-Powered Simulations of Confinement-Driven <sup>129</sup>Xe Nuclear Spin Relaxation</div>
-            <div class="pj">ChemRxiv 2026 &nbsp;·&nbsp; Preprint</div>
-            <div class="pa"><strong>Zakary, O.*</strong>; Lantto, P.</div>
-            <a class="pdoi" href="https://doi.org/10.26434/chemrxiv.15009993/v1" target="_blank" rel="noopener">DOI: 10.26434/chemrxiv.15009993/v1</a>
-          </div> 
-          <div class="pref">
-            <div class="pt">Local Symmetry Breaking and Two-Stage Phase Transition in RuP Uncovered by a Fine-Tuned Atomistic Foundation Model</div>
-            <div class="pj">ChemRxiv 2026 &nbsp;·&nbsp; Preprint</div>
-            <div class="pa"><strong>Zakary, O.*</strong>; Yin, W.; Aryal, N.*</div>
-            <a class="pdoi" href="https://doi.org/10.26434/chemrxiv.15001387/v1" target="_blank" rel="noopener">DOI: 10.26434/chemrxiv.15001387/v1</a>
-          </div>          
-          <div class="pref">
-            <div class="pt">Carbon Nanotube-Induced Magnetic Shielding Effects on <sup>129</sup>Xe NMR from Equivariant Neural Networks</div>
-            <div class="pj">Phys. Chem. Chem. Phys. 2026, 28, 27098–27107.</div>
-            <div class="pa"><strong>Zakary, O.*</strong>; Jacklin, T.; Lantto, P.</div>
-            <a class="pdoi" href="https://doi.org/10.1039/D6CP03538H" target="_blank" rel="noopener">DOI: 10.1039/D6CP03538H</a>
-          </div>          
-          <div class="pref">
-            <div class="pt">Equivariant Neural Networks Reveal How Host–Guest Interactions Shape <sup>129</sup>Xe NMR in Porous Liquids</div>
-            <div class="pj">J. Phys. Chem. Lett. 2025, 16, 12095–12103</div>
-            <div class="pa"><strong>Zakary, O.*</strong>; Lantto, P.</div>
-            <a class="pdoi" href="https://doi.org/10.1021/acs.jpclett.5c02846" target="_blank" rel="noopener">DOI: 10.1021/acs.jpclett.5c02846</a>
-          </div>
-          <div class="pref">
-            <div class="pt">Machine Learning-Accelerated Path Integral Molecular Dynamics and <sup>13</sup>C NMR Simulations Unlock New Insights into Quantum Effects in C<sub>60</sub> Fullerene</div>
-            <div class="pj">J. Phys. Chem. A 2026, 130, 2169–2181</div>
-            <div class="pa">Laurila, O.; Jacklin, T.; <strong>Zakary, O.*</strong>; Lantto, P.*</div>
-            <a class="pdoi" href="https://doi.org/10.1021/acs.jpca.6c00238" target="_blank" rel="noopener">DOI: 10.1021/acs.jpca.6c00238</a>
-          </div>
-          <div class="plbl">Related software</div>
-          <div class="pref">
-            <div class="pt">NMR Observables and nuclear quantum effects project</div>
-            <a class="pdoi" href="https://github.com/ossi0/Data-C70_ML-NMR" target="_blank" rel="noopener">GitHub: Data-C70_ML-NMR</a>
-          </div>  
-          <div class="pref">
-            <div class="pt">Confinement-driven <sup>129</sup>Xe NMR relaxation project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-Xe_at_CNTs_relax" target="_blank" rel="noopener">GitHub: data-Xe_at_CNTs_relax</a>
-          </div>             
-          <div class="pref">
-            <div class="pt">Xe at carbon nanotubes project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-Xe_at_CNTs" target="_blank" rel="noopener">GitHub: data-Xe_at_CNTs</a>
-          </div>          
-          <div class="pref">
-            <div class="pt">RuP project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-RuP" target="_blank" rel="noopener">GitHub: data-RuP</a>
-          </div>
-          <div class="pref">
-            <div class="pt">Porous liquids project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-Xe_at_CC3_at_TBA" target="_blank" rel="noopener">GitHub: data-Xe_at_CC3_at_TBA</a>
-          </div>
-          <div class="pref">
-            <div class="pt">C<sub>60</sub> fullerene project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-C60_ML" target="_blank" rel="noopener">GitHub: data-C60_ML</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TOPIC 2 -->
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('r2')" role="button" aria-expanded="false" id="btn-r2">
-      <div class="rhd">
-        <div class="rthumb">
-          <svg width="34" height="34" viewBox="0 0 50 50" fill="none" aria-hidden="true">
-            <circle cx="25" cy="25" r="12" fill="#c8c0b4"/>
-            <ellipse cx="25" cy="25" rx="22" ry="9" stroke="#8a8070" stroke-width="1" fill="none"/>
-            <ellipse cx="25" cy="25" rx="9" ry="22" stroke="#8a8070" stroke-width="1" fill="none"/>
-          </svg>
-        </div>
-        <div>
-          <div class="xtitle">Nuclear quantum effects and NMR secondary shifts</div>
-          <div class="rshort">Quantum nuclear effects using machine learning-accelerated PIMD</div>
-        </div>
-      </div>
-      <span class="xtog" id="xi-r2">+</span>
-    </div>
-    <div class="xbody" id="r2">
-      <div class="rbody-inner">
-        <div class="rimg">
-          <div class="rimg-placeholder">Image placeholder<br>to be replaced</div>
-          <div class="rimg-cap">Illustration — to be replaced</div>
-        </div>
-        <div class="rright">
-          <div class="albl">Overview</div>
-          <div class="atxt">Classical molecular dynamics treats nuclei as point particles, neglecting quantum effects such as zero-point energy and tunneling that are particularly important for light nuclei and at low temperatures. Path integral molecular dynamics (PIMD) addresses this by representing each nucleus as a ring polymer of classical beads, recovering quantum statistical mechanics exactly in the limit of many beads. My work combines PIMD with ML interatomic potentials to make quantum nuclear simulations tractable for large systems.</div>
-          <div class="plbl">Related publications</div>
-          <div class="pref">
-            <div class="pt">Machine Learning for NMR Observables Sensitive to Nuclear Quantum Effects</div>
-            <div class="pj">ChemRxiv 2026 &nbsp;·&nbsp; Preprint</div>
-            <div class="pa">Laurila, O; <strong>Zakary, O.*</strong>; Lantto, P.*</div>
-            <a class="pdoi" href="https://doi.org/10.26434/chemrxiv.15011276/v2" target="_blank" rel="noopener">DOI: 10.26434/chemrxiv.15011276/v2</a>
-          </div> 
-          <div class="pref">
-            <div class="pt">Machine Learning-Accelerated Path Integral Molecular Dynamics and <sup>13</sup>C NMR Simulations Unlock New Insights into Quantum Effects in C<sub>60</sub> Fullerene</div>
-            <div class="pj">J. Phys. Chem. A 2026, 130, 2169–2181</div>
-            <div class="pa">Laurila, O.; Jacklin, T.; <strong>Zakary, O.*</strong>; Lantto, P.*</div>
-            <a class="pdoi" href="https://doi.org/10.1021/acs.jpca.6c00238" target="_blank" rel="noopener">DOI: 10.1021/acs.jpca.6c00238</a>
-          </div>
-          <div class="plbl">Related software</div>
-          <div class="pref">
-            <div class="pt">NMR Observables and nuclear quantum effects project</div>
-            <a class="pdoi" href="https://github.com/ossi0/Data-C70_ML-NMR" target="_blank" rel="noopener">GitHub: Data-C70_ML-NMR</a>
-          </div>  
-          <div class="pref">
-            <div class="pt">C<sub>60</sub> fullerene project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-C60_ML" target="_blank" rel="noopener">GitHub: data-C60_ML</a>
-          </div>
-          <div class="pref">
-            <div class="pt">PIMD GUI for teaching</div>
-            <a class="pdoi" href="https://github.com/ozakary/water-pimd-simulations" target="_blank" rel="noopener">GitHub: water-pimd-simulations</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TOPIC 3 -->
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('r3')" role="button" aria-expanded="false" id="btn-r3">
-      <div class="rhd">
-        <div class="rthumb">
-          <svg width="34" height="34" viewBox="0 0 50 50" fill="none" aria-hidden="true">
-            <rect x="8"  y="20" width="34" height="6" rx="2" fill="#e0d8cc"/>
-            <rect x="8"  y="30" width="24" height="6" rx="2" fill="#d0c8bc"/>
-            <circle cx="38" cy="23" r="4" fill="#a09080"/>
-            <circle cx="38" cy="33" r="4" fill="#b8b0a4"/>
-            <text x="10" y="25" font-size="5" fill="#8a8070" font-family="Arial">¹²⁹Xe</text>
-            <text x="10" y="35" font-size="5" fill="#8a8070" font-family="Arial">¹³C</text>
-          </svg>
-        </div>
-        <div>
-          <div class="xtitle">Large-scale modeling of host-guest interactions in porous materials</div>
-          <div class="rshort">Dynamics, diffusion, and relxation processes of xenon in porous materials</div>
-        </div>
-      </div>
-      <span class="xtog" id="xi-r3">+</span>
-    </div>
-    <div class="xbody" id="r3">
-      <div class="rbody-inner">
-        <div class="rimg">
-          <div class="rimg-placeholder">Image placeholder<br>to be replaced</div>
-          <div class="rimg-cap">Illustration — to be replaced</div>
-        </div>
-        <div class="rright">
-          <div class="albl">Overview</div>
-          <div class="atxt">NMR spectroscopy is one of the most powerful probes of local structure and dynamics in materials, but first-principles computation of NMR parameters is expensive, limiting achievable statistical sampling. I develop NMR-ML models that predict NMR parameters for various nuclei at a fraction of the computational cost. A key focus is xenon NMR in porous liquids and carbon nanoporous materials.</div>
-          <div class="plbl">Related publications</div>
-          <div class="pref">
-            <div class="pt">Machine Learning-Powered Simulations of Confinement-Driven <sup>129</sup>Xe Nuclear Spin Relaxation</div>
-            <div class="pj">ChemRxiv 2026 &nbsp;·&nbsp; Preprint</div>
-            <div class="pa"><strong>Zakary, O.*</strong>; Lantto, P.</div>
-            <a class="pdoi" href="https://doi.org/10.26434/chemrxiv.15009993/v1" target="_blank" rel="noopener">DOI: 10.26434/chemrxiv.15009993/v1</a>
-          </div>           
-          <div class="pref">
-            <div class="pt">Carbon Nanotube-Induced Magnetic Shielding Effects on <sup>129</sup>Xe NMR from Equivariant Neural Networks</div>
-            <div class="pj">Phys. Chem. Chem. Phys. 2026, 28, 27098–27107.</div>
-            <div class="pa"><strong>Zakary, O.*</strong>; Jacklin, T.; Lantto, P.</div>
-            <a class="pdoi" href="https://doi.org/10.1039/D6CP03538H" target="_blank" rel="noopener">DOI: 10.1039/D6CP03538H</a>
-          </div>          
-          <div class="pref">
-            <div class="pt">Equivariant Neural Networks Reveal How Host–Guest Interactions Shape <sup>129</sup>Xe NMR in Porous Liquids</div>
-            <div class="pj">J. Phys. Chem. Lett. 2025, 16, 12095–12103</div>
-            <div class="pa"><strong>Zakary, O.*</strong>; Lantto, P.</div>
-            <a class="pdoi" href="https://doi.org/10.1021/acs.jpclett.5c02846" target="_blank" rel="noopener">DOI: 10.1021/acs.jpclett.5c02846</a>
-          </div>
-          <div class="plbl">Related software</div>
-          <div class="pref">
-            <div class="pt">Confinement-driven <sup>129</sup>Xe NMR relaxation project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-Xe_at_CNTs_relax" target="_blank" rel="noopener">GitHub: data-Xe_at_CNTs_relax</a>
-          </div>               
-          <div class="pref">
-            <div class="pt">Xe at carbon nanotubes project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-Xe_at_CNTs" target="_blank" rel="noopener">GitHub: data-Xe_at_CNTs</a>
-          </div>            
-          <div class="pref">
-            <div class="pt">Porous liquids project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-Xe_at_CC3_at_TBA" target="_blank" rel="noopener">GitHub: data-Xe_at_CC3_at_TBA</a>
-          </div> 
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TOPIC 4 -->
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('r4')" role="button" aria-expanded="false" id="btn-r4">
-      <div class="rhd">
-        <div class="rthumb">
-          <svg width="34" height="34" viewBox="0 0 50 50" fill="none" aria-hidden="true">
-            <rect x="8"  y="20" width="34" height="6" rx="2" fill="#e0d8cc"/>
-            <rect x="8"  y="30" width="24" height="6" rx="2" fill="#d0c8bc"/>
-            <circle cx="38" cy="23" r="4" fill="#a09080"/>
-            <circle cx="38" cy="33" r="4" fill="#b8b0a4"/>
-            <text x="10" y="25" font-size="5" fill="#8a8070" font-family="Arial">¹²⁹Xe</text>
-            <text x="10" y="35" font-size="5" fill="#8a8070" font-family="Arial">¹³C</text>
-          </svg>
-        </div>
-        <div>
-          <div class="xtitle">Short- and long-range modeling of crystals</div>
-          <div class="rshort">NMR crystallography combining multi-nuclear solid-state NMR, powder X-ray diffraction, and DFT calculations</div>
-        </div>
-      </div>
-      <span class="xtog" id="xi-r4">+</span>
-    </div>
-    <div class="xbody" id="r4">
-      <div class="rbody-inner">
-        <div class="rimg">
-          <div class="rimg-placeholder">Image placeholder<br>to be replaced</div>
-          <div class="rimg-cap">Illustration — to be replaced</div>
-        </div>
-        <div class="rright">
-          <div class="albl">Overview</div>
-          <div class="atxt">This part of my research goes back to my PhD period and it deals with the precise structural characterization of disordered inorganic oxyfluorides, making conventional diffraction techniques insufficient for full structural resolution. By combining multi-nuclear solid-state NMR spectroscopy of various nuclei, including <sup>19</sup>F, <sup>1</sup>H, <sup>23</sup>Na, <sup>87</sup>Rb, and <sup>93</sup>Nb, powder X-ray diffraction, and DFT calculations, I build and validate structural models that capture both the average and the short-range crystal structures. This NMR crystallography strategy has been applied to transition metal oxyfluorides, revealing preferential anion ordering, correlated disorder, and second-order Jahn-Teller distortions that govern the physicochemical properties of these materials.</div>
-          <div class="plbl">Related publications</div>
-          <div class="pref">
-            <div class="pt">Revealed Preferential Short-Range Anion Ordering in Disordered RbM<sub>2</sub>O<sub>5</sub>F (M = Nb, Ta) Pyrochlore-Type Oxyfluorides</div>
-            <div class="pj">Inorg. Chem. 2025, 64, 5764–5777</div>
-            <div class="pa"><strong>Zakary, O.*</strong>; Body, M.; Sarou-Kanian, V.; Charpentier, T.; Legein, C.</div>
-            <a class="pdoi" href="https://doi.org/10.1021/acs.inorgchem.5c00615" target="_blank" rel="noopener">DOI: 10.1021/acs.inorgchem.5c00615</a>
-          </div>
-          <div class="pref">
-            <div class="pt">Different Magnitudes of Second-Order Jahn-Teller Effect in Isostructural NaMO<sub>2</sub>F<sub>2</sub> (M = Nb, Ta) Oxyfluorides</div>
-            <div class="pj">J. Alloys Compd. 2025, 1010, 177457</div>
-            <div class="pa"><strong>Zakary, O.*</strong>; Body, M.; Sarou-Kanian, V.; Arnaud, B.; Corbel, G.*; Legein, C.</div>
-            <a class="pdoi" href="https://doi.org/10.1016/j.jallcom.2024.177457" target="_blank" rel="noopener">DOI: 10.1016/j.jallcom.2024.177457</a>
-          </div>
-          <div class="pref">
-            <div class="pt">Structural Modeling of O/F Correlated Disorder in TaOF<sub>3</sub> and NbOF<sub>3-<i>x</i></sub>(OH)<sub>x</sub> by Coupling Solid-State NMR and DFT Calculations</div>
-            <div class="pj">Inorg. Chem. 2023, 62, 16627–16640</div>
-            <div class="pa"><strong>Zakary, O.*</strong>; Body, M.*; Charpentier, T.; Sarou-Kanian, V.; Legein, C.</div>
-            <a class="pdoi" href="https://doi.org/10.1021/acs.inorgchem.3c02844" target="_blank" rel="noopener">DOI: 10.1021/acs.inorgchem.3c02844</a>
-          </div>
-          <div class="plbl">Related software</div>
-          <div class="pref">
-            <div class="pt">Pyrochlore oxyfluorides project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-RbM2O5F" target="_blank" rel="noopener">GitHub: data-RbM2O5F</a>
-          </div>
-          <div class="pref">
-            <div class="pt">Ordered oxyfluorides project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-NaMO2F2" target="_blank" rel="noopener">GitHub: data-NaMO2F2</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TOPIC 5 -->
-  <div class="xcard">
-    <div class="xhd" onclick="xToggle('r5')" role="button" aria-expanded="false" id="btn-r5">
-      <div class="rhd">
-        <div class="rthumb">
-          <svg width="34" height="34" viewBox="0 0 50 50" fill="none" aria-hidden="true">
-            <rect x="6"  y="13" width="38" height="24" rx="2" stroke="#8a8070" stroke-width="1.2" fill="#e8e0d4"/>
-            <rect x="10" y="18" width="12" height="4" rx="1" fill="#a09080"/>
-            <rect x="10" y="24" width="18" height="4" rx="1" fill="#b8b0a4"/>
-            <rect x="10" y="30" width="10" height="4" rx="1" fill="#a09080"/>
-            <circle cx="36" cy="20" r="3" fill="#c8c0b4"/>
-            <circle cx="36" cy="28" r="3" fill="#c8c0b4"/>
-          </svg>
-        </div>
-        <div>
-          <div class="xtitle">HPC workflows &amp; open-source tools</div>
-          <div class="rshort">Multi-GPU LAMMPS+MACE/Allegro/NequIP on LUMI, Mahti, and Puhti, QM chemistry packages automation, and community tooling</div>
-        </div>
-      </div>
-      <span class="xtog" id="xi-r5">+</span>
-    </div>
-    <div class="xbody" id="r5">
-      <div class="rbody-inner">
-        <div class="rimg">
-          <div class="rimg-placeholder">Image placeholder<br>to be replaced</div>
-          <div class="rimg-cap">Illustration — to be replaced</div>
-        </div>
-        <div class="rright">
-          <div class="albl">Overview</div>
-          <div class="atxt">Deploying ML potentials at scale requires careful integration with HPC infrastructure. I develop and document production-ready workflows for running packages on both AMD ROCm (LUMI) and NVIDIA CUDA (Mahti and Puhti) architectures, resolving compatibility issues between ML libraries, MPI implementations, and GPU backends. These workflows are made publicly available.</div>
-          <div class="plbl">Related resources</div>
-          <div class="pref">
-            <div class="pt">RuP project</div>
-            <a class="pdoi" href="https://github.com/ozakary/data-RuP" target="_blank" rel="noopener">GitHub: data-RuP</a>
-          </div>
-          <div class="pref">
-            <div class="pt">MD simulations trajectory slicer</div>
-            <a class="pdoi" href="https://github.com/ozakary/TrajSlicer" target="_blank" rel="noopener">GitHub: TrajSlicer</a>
-          </div>
-          <div class="pref">
-            <div class="pt">NMR parameters extraction from VASP output files</div>
-            <a class="pdoi" href="https://github.com/ozakary/NMR-VASP" target="_blank" rel="noopener">GitHub: NMR-VASP</a>
-          </div>
-          <div class="pref">
-            <div class="pt">All repositories and workflow documentation</div>
-            <a class="pdoi" href="https://github.com/ozakary" target="_blank" rel="noopener">github.com/ozakary</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <p class="collab-note">Working with <strong style="color: var(--ac);">Assoc. Prof. Antti Karttunen</strong>, CMAT, Aalto University. Collaborating with <strong style="color: var(--ac);">Assoc. Prof. Perttu Lantto</strong> and <strong style="color: var(--ac);">Prof. Ville-Veikko Telkki</strong> (NMR Research Unit, University of Oulu) and <strong style="color: var(--ac);">Dr. Niraj Aryal</strong> (Brookhaven National Laboratory, Upton, New York, USA).</p>
+<div style="margin-top: 16px; padding: 20px 24px; background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 10px; font-size: 15px; line-height: 1.7; color: #3B3B3B">Working with Assoc. Prof. Antti Karttunen, CMAT, Aalto University. Collaborating with Assoc. Prof. Perttu Lantto and Prof. Ville-Veikko Telkki (NMR Research Unit, University of Oulu) and Dr. Niraj Aryal (Brookhaven National Laboratory, Upton, New York, USA).</div>
 </div>
 </main>
-
-<footer class="footer">
-  <div class="fs">
-    <h4>Contact</h4>
-    <p>Ouail Zakary</p>
-    <a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a>
-  </div>
-  <div class="fs">
-    <h4>Address</h4>
-    <p>Dept. of Chemistry and Materials Science (CMAT)</p>
-    <p>School of Chemical Engineering</p>
-    <p>Aalto University</p>
-    <p>P.O. Box 11000, FI-00076 Aalto, Finland</p>
-  </div>
-  <div class="fs">
-    <h4>Academic profiles</h4>
-    <a class="profile-link" href="https://github.com/ozakary" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="#1a1a1a" style="flex-shrink:0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-      GitHub: ozakary
-    </a>
-    <a class="profile-link" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect width="24" height="24" rx="3" fill="#E9711C"/><text x="2" y="17" font-size="11" font-weight="bold" font-family="Arial,sans-serif" fill="white">SC</text></svg>
-      Scopus ID: 58662986700
-    </a>
-    <a class="profile-link" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect width="24" height="24" rx="3" fill="#5D4B9E"/><path d="M4 7 L8 17 L12 10 L16 17 L20 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-      ResearcherID: OSI-7733-2025
-    </a>
-    <a class="profile-link" href="https://orcid.org/0000-0002-7793-3306" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.4" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-      ORCID: 0000-0002-7793-3306
-    </a>
-    <a class="profile-link" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"/><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"/><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="15.5" r="1.8" fill="#FBBC04"/></svg>
-      Google Scholar
-    </a>
-  </div>
+<footer style="background: #F0F0F0; border-top: 1px solid #DEDEDE; color: #262626">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px; font-size: 14px; line-height: 1.75">
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">CONTACT</h4>
+<p style="margin: 0">Ouail Zakary</p>
+<a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a>
+</div>
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">ADDRESS</h4>
+<p style="margin: 0">Dept. of Chemistry and Materials Science (CMAT)</p>
+<p style="margin: 0">School of Chemical Engineering</p>
+<p style="margin: 0">Aalto University</p>
+<p style="margin: 0">P.O. Box 11000, FI-00076 Aalto, Finland</p>
+</div>
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">ACADEMIC PROFILES</h4>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a class="pl" href="https://github.com/ozakary"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1a1a1a" style="flex-shrink: 0" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"></path></svg>GitHub: ozakary</a>
+<a class="pl" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#E9711C"></rect><text x="2" y="17" font-size="11" font-weight="bold" font-family="Arial,sans-serif" fill="white">SC</text></svg>Scopus ID: 58662986700</a>
+<a class="pl" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#5D4B9E"></rect><path d="M4 7 L8 17 L12 10 L16 17 L20 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg>ResearcherID: OSI-7733-2025</a>
+<a class="pl" href="https://orcid.org/0000-0002-7793-3306"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"></circle><circle cx="7.8" cy="6.5" r="1.4" fill="white"></circle><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"></rect><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"></rect><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"></path></svg>ORCID: 0000-0002-7793-3306</a>
+<a class="pl" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"></path><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"></path><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"></line><circle cx="22" cy="15.5" r="1.8" fill="#FBBC04"></circle></svg>Google Scholar</a>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid #DEDEDE; padding: 16px 32px; text-align: center; font-size: 13px; color: #5C5C5C">© 2026 Ouail Zakary · ozakary.github.io · <a href="outside-work.html" style="color: inherit">Outside work</a></div>
 </footer>
-<div class="fbot">© 2026 Ouail Zakary &nbsp;·&nbsp; ozakary.github.io</div>
-
+</div>
+</template>
+<script src="js/preact.min.js"></script>
+<script src="js/dc.js"></script>
 <script>
-function xToggle(id) {
-  var body = document.getElementById(id);
-  var icon = document.getElementById('xi-' + id);
-  var btn  = document.getElementById('btn-' + id);
-  var open = body.classList.contains('open');
-  body.classList.toggle('open', !open);
-  icon.textContent = open ? '+' : '−';
-  btn.setAttribute('aria-expanded', String(!open));
+DC.def("WEquivariance", {"$preview": {"width": 600, "height": 590}}, function (DCLogic) {
+
+const STEP_MS = 40;
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { th: 30, spin: false }; }
+  componentDidMount() {
+    const mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    this.reduced = () => !!(mq && mq.matches);
+    this.onMq = () => { if (this.reduced()) { clearInterval(this.timer); this.timer = null; } };
+    if (mq && mq.addEventListener) mq.addEventListener('change', this.onMq);
+    this.mq = mq;
+  }
+  componentWillUnmount() { clearInterval(this.timer); if (this.mq && this.mq.removeEventListener) this.mq.removeEventListener('change', this.onMq); }
+  btn(on) { return on ? { bd: '#0B0B0B', bg: '#0B0B0B', fg: '#FFFFFF' } : { bd: '#CCCCCC', bg: '#FFFFFF', fg: '#0B0B0B' }; }
+  renderVals() {
+    const th = this.state.th, t = th * Math.PI / 180, c = Math.cos(t), s = Math.sin(t);
+    const base = [[0, 0, 15, '#A3122A'], [56, 10, 10, '#707070'], [-26, 52, 10, '#707070'], [-36, -44, 10, '#707070'], [88, 44, 7, '#B0B0B0']];
+    const fv = [[10, -22], [26, 4], [-9, 26], [-22, -14], [17, 15]];
+    const place = (cx, cy, k) => base.map((a) => [cx + k * (a[0] * c - a[1] * s), cy + k * (a[0] * s + a[1] * c)]);
+    const P = place(124, 205, 1);
+    const atoms = base.map((a, i) => ({ x: P[i][0].toFixed(1), y: P[i][1].toFixed(1), r: a[2], fill: a[3] }));
+    const pairs = [[0, 1], [0, 2], [0, 3], [1, 4]];
+    const bonds = pairs.map(([i, j]) => ({ x1: P[i][0].toFixed(1), y1: P[i][1].toFixed(1), x2: P[j][0].toFixed(1), y2: P[j][1].toFixed(1) }));
+    const k = 0.32, Q = place(528, 205, k);
+    const fa = base.map((a, i) => ({ x: Q[i][0].toFixed(1), y: Q[i][1].toFixed(1), r: (a[2] * 0.42).toFixed(1) }));
+    const fb = pairs.map(([i, j]) => ({ x1: Q[i][0].toFixed(1), y1: Q[i][1].toFixed(1), x2: Q[j][0].toFixed(1), y2: Q[j][1].toFixed(1) }));
+    const forces = fv.map((f, i) => { const fx = (f[0] * c - f[1] * s) * 0.6, fy = (f[0] * s + f[1] * c) * 0.6; return { x1: Q[i][0].toFixed(1), y1: Q[i][1].toFixed(1), x2: (Q[i][0] + fx).toFixed(1), y2: (Q[i][1] + fy).toFixed(1) }; });
+    return {
+      th, atoms, bonds, fa, fb, forces,
+      ex: (480 + (th / 360) * 98).toFixed(1),
+      tensorT: 'translate(528 335) rotate(' + (th + 25) + ')',
+      sp: this.btn(this.state.spin), spinLabel: this.state.spin ? 'Stop' : 'Auto-rotate',
+      onTh: (e) => this.setState({ th: Number(e.target.value) }),
+      toggle: () => {
+        const on = !this.state.spin;
+        this.setState({ spin: on }, () => {
+          clearInterval(this.timer); this.timer = null;
+          if (on && !(this.reduced && this.reduced())) this.timer = setInterval(() => this.setState({ th: (this.state.th + 1) % 360 }), STEP_MS);
+        });
+      }
+    };
+  }
 }
+
+
+return typeof Component === "undefined" ? DCLogic : Component;
+});
 </script>
+<script>
+DC.def("WRingPolymer", {"$preview": {"width": 600, "height": 540}}, function (DCLogic) {
+
+const STEP_MS = 70;
+class Component extends DCLogic {
+  constructor(p) {
+    super(p); this.state = { T: 100, m: 1, tick: 0 };
+    this.nz = []; for (let i = 0; i < 16; i++) this.nz.push({ r: 1 + 0.25 * Math.sin(i * 7.3), a: 0.15 * Math.sin(i * 3.1), vr: 0, va: 0 });
+  }
+  componentDidMount() {
+    const mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    const start = () => { if (!this.timer) this.timer = setInterval(() => this.step(), STEP_MS); };
+    const stop = () => { clearInterval(this.timer); this.timer = null; this.forceUpdate(); };
+    this.onMq = () => (mq && mq.matches ? stop() : start());
+    if (mq && mq.addEventListener) mq.addEventListener('change', this.onMq);
+    this.mq = mq; this.onMq();
+  }
+  componentWillUnmount() {
+    clearInterval(this.timer);
+    if (this.mq && this.mq.removeEventListener) this.mq.removeEventListener('change', this.onMq);
+  }
+  step() {
+    for (const n of this.nz) {
+      n.vr = n.vr * 0.85 + (Math.random() - 0.5) * 0.035; n.r = Math.max(0.6, Math.min(1.4, n.r + n.vr + (1 - n.r) * 0.02));
+      n.va = n.va * 0.85 + (Math.random() - 0.5) * 0.012; n.a = Math.max(-0.25, Math.min(0.25, n.a + n.va - n.a * 0.02));
+    }
+    this.setState({ tick: this.state.tick + 1 });
+  }
+  btn(on) { return on ? { bd: '#0B0B0B', bg: '#0B0B0B', fg: '#FFFFFF' } : { bd: '#CCCCCC', bg: '#FFFFFF', fg: '#0B0B0B' }; }
+  renderVals() {
+    const { T, m } = this.state;
+    const R = Math.max(5, Math.min(78, 700 / Math.sqrt(m * T)));
+    const beads = this.nz.map((n, i) => { const th = 2 * Math.PI * i / 16 + n.a; return { x: (150 + R * n.r * Math.cos(th)).toFixed(1), y: (172 + R * n.r * Math.sin(th)).toFixed(1) }; });
+    const ringPath = beads.map((b, i) => (i ? 'L' : 'M') + b.x + ' ' + b.y).join('') + 'Z';
+    // harmonic model: var_q / var_cl = x coth x, x = theta / (T sqrt(m))
+    const x = 600 / (T * Math.sqrt(m));
+    const q = x > 1e-6 ? x / Math.tanh(x) : 1;
+    const wcl = 6 * Math.sqrt(T / 100), wq = wcl * Math.sqrt(q);
+    const mcl = -0.05 * wcl * wcl, mq = -0.05 * wq * wq;
+    const X = (s) => 316 + (s + 70) * 2.45;
+    const curve = (mu, w) => {
+      const pts = [];
+      for (let s = -70; s <= 36; s += 1) { const h = Math.min(190, 190 * 6 / Math.max(w, 6)) * Math.exp(-0.5 * ((s - mu) / w) ** 2); pts.push([X(s), 276 - h]); }
+      const line = pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('');
+      return { line, fill: line + 'L' + X(36).toFixed(1) + ' 276L' + X(-70).toFixed(1) + ' 276Z' };
+    };
+    const cl = curve(mcl, wcl), qq = curve(mq, wq);
+    return {
+      T, beads, ringPath, ringR: (R * 1.3).toFixed(1), beadR: R > 24 ? 6.5 : 4.5,
+      clLine: cl.line, clFill: cl.fill, qLine: qq.line, qFill: qq.fill,
+      clMean: X(mcl).toFixed(1), qMean: X(mq).toFixed(1), ratio: Math.sqrt(q).toFixed(2),
+      onT: (e) => this.setState({ T: Number(e.target.value) }),
+      nuclei: [['¹H', 1], ['²H', 2], ['³He', 3], ['¹³C', 13]].map(([l, mm]) => ({ label: l, ...this.btn(mm === m), pick: () => this.setState({ m: mm }) }))
+    };
+  }
+}
+
+
+return typeof Component === "undefined" ? DCLogic : Component;
+});
+</script>
+<script>
+DC.def("WCage", {"$preview": {"width": 600, "height": 480}}, function (DCLogic) {
+
+const STEP_MS = 50;
+const CAGES = [[105, 95], [300, 105], [200, 225]];
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.state = { k: 3, load: 'high', tick: 0 };
+    this.cg = CAGES.map(([x, y]) => ({ x, y, win: [45, 135, 225, 315].map((a) => ({ x: x + 42 * Math.cos(a * Math.PI / 180), y: y + 42 * Math.sin(a * Math.PI / 180) })) }));
+    let s = 5; const rnd = () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
+    this.solv = [];
+    while (this.solv.length < 16) { const x = 28 + rnd() * 364, y = 28 + rnd() * 250; if (this.farFromCages(x, y, 66) && !this.solv.some((q) => Math.hypot(q.x - x, q.y - y) < 44)) this.solv.push({ x, y, a: Math.floor(rnd() * 180) }); }
+    this.rings = [];
+    this.setLoad('high', true);
+  }
+  farFromCages(x, y, d) { return this.cg.every((c) => Math.hypot(c.x - x, c.y - y) > d); }
+  solvSpot() { for (;;) { const x = 30 + Math.random() * 360, y = 30 + Math.random() * 245; if (this.farFromCages(x, y, 62)) return { x, y }; } }
+  setLoad(load, init) {
+    const n = load === 'high' ? 9 : 3;
+    this.xe = []; this.hist = []; this.event = 'none yet';
+    for (let i = 0; i < n; i++) { const t = this.solvSpot(); this.xe.push({ site: 'solv', c: -1, w: -1, x: t.x, y: t.y, tx: t.x, ty: t.y }); }
+    if (load === 'high') {
+      this.cg.forEach((c, ci) => { Object.assign(this.xe[ci], { site: 'cav', c: ci, x: c.x, y: c.y, tx: c.x, ty: c.y }); });
+      const w = this.cg[0].win[1]; Object.assign(this.xe[3], { site: 'win', c: 0, w: 1, x: w.x, y: w.y, tx: w.x, ty: w.y });
+    }
+    if (!init) this.setState({ load });
+  }
+  cavOf(ci) { return this.xe.find((x) => x.site === 'cav' && x.c === ci); }
+  winFree(ci) { const used = this.xe.filter((x) => x.site === 'win' && x.c === ci).map((x) => x.w); const free = [0, 1, 2, 3].filter((w) => !used.includes(w)); return free.length ? free[Math.floor(Math.random() * free.length)] : -1; }
+  go(x, site, ci, w) { x.site = site; x.c = ci; x.w = w; if (site === 'cav') { x.tx = this.cg[ci].x; x.ty = this.cg[ci].y; } else if (site === 'win') { x.tx = this.cg[ci].win[w].x; x.ty = this.cg[ci].win[w].y; } else { const t = this.solvSpot(ci0 => 0); x.tx = t.x; x.ty = t.y; } }
+  flash(a, b) { this.rings = [a, b].filter(Boolean).map((x) => ({ x, life: 18 })); }
+  componentDidMount() {
+    const mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    const start = () => { if (!this.timer) this.timer = setInterval(() => this.step(), STEP_MS); };
+    const stop = () => { clearInterval(this.timer); this.timer = null; this.forceUpdate(); };
+    this.onMq = () => (mq && mq.matches ? stop() : start());
+    if (mq && mq.addEventListener) mq.addEventListener('change', this.onMq);
+    this.mq = mq; this.onMq();
+  }
+  componentWillUnmount() {
+    clearInterval(this.timer);
+    if (this.mq && this.mq.removeEventListener) this.mq.removeEventListener('change', this.onMq);
+  }
+  step() {
+    const f = this.state.k * 0.5;
+    for (const x of this.xe) {
+      const r = Math.random();
+      if (x.site === 'solv') {
+        if (r < 0.006 * f) {
+          let best = 0, bd = 1e9; this.cg.forEach((c, ci) => { const d = Math.hypot(c.x - x.x, c.y - x.y); if (d < bd) { bd = d; best = ci; } });
+          if (!this.cavOf(best)) { this.go(x, 'cav', best, -1); this.event = 'Solvent Xe enters an empty cage'; this.flash(x); }
+          else { const w = this.winFree(best); if (w >= 0) { this.go(x, 'win', best, w); this.event = 'Solvent Xe binds to a window of a full cage'; this.flash(x); } }
+        } else if (r < 0.04) { const t = this.solvSpot(); x.tx += (t.x - x.tx) * 0.3; x.ty += (t.y - x.ty) * 0.3; }
+      } else if (x.site === 'win') {
+        if (r < 0.010 * f) {
+          const inside = this.cavOf(x.c);
+          if (inside) { const w = x.w; this.go(x, 'cav', x.c, -1); this.go(inside, 'win', x.c, w); this.event = 'Window Xe enters and pushes the encaged Xe to the window'; this.flash(x, inside); }
+          else { this.go(x, 'cav', x.c, -1); this.event = 'Window Xe enters the empty cavity'; this.flash(x); }
+        } else if (r < 0.016 * f) { this.go(x, 'solv', -1, -1); this.event = 'Window Xe leaves to the solvent'; this.flash(x); }
+      } else if (x.site === 'cav') {
+        if (r < 0.0015 * f) { const w = this.winFree(x.c); if (w >= 0) { this.go(x, 'win', x.c, w); this.event = 'Encaged Xe exits to a window'; this.flash(x); } }
+      }
+      const j = x.site === 'solv' ? 1.6 : 0.7;
+      x.x += (x.tx - x.x) * 0.14 + (Math.random() - 0.5) * j; x.y += (x.ty - x.y) * 0.14 + (Math.random() - 0.5) * j;
+      if (x.site === 'solv') { for (const c of this.cg) { const dx = x.x - c.x, dy = x.y - c.y, d = Math.hypot(dx, dy) || 1; if (d < 60) { x.x = c.x + dx / d * 60; x.y = c.y + dy / d * 60; } } }
+    }
+    this.rings = this.rings.map((g) => ({ x: g.x, life: g.life - 1 })).filter((g) => g.life > 0);
+    const n = this.xe.length;
+    this.hist.push(['cav', 'win', 'solv'].map((k) => this.xe.filter((x) => x.site === k).length / n));
+    if (this.hist.length > 400) this.hist.shift();
+    this.setState({ tick: this.state.tick + 1 });
+  }
+  renderVals() {
+    const H = this.hist.length ? this.hist : [['cav', 'win', 'solv'].map((k) => this.xe.filter((x) => x.site === k).length / this.xe.length)];
+    const avg = [0, 1, 2].map((i) => H.reduce((s, h) => s + h[i], 0) / H.length);
+    const look = { cav: '#A3122A', win: '#BDBDBD', solv: '#0B0B0B' };
+    const btn = (on) => on ? { bd: '#0B0B0B', bg: '#0B0B0B', fg: '#FFFFFF' } : { bd: '#CCCCCC', bg: '#FFFFFF', fg: '#0B0B0B' };
+    return {
+      xe: this.xe.map((x) => ({ x: x.x.toFixed(1), y: x.y.toFixed(1), fill: look[x.site] })),
+      rings: this.rings.map((g) => ({ x: g.x.x.toFixed(1), y: g.x.y.toFixed(1), op: (g.life / 18).toFixed(2) })),
+      solv: this.solv.map((q) => ({ t: 'translate(' + q.x.toFixed(0) + ' ' + q.y.toFixed(0) + ') rotate(' + q.a + ')' })),
+      bars: [['In cavity', '#A3122A'], ['At window', '#BDBDBD'], ['In solvent', '#0B0B0B']].map(([l, c], i) => ({ label: l, fill: c, w: (150 * avg[i]).toFixed(1), pct: Math.round(100 * avg[i]) + '%', ty: 74 + i * 50, y: 82 + i * 50, cy: 70 + i * 50 })),
+      event: this.event, k: this.state.k, loadLabel: this.state.load === 'high' ? 'HIGH' : 'LOW',
+      loads: [['low', 'Low'], ['high', 'High']].map(([k, l]) => ({ label: l, ...btn(k === this.state.load), pick: () => this.setLoad(k) })),
+      onK: (e) => this.setState({ k: Number(e.target.value) })
+    };
+  }
+}
+
+
+return typeof Component === "undefined" ? DCLogic : Component;
+});
+</script>
+<script>
+DC.def("WDisorder", {"$preview": {"width": 600, "height": 540}}, function (DCLogic) {
+
+const STEP_MS = 110;
+const NI = 6, NJ = 4;
+class Component extends DCLogic {
+  constructor(p) {
+    super(p);
+    this.M = []; for (let j = 0; j < NJ; j++) for (let i = 0; i < NI; i++) this.M.push({ i, j, x: 36 + 40 * i, y: 62 + 46 * j });
+    this.X = [];
+    for (let j = 0; j < NJ; j++) for (let i = 0; i < NI; i++) this.X.push({ h: true, i, j, x: 36 + 40 * i + 20, y: 62 + 46 * j });
+    for (let j = 0; j < NJ; j++) for (let i = 0; i < NI; i++) this.X.push({ h: false, i, j, x: 36 + 40 * i, y: 62 + 46 * j + 23 });
+    this.H = (i, j) => ((j + NJ) % NJ) * NI + ((i + NI) % NI);
+    this.V = (i, j) => NI * NJ + ((j + NJ) % NJ) * NI + ((i + NI) % NI);
+    this.anions = (i, j) => ({ r: this.H(i, j), l: this.H(i - 1, j), d: this.V(i, j), u: this.V(i, j - 1) });
+    this.lor = (v, c, g) => g * g / ((v - c) * (v - c) + g * g);
+    this.pos = (n, t) => n === 2 ? 22 + 6.5 * t : (n < 2 ? 6 + 6 * n : 42 + 9 * (n - 3));
+    this.state = { tick: 0, running: false };
+    this.reset(true);
+  }
+  reset(init) {
+    const n = this.X.length; this.O = new Array(n).fill(false);
+    let c = 0; while (c < NI * NJ / 2) { const k = Math.floor(Math.random() * n); if (!this.O[k]) { this.O[k] = true; c++; } }
+    this.iter = 0; this.T = 1.5;
+    if (!init) { this.stopRun(); this.setState({ running: false, tick: this.state.tick + 1 }); }
+  }
+  mCount(i, j) { const a = this.anions(i, j); return [a.r, a.l, a.d, a.u].filter((k) => this.O[k]).length; }
+  cost() { let s = 0; for (const m of this.M) { const c = this.mCount(m.i, m.j); s += (c - 1) * (c - 1); } return s; }
+  envs() {
+    const out = [];
+    this.X.forEach((x, k) => {
+      if (this.O[k]) return;
+      let n = 0, t = 0;
+      const sides = x.h ? [[x.i, x.j, 'r', 'l'], [x.i + 1, x.j, 'l', 'r']] : [[x.i, x.j, 'd', 'u'], [x.i, x.j + 1, 'u', 'd']];
+      for (const [i, j, self, trans] of sides) { const a = this.anions(i, j); for (const key of ['r', 'l', 'd', 'u']) { if (key === self) continue; if (this.O[a[key]]) { n++; if (key === trans) t++; } } }
+      out.push([n, t]);
+    });
+    return out;
+  }
+  startRun() {
+    const mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    if (mq && mq.matches) { while (this.iter < 900) this.mcStep(); this.setState({ running: false, tick: this.state.tick + 1 }); return; }
+    if (!this.timer) this.timer = setInterval(() => this.step(), STEP_MS);
+    this.setState({ running: true });
+  }
+  stopRun() { clearInterval(this.timer); this.timer = null; }
+  componentWillUnmount() { this.stopRun(); }
+  mcStep() {
+    const n = this.X.length;
+    const os = [], fs = []; for (let k = 0; k < n; k++) (this.O[k] ? os : fs).push(k);
+    const a = os[Math.floor(Math.random() * os.length)], b = fs[Math.floor(Math.random() * fs.length)];
+    const c0 = this.cost(); this.O[a] = false; this.O[b] = true; const c1 = this.cost();
+    if (c1 > c0 && Math.random() > Math.exp(-(c1 - c0) / this.T)) { this.O[a] = true; this.O[b] = false; }
+    this.iter++; this.T = Math.max(0.05, this.T * 0.992);
+  }
+  step() {
+    for (let s = 0; s < 3; s++) this.mcStep();
+    if (this.cost() === 0 && this.iter > 60) { this.stopRun(); this.setState({ running: false, tick: this.state.tick + 1 }); return; }
+    this.setState({ tick: this.state.tick + 1 });
+  }
+  renderVals() {
+    const X0 = 324, X1 = 576, vmax = 70, gam = 1.6;
+    const px = (v) => X0 + (v / vmax) * (X1 - X0);
+    const exp = [[this.pos(2, 0), 4 / 9], [this.pos(2, 1), 4 / 9], [this.pos(2, 2), 1 / 9]];
+    const env = this.envs(); const hist = {};
+    for (const [n, t] of env) { const key = n === 2 ? '2_' + t : n + '_0'; hist[key] = (hist[key] || 0) + 1; }
+    const calc = Object.entries(hist).map(([k, c]) => { const [n, t] = k.split('_').map(Number); return [this.pos(n, t), c / env.length]; });
+    const sample = (lines) => { const pts = []; for (let v = 0; v <= vmax; v += 0.5) { let y = 0; for (const [c, w] of lines) y += w * this.lor(v, c, gam); pts.push([v, y]); } return pts; };
+    const pe = sample(exp), pc = sample(calc);
+    const scale = 180 / Math.max(...pe.map((p) => p[1]));
+    const toPath = (pts) => pts.map((p, i) => (i ? 'L' : 'M') + px(p[0]).toFixed(1) + ' ' + (270 - Math.min(200, p[1] * scale)).toFixed(1)).join('');
+    const calcLine = toPath(pc);
+    let mis = 0, tot = 0; pe.forEach((p, i) => { mis += Math.abs(p[1] - pc[i][1]); tot += p[1]; });
+    const ms = this.M.map((m) => { const ok = this.mCount(m.i, m.j) === 1; return { x: m.x, y: m.y, st: ok ? '#0B0B0B' : '#A3122A', sw: ok ? 1.4 : 2.2 }; });
+    const sat = this.M.filter((m) => this.mCount(m.i, m.j) === 1).length;
+    const btn = (on) => on ? { bd: '#0B0B0B', bg: '#0B0B0B', fg: '#FFFFFF' } : { bd: '#CCCCCC', bg: '#FFFFFF', fg: '#0B0B0B' };
+    return {
+      ms, xs: this.X.map((x, k) => ({ x: x.x, y: x.y, fill: this.O[k] ? '#A3122A' : '#707070' })),
+      bonds: this.X.map((x) => x.h ? { x1: x.x - 20, y1: x.y, x2: x.x + 20, y2: x.y } : { x1: x.x, y1: x.y - 23, x2: x.x, y2: x.y + 23 }),
+      expLine: toPath(pe), calcLine, calcFill: calcLine + 'L' + px(vmax).toFixed(1) + ' 270L' + px(0).toFixed(1) + ' 270Z',
+      iter: this.iter, mis: (mis / tot).toFixed(2), satisfied: sat + ' / ' + this.M.length + ' M with one O',
+      rb: btn(true), zb: btn(false), runLabel: this.state.running ? 'Pause' : (this.cost() === 0 ? 'Converged' : 'Fit to experiment'),
+      run: () => { if (this.state.running) { this.stopRun(); this.setState({ running: false }); } else if (this.cost() > 0) this.startRun(); },
+      reset: () => this.reset(false)
+    };
+  }
+}
+
+
+return typeof Component === "undefined" ? DCLogic : Component;
+});
+</script>
+<script>
+DC.def("Research", {"$preview": {"width": 1440, "height": 6450}}, function (DCLogic) {
+
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+
+return typeof Component === "undefined" ? DCLogic : Component;
+});
+</script>
+<script>DC.mount("Research", document.getElementById('app'));</script>
 </body>
 </html>

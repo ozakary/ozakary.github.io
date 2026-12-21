@@ -1,82 +1,45 @@
 # The Personal Academic Website of Ouail Zakary
 
-This is my personal [academic website](https://ozakary.github.io/) showcasing my research work. The website includes information about my publications, research focus, and academic contributions.
+This is my personal [academic website](https://ozakary.github.io/) showcasing my research work, publications, teaching and software.
 
 ---
-📄 Author: **Ouail Zakary**  
-- 📧 Email: [Ouail.Zakary@oulu.fi](mailto:Ouail.Zakary@oulu.fi)  
-- 🔗 ORCID: [0000-0002-7793-3306](https://orcid.org/0000-0002-7793-3306)  
-- 🌐 Website: [cc.oulu.fi/~nmrwww/members/Ouail_Zakary.html](https://cc.oulu.fi/~nmrwww/members/Ouail_Zakary.html)  
+📄 Author: **Ouail Zakary**
+- 📧 Email: [ouail.zakary@aalto.fi](mailto:ouail.zakary@aalto.fi)
+- 🔗 ORCID: [0000-0002-7793-3306](https://orcid.org/0000-0002-7793-3306)
 - 📁 Personal Website: [ozakary.github.io](https://ozakary.github.io/)
 ---
 
 ## Website Contents
 
-- **Home**: Overview of the website and news section.
-- **Research**: My research
-- **Publications**: List of publications with associated data and code.
-- **Preprints**: List of submited/under review publications with associated data and code.
-- **Conferences**: Presentations and proceedings from academic conferences.
-- **Teaching**: Teaching courses with their corresponding hour volume, and students I supervised with their corresponding projects.
-- **Software**: Code and computational tools developed during research.
-- **Grants and Collaborations**: Research funding information and collaborators.
-- **CV**: My CV and other documents.
+- **Home** (`index.html`): Introduction, research topics, key numbers and news.
+- **Research** (`research.html`): Main research topics with interactive figures.
+- **Publications** (`publications.html`): Refereed articles with abstracts, data and code.
+- **Preprints** (`preprints.html`): Submitted or under review manuscripts.
+- **Conferences** (`conferences.html`): Talks, posters and workshops.
+- **Teaching** (`teaching.html`): Courses and supervised students.
+- **Software** (`software.html`): Code, datasets and tools.
+- **Grants and Collaborations** (`grants.html`): Funding and collaborators.
+- **CV** (`cv.html`): Academic path and downloadable documents.
+- **Outside work** (`outside-work.html`): Interests, two cats and two small games.
 
 ## Technical Implementation
 
-This website is built using modern web technologies:
+Plain HTML, CSS and JavaScript served by GitHub Pages, with no build step.
 
-### Core Technologies
-- React (via Vite)
-- Tailwind CSS for styling
-- GitHub Pages for hosting
+- Each page holds its markup in a `<template>` element and its interactive logic in a script that calls `DC.def(...)`.
+- `js/dc.js` renders the templates (`{{value}}` holes, `<sc-for>` loops, `<sc-if>` conditions and `<dc-import>` components) with [Preact](https://preactjs.com/) (`js/preact.min.js`, MIT license in `js/preact-LICENSE.txt`).
+- `css/site.css` holds the shared rules, including the phone layout.
+- Fonts: Roboto, Inter, Inter Tight and Space Mono from Google Fonts.
 
-### Key Packages
-```json
-{
-  "dependencies": {
-    "react": "^18.2.0",
-    "react-router-dom": "^6.x",
-    "lucide-react": "^0.x",
-    "@tailwindcss/typography": "^0.5.x"
-  },
-  "devDependencies": {
-    "tailwindcss": "^3.x",
-    "postcss": "^8.x",
-    "autoprefixer": "^10.x",
-    "gh-pages": "^6.x"
-  }
-}
-```
-
-### Features
-- Responsive design for all device sizes
-- Interactive navigation
-- Publication cards with subscription status indicators
-- Support for chemical formulas with subscripts and superscripts
-- Academic-focused styling
-- Mobile-friendly layout
-
-## Development
-
-To run this website locally:
+To view the site locally:
 
 ```bash
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-
-# Build for production
-npm run build
-
-# Deploy to GitHub Pages
-npm run deploy
+python3 -m http.server 8000
+# then open http://localhost:8000
 ```
 
 ---
 
 For any inquiries, please reach out through:
-- University Email: [Ouail.Zakary@oulu.fi](Ouail.Zakary@oulu.fi)
+- University Email: [ouail.zakary@aalto.fi](mailto:ouail.zakary@aalto.fi)
 - GitHub: [@ozakary](https://github.com/ozakary)

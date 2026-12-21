@@ -1,255 +1,132 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Software — Ouail Zakary</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software | Ouail Zakary</title>
+<meta name="description" content="Software, code and data of Ouail Zakary.">
+<meta name="author" content="Ouail Zakary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&amp;family=Inter+Tight:wght@400;600&amp;family=Inter:ital,wght@0,400;0,500;0,600;1,400&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;family=Source+Serif+4:ital,opsz,wght@1,8..60,400&amp;display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/site.css">
+<style>
+
+body{margin:0;background:#FFFFFF}
+a{color:#A3122A}a:hover{color:#0B0B0B}
+.lk{font-size:13px;color:#A3122A;text-decoration:none;border:1px solid #DEDEDE;padding:5px 10px;border-radius:5px;background:#FFFFFF;display:inline-block}
+.lk:hover{border-color:#A3122A;color:#0B0B0B}
+.chip{font-family:Inter,sans-serif;font-size:13px;min-height:36px;padding:6px 14px;border-radius:18px;cursor:pointer}
+.sl{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:1.5px;color:#A3122A;margin:0 0 14px}
+.hr{height:1px;background:#DEDEDE;margin:48px 0 32px}
+button:focus-visible,a:focus-visible{outline:2px solid #A3122A;outline-offset:2px}
+
+.pl{display:flex;align-items:center;gap:9px;color:#262626;text-decoration:none}.pl:hover{color:#A3122A}
+.nl{color:#B5B5B5;text-decoration:none;font-size:13px;padding:12px 0;display:inline-block}.nl:hover{color:#FFFFFF}
+.card{display:flex;flex-direction:column;gap:10px;padding:22px 22px 20px;background:#FFFFFF;border:1px solid #E6E6E6;border-radius:12px;transition:opacity .2s}
+.tg{font-family:'Space Mono',monospace;font-size:11px;padding:3px 8px;border-radius:4px}
+</style>
 </head>
 <body>
+<div id="app"></div>
+<noscript><p style="font-family: sans-serif; padding: 24px">This website needs JavaScript. Contact: <a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a></p></noscript>
+<template id="tpl-Software">
 
-<nav class="sitenav">
-  <a class="sitenav-name" href="index.html">Ouail Zakary</a>
-  <div class="sitenav-links">
-    <a href="index.html">Home</a>
-    <a href="research.html">Research</a>
-    <a href="publications.html">Publications</a>
-    <a href="preprints.html">Preprints</a>
-    <a href="conferences.html">Conferences</a>
-    <a href="teaching.html">Teaching</a>
-    <a href="software.html" class="active">Software</a>
-    <a href="grants.html">Grants &amp; Collaborations</a>
-    <a href="cv.html">CV</a>
-  </div>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0B0B0B; background: #FFFFFF">
+<header style="background: #0B0B0B; border-bottom: 1px solid #262626">
+<nav style="max-width: 1200px; margin: 0 auto; padding: 6px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px">
+<a href="index.html" style="font-family: 'Roboto', sans-serif; font-size: 21px; color: #FFFFFF; text-decoration: none; font-weight: 600">Ouail Zakary</a>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 20px"><a class="nl" href="index.html" style="">Home</a><a class="nl" href="research.html" style="">Research</a><a class="nl" href="publications.html" style="">Publications</a><a class="nl" href="preprints.html" style="">Preprints</a><a class="nl" href="conferences.html" style="">Conferences</a><a class="nl" href="teaching.html" style="">Teaching</a><a class="nl" href="software.html" style="color: #FFFFFF; border-bottom: 2px solid #F0707F">Software</a><a class="nl" href="grants.html" style="">Grants &amp; Collaborations</a><a class="nl" href="cv.html" style="">CV</a></div>
 </nav>
-
-<main>
-<div class="inner">
-  <h2>Software &amp; code</h2>
-  <div class="page-sub">Open-source tools, pipelines &amp; datasets</div>
-
-  <p class="intro-p">All code and datasets associated with publications are made publicly available on GitHub and Zenodo/FairData/FigShare upon publication. Below are the main repositories.</p>
-
-  <div class="sw">
-    <div class="st">NMR Observables and nuclear quantum effects project</div>
-    <div class="sd">This is the Supporting Code for the manuscript “<i>Machine Learning for NMR Observables Sensitive to Nuclear Quantum Effects</i>“.</div>
-    <div class="sm">Associated with: <em>ChemRxiv <b>2026</b></em> &nbsp;·&nbsp;
-    <a href="https://doi.org/10.26434/chemrxiv.15011276/v1" target="_blank" rel="noopener">Paper</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ossi0/Data-C70_ML-NMR" target="_blank" rel="noopener">GitHub: Data-C70_ML-NMR</a>
-    </div>
-    <span class="stag">Shell</span>    
-    <span class="stag">Python</span>
-    <span class="stag">ASE</span>  
-    <span class="stag">i-PI</span>
-    <span class="stag">NequIP</span>    
-    <span class="stag">MatTen</span>    
-  </div>
-
-  <div class="sw">
-    <div class="st">Confinement-driven <sup>129</sup>Xe NMR relaxation project</div>
-    <div class="sd">This is the Supporting Code for the manuscript “<i>Machine Learning-Powered Simulations of Confinement-Driven <sup>129</sup>Xe Nuclear Spin Relaxation</i>“.</div>
-    <div class="sm">Associated with: <em>ChemRxiv <b>2026</b></em> &nbsp;·&nbsp;
-    <a href="https://doi.org/10.26434/chemrxiv.15009993/v1" target="_blank" rel="noopener">Paper</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ozakary/data-Xe_at_CNTs_relax" target="_blank" rel="noopener">GitHub: data-Xe_at_CNTs_relax</a>
-    </div>
-    <span class="stag">Shell</span>    
-    <span class="stag">Python</span>
-    <span class="stag">ASE</span>    
-  </div>
-
-  <div class="sw">
-    <div class="st">Xe at carbon nanotubes project</div>
-    <div class="sd">This is the Supporting Code for the manuscript “<i>Carbon Nanotube-Induced Magnetic Shielding Effects on <sup>129</sup>Xe NMR from Equivariant Neural Networks</i>“.</div>
-    <div class="sm">Associated with: <em>Phys. Chem. Chem. Phys. <b>2026</b>, in press</em> &nbsp;·&nbsp;
-    <a href="https://doi.org/10.1039/D6CP03538H" target="_blank" rel="noopener">Paper</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ozakary/data-Xe_at_CNTs" target="_blank" rel="noopener">GitHub: data-Xe_at_CNTs</a>
-    </div>
-    <span class="stag">Shell</span>    
-    <span class="stag">VASP</span>
-    <span class="stag">Python</span>
-    <span class="stag">ASE</span>    
-    <span class="stag">MACE</span>
-    <span class="stag">MatTen</span>
-    <span class="stag">LAMMPS</span>
-    <span class="stag">OVITO</span>
-  </div>
-
-  <div class="sw">
-    <div class="st">RuP project</div>
-    <div class="sd">This is the supporting code for the manuscript “<i>Local Symmetry Breaking and Two-Stage Phase Transitions in RuP Uncovered by a Fine-Tuned Atomistic Foundation Model</i>“.</div>
-    <div class="sm">Associated with: <em>ChemRxiv <b>2026</b></em> &nbsp;·&nbsp;
-    <a href="https://doi.org/10.26434/chemrxiv.15001387/v2" target="_blank" rel="noopener">Paper</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ozakary/data-RuP" target="_blank" rel="noopener">GitHub: data-RuP</a>
-    </div>
-    <span class="stag">Shell</span>    
-    <span class="stag">VASP</span>
-    <span class="stag">Python</span>
-    <span class="stag">ASE</span>    
-    <span class="stag">MACE</span>
-    <span class="stag">LAMMPS</span>
-    <span class="stag">Spglib</span>
-    <span class="stag">Phonopy</span>
-    <span class="stag">dynosor</span>
-    <span class="stag">VESTA</span>
-    <span class="stag">OVITO</span>
-  </div>
-
-  <div class="sw">
-    <div class="st">C<sub>60</sub> fullerene project</div>
-    <div class="sd">This is the supporting code for the manuscript “<i>Machine Learning-Accelerated Path Integral Molecular Dynamics and <sup>13</sup>C NMR Simulations Unlock New Insights Into Quantum Effects in C<sub>60</sub> Fullerene</i>“.</div>
-    <div class="sm">Associated with: <em>J. Phys. Chem. A <b>2026</b>, 130, 2169–2181</em> &nbsp;·&nbsp;
-    <a href="https://doi.org/10.1021/acs.jpca.6c00238" target="_blank" rel="noopener">Paper</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ozakary/data-C60_ML" target="_blank" rel="noopener">GitHub: data-C60_ML</a>
-    </div>
-    <span class="stag">Shell</span>    
-    <span class="stag">DFTB+</span>    
-    <span class="stag">TURBOMOLE</span>
-    <span class="stag">Python</span>
-    <span class="stag">ASE</span>   
-    <span class="stag">NEP</span> 
-    <span class="stag">SchNet</span>
-    <span class="stag">GPUMD</span>
-    <span class="stag">VMD</span>
-  </div>
-
-  <div class="sw">
-    <div class="st">Porous liquids project</div>
-    <div class="sd">This is the supporting code for the manuscript “<i>Equivariant Neural Networks Reveal How Host–Guest Interactions Shape <sup>129</sup>Xe NMR in Porous Liquids</i>”.</div>
-    <div class="sm">Associated with: <em>J. Phys. Chem. Lett. <b>2025</b>, 16, 12095–12103</em> &nbsp;·&nbsp;
-    <a href="https://doi.org/10.1021/acs.jpclett.5c02846" target="_blank" rel="noopener">Paper</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ozakary/data-Xe_at_CC3_at_TBA" target="_blank" rel="noopener">GitHub: data-Xe_at_CC3_at_TBA</a>
-    </div>
-    <span class="stag">Shell</span>  
-    <span class="stag">DFTB+</span>      
-    <span class="stag">TURBOMOLE</span>
-    <span class="stag">VASP</span>    
-    <span class="stag">Python</span>
-    <span class="stag">ASE</span>   
-    <span class="stag">Allegro</span> 
-    <span class="stag">NequIP</span> 
-    <span class="stag">MatTen</span>
-    <span class="stag">scikit-learn</span>
-    <span class="stag">LAMMPS</span>
-    <span class="stag">VMD</span>
-    <span class="stag">OVITO</span>    
-  </div>
-
-  <div class="sw">
-    <div class="st">Local atomic environmnent analyzer</div>
-    <div class="sd">A Python tool for analyzing the local environment around Xenon atoms in molecular clusters and identifying anomalous structures based on coordination number thresholds.</div>
-    <div class="sm">
-    <a href="https://github.com/ozakary/ClusterProbe" target="_blank" rel="noopener">GitHub: ClusterProbe</a>
-    </div>
-    <span class="stag">Python</span>
-    <span class="stag">ASE</span>    
-  </div>
-
-  <div class="sw">
-    <div class="st">MD simulations trajectory slicer</div>
-    <div class="sd">A versatile Python tool for converting LAMMPS dump files to XYZ format and sampling molecular dynamics trajectories with precise frame control.</div>
-    <div class="sm">
-    <a href="https://github.com/ozakary/TrajSlicer" target="_blank" rel="noopener">GitHub: TrajSlicer</a>
-    </div>
-    <span class="stag">Python</span>
-  </div>
-
-  <div class="sw">
-    <div class="st">NMR parameters extraction from VASP (versions < 6.6)</div>
-    <div class="sd">The VASP NMR Parameter Calculator extracts and processes NMR data from VASP output files (OUTCAR) that the standard VASP processing doesn't provide directly. This tool is particularly useful for researchers working with NMR computations in material science.</div>
-    <div class="sm">
-    <a href="https://github.com/ozakary/NMR-VASP" target="_blank" rel="noopener">GitHub: NMR-VASP</a>
-    </div>
-    <span class="stag">Python</span>
-    <span class="stag">VASP</span>
-  </div>
-
-  <div class="sw">
-    <div class="st">PIMD GUI for teaching</div>
-    <div class="sd">This is Exercise N°4 from the Computational Physics and Chemistry 2025 course.</div>
-    <div class="sm">
-    <a href="https://github.com/ozakary/water-pimd-simulations" target="_blank" rel="noopener">GitHub: water-pimd-simulations</a>
-    </div>
-    <span class="stag">I-PI</span>
-    <span class="stag">LAMMPS</span>
-    <span class="stag">Python</span>
-    <span class="stag">Shell</span>
-    <span class="stag">Jpyter Notebook</span>
-    <span class="stag">Tkinter</span>
-    <span class="stag">Ipykernel</span>
-  </div>
-
-  <div class="sw">
-    <div class="st">Pyrochlore oxyfluorides project</div>
-    <div class="sd">This is the Supporting Dataset for the manuscript “<i>Revealed Preferential Short-Range Anion Ordering in Disordered RbM<sub>2</sub>O<sub>5</sub>F (M = Nb, Ta) Pyrochlore-Type Oxyfluorides</i>”.</div>
-    <div class="sm">Associated with: <em>Inorg. Chem. <b>2025</b>, 64, 5764–5777</em> &nbsp;·&nbsp;
-    <a href="https://doi.org/10.1021/acs.inorgchem.5c00615" target="_blank" rel="noopener">Paper</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ozakary/data-RbM2O5F" target="_blank" rel="noopener">GitHub: data-RbM2O5F</a>
-    </div>
-    <span class="stag">Shell</span>  
-    <span class="stag">VASP</span>    
-    <span class="stag">Python</span>
-    <span class="stag">ASE</span>   
-    <span class="stag">mrsimulator</span> 
-    <span class="stag">Supercell</span>
-    <span class="stag">DMFit</span>
-    <span class="stag">VESTA</span>
-  </div>
-
-  <div class="sw">
-    <div class="st">Ordered oxyfluorides project</div>
-    <div class="sd">This is the Supporting Dataset for the manuscript “<i>Different Magnitudes of Second-Order Jahn-Teller Effect in Isostructural NaMO<sub>2</sub>F<sub>2</sub> (M = Nb, Ta) Oxyfluorides</i>”.</div>
-    <div class="sm">Associated with: <em>J. Alloys Compd. <b>2025</b>, 1010, 177457</em> &nbsp;·&nbsp;
-    <a href="https://doi.org/10.1016/j.jallcom.2024.177457" target="_blank" rel="noopener">Paper</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ozakary/data-NaMO2F2" target="_blank" rel="noopener">GitHub: data-NaMO2F2</a>
-    </div>
-    <span class="stag">Shell</span>  
-    <span class="stag">VASP</span>    
-    <span class="stag">Python</span>
-    <span class="stag">DMFit</span>
-    <span class="stag">VESTA</span>
-  </div>
-
+</header>
+<main style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 72px; box-sizing: border-box">
+<div style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.5px; color: #A3122A; margin-bottom: 10px">SOFTWARE</div>
+<h1 style="font-family: 'Roboto', sans-serif; font-weight: 400; font-size: 44px; margin: 0 0 8px">Software &amp; code</h1>
+<p style="font-size: 16px; color: #5C5C5C; margin: 0 0 28px">Open-source tools, pipelines &amp; datasets</p>
+<p style="font-size: 17px; line-height: 1.75; color: #3B3B3B; max-width: 820px; margin: 0 0 28px">All code and datasets associated with publications are made publicly available on GitHub and Zenodo/FairData/FigShare upon publication. Below are the main repositories.</p>
+<section style="background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 12px; padding: 18px 20px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-bottom: 12px"><span style="font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: 1.2px; color: #5C5C5C">FILTER BY TOOL</span><a href="https://github.com/ozakary" style="font-size: 13px">All repositories on GitHub →</a></div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><sc-for list="{{tags}}" as="t" hint-placeholder-count="12"><button onClick="{{t.pick}}" style="font-family: 'Space Mono', monospace; font-size: 12px; min-height: 32px; padding: 5px 10px; border-radius: 16px; cursor: pointer; border: 1px solid {{t.bd}}; background: {{t.bg}}; color: {{t.fg}}">{{t.t}} <span style="opacity: 0.6">{{t.n}}</span></button></sc-for></div>
+</section>
+<h2 style="font-family: 'Roboto', sans-serif; font-weight: 400; font-size: 28px; margin: 40px 0 16px">Supporting code and data for publications</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 16px">
+<sc-for list="{{pubs}}" as="w" hint-placeholder-count="4">
+<article class="card" style="opacity: {{w.op}}; border-color: {{w.bd}}">
+<div style="display: flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6l2 2h8v14H4z" fill="none" stroke="#A3122A" stroke-width="1.6" stroke-linejoin="round"></path></svg><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">{{w.repo}}</span></div>
+<h3 style="font-family: 'Roboto', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.35; margin: 0">{{w.title}}</h3>
+<p style="font-size: 14px; line-height: 1.65; color: #3B3B3B; margin: 0">{{w.desc}}</p>
+<sc-if value="{{w.pub}}" hint-placeholder-val="{{ true }}"><div style="font-size: 13px; color: #5C5C5C">Associated with <i>{{w.assoc}}</i></div></sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px"><sc-for list="{{w.tg}}" as="t" hint-placeholder-count="5"><span class="tg" style="background: {{t.bg}}; color: {{t.fg}}">{{t.t}}</span></sc-for></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px"><sc-for list="{{w.links}}" as="l" hint-placeholder-count="2"><a class="lk" href="{{l.u}}">{{l.t}}</a></sc-for></div>
+</article>
+</sc-for>
+</div>
+<h2 style="font-family: 'Roboto', sans-serif; font-weight: 400; font-size: 28px; margin: 44px 0 16px">Tools</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 16px">
+<sc-for list="{{tools}}" as="w" hint-placeholder-count="4">
+<article class="card" style="opacity: {{w.op}}; border-color: {{w.bd}}">
+<div style="display: flex; align-items: center; gap: 10px"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6l2 2h8v14H4z" fill="none" stroke="#A3122A" stroke-width="1.6" stroke-linejoin="round"></path></svg><span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #A3122A">{{w.repo}}</span></div>
+<h3 style="font-family: 'Roboto', sans-serif; font-weight: 600; font-size: 19px; line-height: 1.35; margin: 0">{{w.title}}</h3>
+<p style="font-size: 14px; line-height: 1.65; color: #3B3B3B; margin: 0">{{w.desc}}</p>
+<sc-if value="{{w.pub}}" hint-placeholder-val="{{ true }}"><div style="font-size: 13px; color: #5C5C5C">Associated with <i>{{w.assoc}}</i></div></sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px"><sc-for list="{{w.tg}}" as="t" hint-placeholder-count="5"><span class="tg" style="background: {{t.bg}}; color: {{t.fg}}">{{t.t}}</span></sc-for></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px"><sc-for list="{{w.links}}" as="l" hint-placeholder-count="2"><a class="lk" href="{{l.u}}">{{l.t}}</a></sc-for></div>
+</article>
+</sc-for>
 </div>
 </main>
-
-<footer class="footer">
-  <div class="fs">
-    <h4>Contact</h4>
-    <p>Ouail Zakary</p>
-    <a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a>
-  </div>
-  <div class="fs">
-    <h4>Address</h4>
-    <p>Dept. of Chemistry and Materials Science (CMAT)</p>
-    <p>School of Chemical Engineering</p>
-    <p>Aalto University</p>
-    <p>P.O. Box 11000, FI-00076 Aalto, Finland</p>
-  </div>
-  <div class="fs">
-    <h4>Academic profiles</h4>
-    <a class="profile-link" href="https://github.com/ozakary" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="#1a1a1a" style="flex-shrink:0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-      GitHub: ozakary
-    </a>
-    <a class="profile-link" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect width="24" height="24" rx="3" fill="#E9711C"/><text x="2" y="17" font-size="11" font-weight="bold" font-family="Arial,sans-serif" fill="white">SC</text></svg>
-      Scopus ID: 58662986700
-    </a>
-    <a class="profile-link" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><rect width="24" height="24" rx="3" fill="#5D4B9E"/><path d="M4 7 L8 17 L12 10 L16 17 L20 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-      ResearcherID: OSI-7733-2025
-    </a>
-    <a class="profile-link" href="https://orcid.org/0000-0002-7793-3306" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><circle cx="12" cy="12" r="12" fill="#A6CE39"/><circle cx="7.8" cy="6.5" r="1.4" fill="white"/><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"/><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"/><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
-      ORCID: 0000-0002-7793-3306
-    </a>
-    <a class="profile-link" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ" target="_blank" rel="noopener">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink:0"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"/><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"/><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="15.5" r="1.8" fill="#FBBC04"/></svg>
-      Google Scholar
-    </a>
-  </div>
+<footer style="background: #F0F0F0; border-top: 1px solid #DEDEDE; color: #262626">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px; font-size: 14px; line-height: 1.75">
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">CONTACT</h4>
+<p style="margin: 0">Ouail Zakary</p>
+<a href="mailto:ouail.zakary@aalto.fi">ouail.zakary@aalto.fi</a>
+</div>
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">ADDRESS</h4>
+<p style="margin: 0">Dept. of Chemistry and Materials Science (CMAT)</p>
+<p style="margin: 0">School of Chemical Engineering</p>
+<p style="margin: 0">Aalto University</p>
+<p style="margin: 0">P.O. Box 11000, FI-00076 Aalto, Finland</p>
+</div>
+<div>
+<h4 style="margin: 0 0 12px; font-family: 'Space Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 1.5px; color: #A3122A">ACADEMIC PROFILES</h4>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<a class="pl" href="https://github.com/ozakary"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1a1a1a" style="flex-shrink: 0" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"></path></svg>GitHub: ozakary</a>
+<a class="pl" href="https://www.scopus.com/authid/detail.uri?authorId=58662986700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#E9711C"></rect><text x="2" y="17" font-size="11" font-weight="bold" font-family="Arial,sans-serif" fill="white">SC</text></svg>Scopus ID: 58662986700</a>
+<a class="pl" href="https://www.webofscience.com/wos/author/record/OSI-7733-2025"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><rect width="24" height="24" rx="3" fill="#5D4B9E"></rect><path d="M4 7 L8 17 L12 10 L16 17 L20 7" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path></svg>ResearcherID: OSI-7733-2025</a>
+<a class="pl" href="https://orcid.org/0000-0002-7793-3306"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#A6CE39"></circle><circle cx="7.8" cy="6.5" r="1.4" fill="white"></circle><rect x="6.9" y="9.2" width="1.8" height="8.8" rx="0.9" fill="white"></rect><rect x="10.8" y="6" width="1.8" height="12" rx="0.9" fill="white"></rect><path d="M12.6 6 Q19.5 6 19.5 12 Q19.5 18 12.6 18" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round"></path></svg>ORCID: 0000-0002-7793-3306</a>
+<a class="pl" href="https://scholar.google.com/citations?user=kKUFATIAAAAJ"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" style="flex-shrink: 0" aria-hidden="true"><path d="M12 2 L22 7.5 L12 13 L2 7.5 Z" fill="#4285F4"></path><path d="M6 10.5 L6 16.5 Q12 20.5 18 16.5 L18 10.5 L12 13 Z" fill="#1A73E8"></path><line x1="22" y1="7.5" x2="22" y2="14" stroke="#FBBC04" stroke-width="2" stroke-linecap="round"></line><circle cx="22" cy="15.5" r="1.8" fill="#FBBC04"></circle></svg>Google Scholar</a>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid #DEDEDE; padding: 16px 32px; text-align: center; font-size: 13px; color: #5C5C5C">© 2026 Ouail Zakary · ozakary.github.io · <a href="outside-work.html" style="color: inherit">Outside work</a></div>
 </footer>
-<div class="fbot">© 2026 Ouail Zakary &nbsp;·&nbsp; ozakary.github.io</div>
+</div>
+</template>
+<script src="js/preact.min.js"></script>
+<script src="js/dc.js"></script>
+<script>
+DC.def("Software", {"$preview": {"width": 1440, "height": 2780}, "sw": {"editor": null, "default": [{"title": "NMR Observables and nuclear quantum effects project", "desc": "This is the Supporting Code for the manuscript “Machine Learning for NMR Observables Sensitive to Nuclear Quantum Effects“.", "assoc": "ChemRxiv 2026", "links": [{"t": "Paper", "u": "https://doi.org/10.26434/chemrxiv.15011276/v1"}, {"t": "GitHub: Data-C70_ML-NMR", "u": "https://github.com/ossi0/Data-C70_ML-NMR"}], "tags": ["Shell", "Python", "ASE", "i-PI", "NequIP", "MatTen"], "repo": "Data-C70_ML-NMR", "pub": true}, {"title": "Confinement-driven ¹²⁹Xe NMR relaxation project", "desc": "This is the Supporting Code for the manuscript “Machine Learning-Powered Simulations of Confinement-Driven ¹²⁹Xe Nuclear Spin Relaxation“.", "assoc": "ChemRxiv 2026", "links": [{"t": "Paper", "u": "https://doi.org/10.26434/chemrxiv.15009993/v1"}, {"t": "GitHub: data-Xe_at_CNTs_relax", "u": "https://github.com/ozakary/data-Xe_at_CNTs_relax"}], "tags": ["Shell", "Python", "ASE"], "repo": "data-Xe_at_CNTs_relax", "pub": true}, {"title": "Xe at carbon nanotubes project", "desc": "This is the Supporting Code for the manuscript “Carbon Nanotube-Induced Magnetic Shielding Effects on ¹²⁹Xe NMR from Equivariant Neural Networks“.", "assoc": "Phys. Chem. Chem. Phys. 2026, in press", "links": [{"t": "Paper", "u": "https://doi.org/10.1039/D6CP03538H"}, {"t": "GitHub: data-Xe_at_CNTs", "u": "https://github.com/ozakary/data-Xe_at_CNTs"}], "tags": ["Shell", "VASP", "Python", "ASE", "MACE", "MatTen", "LAMMPS", "OVITO"], "repo": "data-Xe_at_CNTs", "pub": true}, {"title": "RuP project", "desc": "This is the supporting code for the manuscript “Local Symmetry Breaking and Two-Stage Phase Transitions in RuP Uncovered by a Fine-Tuned Atomistic Foundation Model“.", "assoc": "ChemRxiv 2026", "links": [{"t": "Paper", "u": "https://doi.org/10.26434/chemrxiv.15001387/v2"}, {"t": "GitHub: data-RuP", "u": "https://github.com/ozakary/data-RuP"}], "tags": ["Shell", "VASP", "Python", "ASE", "MACE", "LAMMPS", "Spglib", "Phonopy", "dynosor", "VESTA", "OVITO"], "repo": "data-RuP", "pub": true}, {"title": "C₆₀ fullerene project", "desc": "This is the supporting code for the manuscript “Machine Learning-Accelerated Path Integral Molecular Dynamics and ¹³C NMR Simulations Unlock New Insights Into Quantum Effects in C₆₀ Fullerene“.", "assoc": "J. Phys. Chem. A 2026, 130, 2169–2181", "links": [{"t": "Paper", "u": "https://doi.org/10.1021/acs.jpca.6c00238"}, {"t": "GitHub: data-C60_ML", "u": "https://github.com/ozakary/data-C60_ML"}], "tags": ["Shell", "DFTB+", "TURBOMOLE", "Python", "ASE", "NEP", "SchNet", "GPUMD", "VMD"], "repo": "data-C60_ML", "pub": true}, {"title": "Porous liquids project", "desc": "This is the supporting code for the manuscript “Equivariant Neural Networks Reveal How Host–Guest Interactions Shape ¹²⁹Xe NMR in Porous Liquids”.", "assoc": "J. Phys. Chem. Lett. 2025, 16, 12095–12103", "links": [{"t": "Paper", "u": "https://doi.org/10.1021/acs.jpclett.5c02846"}, {"t": "GitHub: data-Xe_at_CC3_at_TBA", "u": "https://github.com/ozakary/data-Xe_at_CC3_at_TBA"}], "tags": ["Shell", "DFTB+", "TURBOMOLE", "VASP", "Python", "ASE", "Allegro", "NequIP", "MatTen", "scikit-learn", "LAMMPS", "VMD", "OVITO"], "repo": "data-Xe_at_CC3_at_TBA", "pub": true}, {"title": "Local atomic environmnent analyzer", "desc": "A Python tool for analyzing the local environment around Xenon atoms in molecular clusters and identifying anomalous structures based on coordination number thresholds.", "assoc": "", "links": [{"t": "GitHub: ClusterProbe", "u": "https://github.com/ozakary/ClusterProbe"}], "tags": ["Python", "ASE"], "repo": "ClusterProbe", "pub": false}, {"title": "MD simulations trajectory slicer", "desc": "A versatile Python tool for converting LAMMPS dump files to XYZ format and sampling molecular dynamics trajectories with precise frame control.", "assoc": "", "links": [{"t": "GitHub: TrajSlicer", "u": "https://github.com/ozakary/TrajSlicer"}], "tags": ["Python"], "repo": "TrajSlicer", "pub": false}, {"title": "NMR parameters extraction from VASP (versions < 6.6)", "desc": "The VASP NMR Parameter Calculator extracts and processes NMR data from VASP output files (OUTCAR) that the standard VASP processing doesn't provide directly. This tool is particularly useful for researchers working with NMR computations in material science.", "assoc": "", "links": [{"t": "GitHub: NMR-VASP", "u": "https://github.com/ozakary/NMR-VASP"}], "tags": ["Python", "VASP"], "repo": "NMR-VASP", "pub": false}, {"title": "PIMD GUI for teaching", "desc": "This is Exercise N°4 from the Computational Physics and Chemistry 2025 course.", "assoc": "", "links": [{"t": "GitHub: water-pimd-simulations", "u": "https://github.com/ozakary/water-pimd-simulations"}], "tags": ["I-PI", "LAMMPS", "Python", "Shell", "Jpyter Notebook", "Tkinter", "Ipykernel"], "repo": "water-pimd-simulations", "pub": false}, {"title": "Pyrochlore oxyfluorides project", "desc": "This is the Supporting Dataset for the manuscript “Revealed Preferential Short-Range Anion Ordering in Disordered RbM₂O₅F (M = Nb, Ta) Pyrochlore-Type Oxyfluorides”.", "assoc": "Inorg. Chem. 2025, 64, 5764–5777", "links": [{"t": "Paper", "u": "https://doi.org/10.1021/acs.inorgchem.5c00615"}, {"t": "GitHub: data-RbM2O5F", "u": "https://github.com/ozakary/data-RbM2O5F"}], "tags": ["Shell", "VASP", "Python", "ASE", "mrsimulator", "Supercell", "DMFit", "VESTA"], "repo": "data-RbM2O5F", "pub": true}, {"title": "Ordered oxyfluorides project", "desc": "This is the Supporting Dataset for the manuscript “Different Magnitudes of Second-Order Jahn-Teller Effect in Isostructural NaMO₂F₂ (M = Nb, Ta) Oxyfluorides”.", "assoc": "J. Alloys Compd. 2025, 1010, 177457", "links": [{"t": "Paper", "u": "https://doi.org/10.1016/j.jallcom.2024.177457"}, {"t": "GitHub: data-NaMO2F2", "u": "https://github.com/ozakary/data-NaMO2F2"}], "tags": ["Shell", "VASP", "Python", "DMFit", "VESTA"], "repo": "data-NaMO2F2", "pub": true}]}}, function (DCLogic) {
 
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { tag: null }; }
+  renderVals() {
+    const sw = this.props.sw || []; const tag = this.state.tag;
+    const key = (t) => t.toLowerCase();
+    const cnt = {}; const disp = {};
+    sw.forEach((w) => w.tags.forEach((t) => { const k = key(t); cnt[k] = (cnt[k] || 0) + 1; if (!disp[k]) disp[k] = t; }));
+    const tags = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a] || a.localeCompare(b)).map((k) => { const on = k === tag; return { t: disp[k], n: cnt[k], bd: on ? '#A3122A' : '#DEDEDE', bg: on ? '#A3122A' : '#FFFFFF', fg: on ? '#FFFFFF' : '#0B0B0B', pick: () => this.setState({ tag: on ? null : k }) }; });
+    const map = (w) => { const has = !tag || w.tags.some((t) => key(t) === tag); return { ...w, op: has ? 1 : 0.28, bd: has && tag ? '#A3122A' : '#E6E6E6', tg: w.tags.map((t) => ({ t, bg: key(t) === tag ? '#A3122A' : '#F7E6E9', fg: key(t) === tag ? '#FFFFFF' : '#7E0E21' })) }; };
+    return { tags, pubs: sw.filter((w) => w.pub).map(map), tools: sw.filter((w) => !w.pub).map(map) };
+  }
+}
+
+return typeof Component === "undefined" ? DCLogic : Component;
+});
+</script>
+<script>DC.mount("Software", document.getElementById('app'));</script>
 </body>
 </html>
