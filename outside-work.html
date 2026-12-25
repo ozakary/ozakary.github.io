@@ -345,7 +345,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #A3122A;outline-offset:2p
 </section>
 </sc-if>
 <sc-if value="{{selNaava}}" hint-placeholder-val="{{ false }}">
-<p style="font-size: 15px; line-height: 1.7; color: #3B3B3B; max-width: 780px; margin: 0 0 16px">Naava loves treats but never wants to be touched. Take a treat from the jar and bring it to her bowl without entering her personal space. Boxes and toys that Laku knocked over block parts of the room, and later Laku himself lies in the way. A treat that falls is his, so drop one on purpose to lure him out of the path. Each level starts when your hand reaches the jar. If Naava gets stressed, the game is over, and each level gets harder.</p>
+<p style="font-size: 15px; line-height: 1.7; color: #3B3B3B; max-width: 780px; margin: 0 0 16px">Naava loves treats but never wants to be touched. Take a treat from the jar and bring it to her bowl without entering her personal space. Boxes and toys that Laku knocked over block parts of the room, and later Laku himself lies in the way. A treat that falls is his, so drop one on purpose to lure him out of the path. Each level starts when your hand reaches the jar. If Naava gets stressed, the game is over, and each level gets harder. From level 5 Naava walks around, and from level 7 Laku does too.</p>
 <section aria-label="Do not touch Naava game" style="background: #FFFFFF; border: 1px solid #E6E6E6; border-radius: 14px; padding: 18px 20px 16px">
 <div style="display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; margin-bottom: 12px">
 <span style="font-family: 'Space Mono', monospace; font-size: 12px; letter-spacing: 1.4px; color: #A3122A">DO NOT TOUCH NAAVA</span>
@@ -582,7 +582,7 @@ class Component extends DCLogic {
   level2(lv) {
     const g = this.g2, rnd = Math.random;
     g.lv = lv; g.left = 3; g.carry = false; g.floor = []; g.nerv = 0; g.over = false; g.ready = false;
-    const R = Math.min(160, 98 + 12 * lv);
+    const R = lv >= 5 ? 150 : Math.min(160, 98 + 12 * lv);
     g.bowl = { x: 925, y: 70 + rnd() * 280 };
     // Naava sits between the walls, leaving room to pass above or below
     let ny = g.bowl.y + (rnd() - 0.5) * 120;
@@ -590,6 +590,12 @@ class Component extends DCLogic {
     ny = Math.max(60, Math.min(360, ny));
     if (ny - R < 45 && ny + R > 375) ny = ny < 210 ? 375 - R - 5 : R + 50;
     g.naava = { x: 545, y: ny, a: Math.PI, mode: 'sit', tx: 545, ty: ny, R };
+    // from level 5 Naava walks slowly up and down, so the free side above or below her changes
+    if (lv >= 5) {
+      const lo = R + 5, hi = 415 - R, period = Math.max(7, 11 - 0.5 * (lv - 5));
+      g.naava.patrol = { y0: (lo + hi) / 2, amp: (hi - lo) / 2, w: 2 * Math.PI / period, ph: rnd() * 2 * Math.PI, wx: 2 * Math.PI / (period * 1.7) };
+      g.naava.y = g.naava.patrol.y0 + g.naava.patrol.amp * Math.sin(g.naava.patrol.ph); g.naava.ty = g.naava.y;
+    }
     const gapsFor = (n) => { const out = []; let tries = 0; while (out.length < n && tries < 200) { tries++; const y = 55 + rnd() * 310; if (out.every((q) => Math.abs(q - y) > 120)) out.push(y); } return out; };
     g.walls = [{ x: 262, gaps: gapsFor(lv >= 6 ? 1 : 2) }];
     if (lv >= 2) g.walls.push({ x: 772, gaps: gapsFor(lv >= 4 ? 1 : 2) });
@@ -601,6 +607,14 @@ class Component extends DCLogic {
       msg = w.gaps.length === 1 ? 'Level ' + lv + '. Laku lies in the only way through. Go to the jar to start' : 'Level ' + lv + '. Laku is lying in one of the gaps. Go to the jar to start';
     }
     g.laku = { x: lx, y: ly, a: Math.PI / 2, mode: 'lie', tx: lx, ty: ly, t: 0 };
+    // from level 7 Laku gets up, walks away from the gap and comes back to lie in it
+    if (lv >= 7) {
+      const w = g.walls[g.walls.length - 1];
+      const by = ly < 210 ? ly + 120 : ly - 120;
+      g.laku.patrol = { a: { x: lx, y: ly }, b: { x: w.x + 85, y: by }, to: 'b', wait: 1 + rnd() * 2, v: Math.min(75, 40 + 6 * (lv - 7)), rest: Math.max(1.2, 3 - 0.3 * (lv - 7)) };
+    }
+    if (lv === 5) msg = 'Level 5. Naava is restless now. Go to the jar to start';
+    if (lv === 7) msg = 'Level 7. Laku gets up and walks around now. Go to the jar to start';
     g.msg = msg;
   }
   dropAt2(x, y, msg) {
@@ -622,6 +636,10 @@ class Component extends DCLogic {
     // Naava
     if (N.mode === 'flee') { const dx = N.tx - N.x, dy = N.ty - N.y, d = Math.hypot(dx, dy); if (d > 4) { N.x += dx / d * Math.min(d, 260 * dt); N.y += dy / d * Math.min(d, 260 * dt); N.a = Math.atan2(dy, dx); } }
     else if (P.on && g.ready && !g.over) { const ta = Math.atan2(P.y - N.y, P.x - N.x); let da = ta - N.a; while (da > Math.PI) da -= 2 * Math.PI; while (da < -Math.PI) da += 2 * Math.PI; N.a += da * Math.min(1, 5 * dt); }
+    if (N.patrol && N.mode === 'sit' && g.ready && !g.over) {
+      const pt = N.patrol; pt.ph += pt.w * dt;
+      N.y = pt.y0 + pt.amp * Math.sin(pt.ph); N.x = 545 + 30 * Math.sin(pt.ph * pt.wx / pt.w);
+    }
     let target = 0;
     if (P.on && g.ready && !g.over && N.mode === 'sit') { const d = Math.hypot(P.x - N.x, P.y - N.y); target = Math.max(0, (N.R + 150 - d) / 150) + (d < N.R + 220 ? g.sp / Math.max(480, 900 - 50 * g.lv) : 0); }
     g.nerv += (target - g.nerv) * Math.min(1, (target > g.nerv ? 8 : 1.2) * dt);
@@ -651,8 +669,16 @@ class Component extends DCLogic {
     else if (g.floor.length) {
       let best = 0, bd = 1e9; g.floor.forEach((f, i) => { const d = Math.hypot(f.x - K.x, f.y - K.y); if (d < bd) { bd = d; best = i; } });
       const f = g.floor[best], dx = f.x - K.x, dy = f.y - K.y;
-      if (bd < 8) { g.floor.splice(best, 1); K.mode = 'eat'; K.t = 2.2; this.bubble2('laku', 'Nom nom', 1.6); g.msg = 'Laku eats the treat and lies down there'; }
+      if (bd < 8) { g.floor.splice(best, 1); K.mode = 'eat'; K.t = 2.2; K.patrol = null; this.bubble2('laku', 'Nom nom', 1.6); g.msg = 'Laku eats the treat and lies down there'; }
       else { K.mode = 'walk'; const v = Math.min(bd, 110 * dt); K.x += dx / bd * v; K.y += dy / bd * v; K.a = Math.atan2(dy, dx); }
+    } else if (K.patrol && g.ready && !g.over && K.mode !== 'eat') {
+      const pt = K.patrol;
+      if (pt.wait > 0) { pt.wait -= dt; K.mode = 'lie'; }
+      else {
+        const tg = pt[pt.to], dx = tg.x - K.x, dy = tg.y - K.y, d = Math.hypot(dx, dy);
+        if (d < 3) { pt.to = pt.to === 'a' ? 'b' : 'a'; pt.wait = pt.rest; K.mode = 'lie'; }
+        else { K.mode = 'walk'; const v = Math.min(d, pt.v * dt); K.x += dx / d * v; K.y += dy / d * v; K.a = Math.atan2(dy, dx); }
+      }
     } else { K.mode = K.mode === 'walk' ? 'lie' : K.mode; }
     g.bub.forEach((b) => { b.ttl -= dt; }); g.bub = g.bub.filter((b) => b.ttl > 0);
   }
